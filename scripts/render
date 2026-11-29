@@ -1,234 +1,428 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-import os
-import json
+import argparse
 import csv
 import importlib.util
+import json
+import os
 import re
-from datetime import date
+import sys
 
 here = os.path.dirname(os.path.abspath(__file__))
-spec = importlib.util.spec_from_file_location(
-    "utf8totex", os.path.join(here, "utf8totex.py")
-)
-utf8totex = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(utf8totex)
+root = os.path.dirname(here)
+
+
+def load_local_module(name, filename):
+    spec = importlib.util.spec_from_file_location(
+        name, os.path.join(here, filename)
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+role_utils = load_local_module("role_utils", "role_utils.py")
 
 JOURNAL_MAP = {
     "arxiv e-prints": "ArXiv",
-    # "Monthly Notices of the Royal Astronomical Society": "\\mnras",
-    # "The Astrophysical Journal": "\\apj",
-    # "The Astronomical Journal": "\\aj",
-    # "Publications of the Astronomical Society of the Pacific": "\\pasp",
     "iau general assembly": "IAU",
     "american astronomical society meeting abstracts": "AAS",
 }
+SELF_AUTHOR = "Anand, A"
 
 
 def arxiv_sort_key(pub):
-    arxiv_id = pub["arxiv"]
+    arxiv_id = pub.get("arxiv")
     match = re.fullmatch(r"(\d{4})\.(\d{4,5})(?:v\d+)?", arxiv_id or "")
     if not match:
         raise ValueError(f"Missing or unsupported arXiv ID for: {pub['title']}")
     return tuple(map(int, match.groups()))
 
 
-def load_journal_details(filename):
+def load_journal_details(filename, normalize_names=True):
     journal_details = {}
-
-    with open(filename, "r", encoding="utf-8-sig") as f:
-        reader = csv.DictReader(f)
-
-        for row in reader:
-            # Convert:
-            # "The Astronomical Journal (AJ)"
-            # to:
-            # "The Astronomical Journal"
+    with open(filename, "r", encoding="utf-8-sig", newline="") as file:
+        for row in csv.DictReader(file):
             journal_name = row["Journal"].split(" (")[0].strip()
-
-            journal_details[journal_name] = {
-                "impact_factor": row["Impact Factor"],
-                "quartile": row["Scopus Quartile"],
+            key = normalize_journal_name(journal_name) if normalize_names else journal_name
+            journal_details[key] = {
+                "impact_factor": row.get("Impact Factor", "").strip(),
+                "quartile": row.get("Scopus Quartile", "").strip(),
+                "impact_factor_source": (
+                    row.get("Impact Factor Source")
+                    or row.get("Source")
+                    or ""
+                ).strip(),
+                "impact_factor_year": (
+                    row.get("Impact Factor Year")
+                    or row.get("Reference Year")
+                    or ""
+                ).strip(),
+                "quartile_source": (
+                    row.get("Quartile Source")
+                    or row.get("Source")
+                    or ""
+                ).strip(),
+                "quartile_year": (
+                    row.get("Quartile Year")
+                    or row.get("Reference Year")
+                    or ""
+                ).strip(),
             }
-
     return journal_details
 
 
-def format_pub(args):
-    ind, pub = args
-    fmt = "\\item[{{\\color{{numcolor}}\\scriptsize{0}}}] ".format(ind)
-    nauth = [i for i in range(len(pub["authors"])) if "Anand, A" in pub["authors"][i]][0]
+def normalize_journal_name(name):
+    normalized = " ".join(name.casefold().replace("&", "and").split())
+    return normalized.removeprefix("the ")
 
-    pub["authors"][nauth] = "\\textbf{Anand, Abhijeet}"
 
-    if len(pub["authors"]) > 5:
-        fmt += "; ".join(pub["authors"][:5])
-        fmt += "; \\etal"
-        if nauth >= 5:
-            fmt += "\\ (incl.\\ \\textbf{A. Anand})"
-    elif len(pub["authors"]) > 1:
-        fmt += "; ".join(pub["authors"][:-1])
-        fmt += "; \\& " + pub["authors"][-1]
-    else:
-        fmt += pub["authors"][0]
+def calculate_h_index(citations):
+    return sum(count >= rank for rank, count in enumerate(citations, start=1))
 
-    fmt += ", {0}".format(pub["year"])
 
-    if pub["doi"] is not None:
-        fmt += ", \\doi{{{0}}}{{{1}}}".format(pub["doi"], pub["title"])
-    else:
-        fmt += ", " + pub["title"]
+def is_self_author(author):
+    return SELF_AUTHOR in author
 
-    if not pub["pub"] in [None, "ArXiv e-prints"]:
-        fmt += ", " + JOURNAL_MAP.get(
-            pub["pub"].strip("0123456789# ").lower(), pub["pub"]
+
+def format_authors(authors):
+    formatted = list(authors)
+    self_positions = [i for i, author in enumerate(formatted) if is_self_author(author)]
+    if len(self_positions) != 1:
+        raise ValueError(
+            "Expected exactly one Abhijeet Anand author in publication; "
+            f"found {len(self_positions)}"
         )
+    self_position = self_positions[0]
+    formatted[self_position] = r"\textbf{Anand, Abhijeet}"
 
-    if pub["volume"] is not None:
-        fmt += ", \\textbf{{{0}}}".format(pub["volume"])
+    if len(formatted) > 5:
+        result = "; ".join(formatted[:5]) + r"; \etal"
+        if self_position >= 5:
+            result += r"\ (incl.\ \textbf{A. Anand})"
+        return result
+    if len(formatted) > 1:
+        return "; ".join(formatted[:-1]) + r"; \& " + formatted[-1]
+    return formatted[0]
 
-    if pub["page"] is not None:
-        fmt += f", {str(pub['page'])}"
 
-    if pub["arxiv"] is not None:
-        fmt += " (\\arxiv{{{0}}})".format(pub["arxiv"])
+def format_journal(pub):
+    journal = pub.get("pub")
+    if not journal or journal == "ArXiv e-prints":
+        return ""
+    return JOURNAL_MAP.get(journal.strip("0123456789# ").lower(), journal)
 
-    if pub["citations"] >= 1:
-        fmt += " [\\href{{{0}}}{{{1} citations}}]".format(
-            pub["url"],
-            pub["citations"],
-        )
 
-    journal_details = JOURNAL_DETAILS.get(
-        pub["pub"],
-        {
-            "impact_factor": "N/A",
-            "quartile": "N/A",
-        },
+def metric_suffix(pub, journal_details):
+    details = journal_details.get(normalize_journal_name(pub.get("pub") or ""))
+    if not details:
+        return ""
+
+    parts = []
+    impact_factor = details["impact_factor"]
+    quartile = details["quartile"]
+    if impact_factor:
+        label = f"Impact factor: {impact_factor}"
+        if details["impact_factor_source"]:
+            label += f", {details['impact_factor_source']}"
+        if details["impact_factor_year"]:
+            label += f" ({details['impact_factor_year']})"
+        parts.append(label)
+    if quartile:
+        label = f"Scopus quartile: {quartile}"
+        if details["quartile_source"]:
+            label += f", {details['quartile_source']}"
+        if details["quartile_year"]:
+            label += f" ({details['quartile_year']})"
+        parts.append(label)
+    return r"\ \textit{[" + "; ".join(parts) + "]}" if parts else ""
+
+
+def format_pub(pub, journal_details=None, include_journal_metrics=False):
+    formatted = (
+        r"\item "
+        + format_authors(pub["authors"])
+        + f", {pub['year']}"
     )
 
-    fmt += (
-        " [\\textbf{{Impact Factor: {0}; Scopus Quartile: {1}}}]"
+    title = pub["title"]
+    if pub.get("doi"):
+        formatted += r", \doi{" + pub["doi"] + "}{" + title + "}"
+    else:
+        formatted += ", " + title
+
+    journal = format_journal(pub)
+    if journal:
+        formatted += ", " + journal
+    elif pub.get("doctype") == "eprint":
+        formatted += r" \textit{(preprint)}"
+
+    if pub.get("volume") is not None:
+        formatted += r", \textbf{" + str(pub["volume"]) + "}"
+    if pub.get("page") is not None:
+        formatted += ", " + str(pub["page"])
+    if pub.get("arxiv"):
+        formatted += r", \arxiv{" + pub["arxiv"] + "}"
+
+    citations = int(pub.get("citations") or 0)
+    if citations > 0:
+        citation_label = "citation" if citations == 1 else "citations"
+        formatted += (
+            r" {\footnotesize [\href{"
+            + pub["url"]
+            + "}{"
+            + f"{citations} {citation_label}"
+            + "}]}"
+        )
+    if include_journal_metrics and journal_details:
+        formatted += metric_suffix(pub, journal_details)
+    return formatted
+
+
+def format_legacy_pub(pub, index, journal_details):
+    """Keep the bibliography consumed by the unchanged resume byte-compatible."""
+    authors = list(pub["authors"])
+    author_positions = [i for i, author in enumerate(authors) if SELF_AUTHOR in author]
+    if not author_positions:
+        raise ValueError(f"Could not identify Abhijeet Anand in: {pub['title']}")
+    self_position = author_positions[0]
+    authors[self_position] = r"\textbf{Anand, Abhijeet}"
+
+    formatted = r"\item[{{\color{{numcolor}}\scriptsize{0}}}] ".format(index)
+    if len(authors) > 5:
+        formatted += "; ".join(authors[:5]) + r"; \etal"
+        if self_position >= 5:
+            formatted += r"\ (incl.\ \textbf{A. Anand})"
+    elif len(authors) > 1:
+        formatted += "; ".join(authors[:-1]) + r"; \& " + authors[-1]
+    else:
+        formatted += authors[0]
+
+    formatted += ", {0}".format(pub["year"])
+    if pub.get("doi") is not None:
+        formatted += r", \doi{" + pub["doi"] + "}{" + pub["title"] + "}"
+    else:
+        formatted += ", " + pub["title"]
+
+    journal = format_journal(pub)
+    if journal:
+        formatted += ", " + journal
+    if pub.get("volume") is not None:
+        formatted += r", \textbf{" + str(pub["volume"]) + "}"
+    if pub.get("page") is not None:
+        formatted += f", {str(pub['page'])}"
+    if pub.get("arxiv") is not None:
+        formatted += r" (\arxiv{" + pub["arxiv"] + "})"
+    citations = int(pub.get("citations") or 0)
+    if citations >= 1:
+        formatted += (
+            r" [\href{" + pub["url"] + "}{" + str(citations) + " citations}]"
+        )
+
+    details = journal_details.get(
+        pub.get("pub"), {"impact_factor": "N/A", "quartile": "N/A"}
+    )
+    formatted += (
+        " [\\textbf{{Impact Factor: {0}; Scopus Quartile: {1}}}]".format(
+            details["impact_factor"] or "N/A",
+            details["quartile"] or "N/A",
+        )
+    )
+    return formatted
+
+
+def write_list(path, papers, journal_details, include_journal_metrics):
+    entries = [
+        format_pub(paper, journal_details, include_journal_metrics)
+        for paper in papers
+    ]
+    with open(path, "w", encoding="utf-8") as file:
+        file.write("\n\n".join(entries))
+
+
+def render(output_dir, include_journal_metrics=False, data_dir=None):
+    os.makedirs(output_dir, exist_ok=True)
+    if data_dir is None:
+        cwd = os.getcwd()
+        data_dir = cwd if os.path.isfile(os.path.join(cwd, "data", "pubs.json")) else root
+    pubs_path = os.path.join(data_dir, "data", "pubs.json")
+    metrics_path = os.path.join(data_dir, "data", "journal_impact_scopus.csv")
+    first_roles_path = os.path.join(root, "tex", "first_author_roles.tex")
+    significant_roles_path = os.path.join(root, "tex", "significant_roles.tex")
+
+    with open(pubs_path, encoding="utf-8") as file:
+        all_papers = json.load(file)
+    papers = [
+        paper
+        for paper in all_papers
+        if paper["doctype"] in ("article", "eprint")
+        and paper["pub"] != "Zenodo Software Release"
+    ]
+    papers.sort(key=lambda paper: (arxiv_sort_key(paper), paper["title"]), reverse=True)
+
+    by_arxiv = {}
+    for paper in papers:
+        arxiv_id = paper["arxiv"]
+        if arxiv_id in by_arxiv:
+            raise ValueError(f"Duplicate publication arXiv ID: {arxiv_id}")
+        by_arxiv[arxiv_id] = paper
+
+    first_role_ids = {key for key, _ in role_utils.load_roles(first_roles_path)}
+    significant_role_ids = {
+        key for key, _ in role_utils.load_roles(significant_roles_path)
+    }
+    first = [
+        paper for paper in papers
+        if paper.get("authors") and is_self_author(paper["authors"][0])
+    ]
+    first_ids = {paper["arxiv"] for paper in first}
+    significant_ids = significant_role_ids & by_arxiv.keys()
+    overlap = first_ids & significant_ids
+    if overlap:
+        raise ValueError(
+            "Publication cannot be both first-author and selected significant: "
+            + ", ".join(sorted(overlap))
+        )
+    missing_significant = sorted(significant_role_ids - by_arxiv.keys())
+    if missing_significant:
+        print(
+            "WARNING: significant contribution role has no publication record: "
+            + ", ".join(missing_significant),
+            file=sys.stderr,
+        )
+    significant = [by_arxiv[key] for key in significant_ids]
+    significant.sort(
+        key=lambda paper: (arxiv_sort_key(paper), paper["title"]), reverse=True
+    )
+    categorized_ids = first_ids | significant_ids
+    collaboration = [
+        paper for paper in papers if paper["arxiv"] not in categorized_ids
+    ]
+
+    first.sort(
+        key=lambda paper: (arxiv_sort_key(paper), paper["title"]), reverse=True
+    )
+    first_under_review = [
+        paper for paper in first if paper["doctype"] == "eprint"
+    ]
+    first_refereed = [
+        paper for paper in first if paper["doctype"] == "article"
+    ]
+
+    all_ids = [paper["arxiv"] for paper in first + significant + collaboration]
+    if len(all_ids) != len(set(all_ids)) or len(all_ids) != len(papers):
+        raise AssertionError("Publication categories contain duplicates or omissions")
+
+    first_cites = sum(int(paper.get("citations") or 0) for paper in first)
+    significant_cites = sum(
+        int(paper.get("citations") or 0) for paper in significant
+    )
+    collaboration_cites = sum(
+        int(paper.get("citations") or 0) for paper in collaboration
+    )
+    citations = sorted(
+        (int(paper.get("citations") or 0) for paper in papers), reverse=True
+    )
+    hindex = calculate_h_index(citations)
+    refereed_count = sum(paper["doctype"] == "article" for paper in papers)
+    first_refereed_count = len(first_refereed)
+    first_under_review_count = len(first_under_review)
+
+    summary = (
+        "Publication record: {total} publications and preprints, including "
+        "{refereed} refereed papers ({first_refereed} first-author refereed; "
+        "{first_review} first-author manuscript under review; "
+        "{significant} selected co-authored publications with substantial "
+        "contributions). Total citations: {citations:,}; h-index: {hindex}."
     ).format(
-        journal_details["impact_factor"],
-        journal_details["quartile"],
+        total=len(papers),
+        refereed=refereed_count,
+        first_refereed=first_refereed_count,
+        first_review=first_under_review_count,
+        significant=len(significant),
+        citations=sum(citations),
+        hindex=hindex,
+    )
+    with open(os.path.join(output_dir, "pubs_summary.tex"), "w", encoding="utf-8") as file:
+        file.write(summary + "\n")
+    with open(os.path.join(output_dir, "pub_cites.tex"), "w", encoding="utf-8") as file:
+        file.write(f"\\def\\firstcites{{{first_cites}}}\n")
+        file.write(f"\\def\\sigcites{{{significant_cites}}}\n")
+        file.write(f"\\def\\collabcites{{{collaboration_cites}}}\n")
+        file.write(f"\\def\\nfirstreview{{{first_under_review_count}}}\n")
+        file.write(f"\\def\\nfirstrefereed{{{first_refereed_count}}}\n")
+        file.write(f"\\def\\nsignificant{{{len(significant)}}}\n")
+        file.write(f"\\def\\ncollaboration{{{len(collaboration)}}}\n")
+
+    journal_details = load_journal_details(metrics_path)
+    legacy_journal_details = load_journal_details(metrics_path, normalize_names=False)
+    for filename, group in (
+        ("first_author.tex", first),
+        ("first_author_under_review.tex", first_under_review),
+        ("first_author_refereed.tex", first_refereed),
+        ("significant_author.tex", significant),
+        ("collaboration_author.tex", collaboration),
+    ):
+        write_list(
+            os.path.join(output_dir, filename),
+            group,
+            journal_details,
+            include_journal_metrics,
+        )
+
+    # These two legacy files are also consumed by the unchanged resume build.
+    # Keep their formatting and always-present metrics exactly as before.
+    refereed = [paper for paper in papers if paper["doctype"] == "article"]
+    unrefereed = [paper for paper in papers if paper["doctype"] == "eprint"]
+    for filename, group in (("pubs_ref.tex", refereed), ("pubs_unref.tex", unrefereed)):
+        entries = [
+            format_legacy_pub(paper, index, legacy_journal_details)
+            for index, paper in zip(range(len(group), 0, -1), group)
+        ]
+        with open(os.path.join(output_dir, filename), "w", encoding="utf-8") as file:
+            file.write("\n\n".join(entries))
+
+    if len(first_role_ids - by_arxiv.keys()):
+        print(
+            "WARNING: first-author role has no publication record: "
+            + ", ".join(sorted(first_role_ids - by_arxiv.keys())),
+            file=sys.stderr,
+        )
+    if len(first_ids - first_role_ids):
+        print(
+            "WARNING: first-author publication lacks a contribution description: "
+            + ", ".join(sorted(first_ids - first_role_ids)),
+            file=sys.stderr,
+        )
+    if len(first_role_ids - first_ids):
+        print(
+            "WARNING: first-author role is not associated with a first-author "
+            "publication: " + ", ".join(sorted(first_role_ids - first_ids)),
+            file=sys.stderr,
+        )
+
+    print(
+        "publication grouping counts: first={}, significant={}, collaboration={}, "
+        "total={}".format(len(first), len(significant), len(collaboration), len(papers))
     )
 
-    return fmt
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Render publication TeX files.")
+    parser.add_argument(
+        "--journal-metrics",
+        action="store_true",
+        help="include impact factors and Scopus quartiles in CV publication entries",
+    )
+    parser.add_argument(
+        "--output-dir",
+        default=os.path.join(os.getcwd(), "tex"),
+        help="directory for generated TeX files (default: tex/)",
+    )
+    args = parser.parse_args(argv)
+    render(os.path.abspath(args.output_dir), args.journal_metrics)
 
 
 if __name__ == "__main__":
-
-    JOURNAL_DETAILS = load_journal_details(
-        "data/journal_impact_scopus.csv"
-    )
-
-    with open("data/pubs.json", "r") as f:
-        pubs = json.load(f)
-    pubs = [
-        p
-        for p in pubs
-        if (
-            p["doctype"] in ["article", "eprint"]
-            and p["pub"] != "Zenodo Software Release"
-        )
-    ]
-    pubs = sorted(pubs, key=arxiv_sort_key, reverse=True)
-    ref = [p for p in pubs if p["doctype"] == "article"]
-    unref = [p for p in pubs if p["doctype"] == "eprint"]
-
-    first = [
-    p for p in pubs
-    if p["authors"][0] in {"Anand, A.", "Anand, Abhijeet"}
-    ]
-
-    significant = [
-    p for p in pubs
-    if any(a in {"Anand, A.", "Anand, Abhijeet"} for a in p["authors"][1:5])
-    and all(kw not in p["title"] for kw in (
-        "The construction of large-scale structure catalogs",
-        "Clustering of DESI galaxies split by",
-    ))
-    ]
-
-    collaboration = [
-    p for p in pubs
-    if any(a in {"Anand, A.", "Anand, Abhijeet"} for a in p["authors"][5:])
-    or any(kw in p["title"] for kw in (
-        "The construction of large-scale structure catalogs",
-        "Clustering of DESI galaxies split by",
-    ))
-    ]
-
-    # Compute citation stats
-    nrefpapers = len(ref)
-    ntotal = len(ref) + len(unref)
-
-    first_len = len(first)
-    significant_len = len(significant)
-    collaboration_len = len(collaboration)
-    print(
-        f"publication grouping counts: first={first_len}, "
-        f"significant={significant_len}, collaboration={collaboration_len}, total={ntotal}"
-    )
-
-    if ntotal != first_len + significant_len + collaboration_len:
-        print(
-            "missing publication title(s):",
-            [p["title"] for p in pubs if p not in (first + significant + collaboration)],
-        )
-        raise AssertionError(
-            "Publication grouping mismatch: "
-            f"ntotal={ntotal}, first={first_len}, significant={significant_len}, "
-            f"collaboration={collaboration_len}"
-        )
-
-    # Per-subsection citation totals (computed before format_pub transforms the lists)
-    first_cites = sum(p["citations"] for p in first)
-    significant_cites = sum(p["citations"] for p in significant)
-    collaboration_cites = sum(p["citations"] for p in collaboration)
-
-    with open("tex/pub_cites.tex", "w") as f:
-        f.write("\\def\\firstcites{{{0}}}\n".format(first_cites))
-        f.write("\\def\\sigcites{{{0}}}\n".format(significant_cites))
-        f.write("\\def\\collabcites{{{0}}}\n".format(collaboration_cites))
-
-    nfirst = sum(1 for p in pubs if "Anand, A" in p["authors"][0])
-    cites = sorted((p["citations"] for p in pubs), reverse=True)
-    ncitations = sum(cites)
-    hindex = sum(c >= i for i, c in enumerate(cites))
-
-    summary = (
-    "Total publications: {1} / refereed: {2} / first-author: {3} / "
-    "selected significant contributions: {4} / collaboration papers: {5} / "
-    "total citations: {6:,} / h-index: {7} (Last updated: {0})"
-    ).format(
-        date.today(),
-        ntotal,
-        nrefpapers,
-        nfirst,
-        len(significant),
-        len(collaboration),
-        ncitations,
-        hindex,
-    )
-    with open("tex/pubs_summary.tex", "w") as f:
-        f.write(summary)
-    ref = list(map(format_pub, zip(range(len(ref), 0, -1), ref)))
-    unref = list(map(format_pub, zip(range(len(unref), 0, -1), unref)))
-    first = list(map(format_pub, zip(range(len(first), 0, -1), first)))
-    significant = list(map(format_pub, zip(range(len(significant), 0, -1), significant)))
-    collaboration = list(map(format_pub, zip(range(len(collaboration), 0, -1), collaboration)))
-
-    with open("tex/first_author.tex", "w") as f:
-        f.write("\n\n".join(first))
-    with open("tex/significant_author.tex", "w") as f:
-        f.write("\n\n".join(significant))
-    with open("tex/collaboration_author.tex", "w") as f:
-        f.write("\n\n".join(collaboration))
-
-    with open("tex/pubs_ref.tex", "w") as f:
-        f.write("\n\n".join(ref))
-    with open("tex/pubs_unref.tex", "w") as f:
-        f.write("\n\n".join(unref))
+    main()

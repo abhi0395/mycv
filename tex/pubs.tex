@@ -1,35 +1,28 @@
-\documentclass[letterpaper,12pt,preprint]{article}
-
-\def\withfull{}
-\input{cvstyle}
-\chead{\deemph{Publication List}}
+\documentclass[letterpaper,12pt]{article}
+\input{academic_cvstyle}
 
 \begin{document}
-
+\section*{Publications}
 \input{pub_cites}
-\subsection{Publications}
 \input{pubs_summary}
 
-\subsubsection{First-author publications (citations: \firstcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{first_author_full}
-  \else
-    \input{first_author}
-  \fi
-\end{list}
+\subsection*{First-author manuscript under review (\nfirstreview)}
+\begin{publist}
+\input{first_author_under_review_full}
+\end{publist}
 
-\subsubsection{Selected significant contributions (citations: \sigcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{significant_author_full}
-  \else
-    \input{significant_author}
-  \fi
-\end{list}
+\subsection*{First-author refereed publications (\nfirstrefereed)}
+\begin{publist}
+\input{first_author_refereed_full}
+\end{publist}
 
-\subsubsection{Collaboration papers (citations: \collabcites)}
-\begin{list}{}{\cvlist}
-  \input{collaboration_author}
-\end{list}
+\subsection*{Selected co-authored publications with substantial contributions (\nsignificant)}
+\begin{publist}
+\input{significant_author_full}
+\end{publist}
+
+\subsection*{Other co-authored publications and preprints (\ncollaboration)}
+\begin{publist}
+\input{collaboration_author}
+\end{publist}
 \end{document}

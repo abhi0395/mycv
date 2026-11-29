@@ -1,234 +1,172 @@
-% The formatting of this CV is based on @davidwhogg's layout.
-
 \documentclass[11pt,letterpaper]{article}
-\input{cvstyle}
-\newcommand{\tex}[1]{#1}
-\newcommand{\shortmonthname}{%
-  \ifcase\month\or Jan\or Feb\or Mar\or Apr\or May\or Jun\or Jul\or Aug\or Sep\or Oct\or Nov\or Dec\fi
-}
-\newcommand{\lastupdatedate}{\shortmonthname\ \number\day, \number\year}
+\input{academic_cvstyle}
+\newcommand{\lastupdatedate}{\today}
+\providecommand{\localmanuscriptssection}{}
 
-\begin{document}\thispagestyle{empty}\sloppy\sloppypar\raggedbottom
+\begin{document}
+{\LARGE\bfseries Abhijeet Anand, PhD}\par
+Independent Postdoctoral Fellow, Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune, India\par
+Affiliate Postdoctoral Fellow, Lawrence Berkeley National Laboratory, USA\par
+{\small
+\href{mailto:abhijeet.anand@iucaa.in}{abhijeet.anand@iucaa.in}
+\enspace|\enspace
+\href{https://abhi0395.github.io/}{abhi0395.github.io}
+\enspace|\enspace
+\href{https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ}{Google Scholar}}
 
-\textbf{\Large Abhijeet Anand, PhD}\\[0.5ex]
-Independent Postdoctoral Fellow\\[0.5ex]
-Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune, India\\[0.5ex]
-\textsf{\small \textit{email:} \underline{abhijeet.anand@iucaa.in}, \textit{website:} \href{https://abhi0395.github.io/}{https://abhi0395.github.io/}, \href{https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ}{Google Scholar}}\\[0.5ex]
+\section*{Research Summary}
+I study galaxy evolution and the cosmic baryon cycle through the distribution and physical state of circumgalactic and intergalactic gas. I measure weak signals of this gas in large spectroscopic surveys, using methods informed by my experience developing and operating the DESI spectroscopic pipeline. I combine these measurements with cosmological simulations and develop open-source software for precision spectroscopy.
 
-\subsection{Research Summary}
-
-I study galaxy formation and evolution through the circumgalactic and intergalactic medium, with particular emphasis on quasar absorption-line systems and the cosmic baryon (and metal) cycle. My research combines large spectroscopic surveys such as DESI, SDSS, 4MOST and WEAVE with scalable computational methods to investigate galactic gas flows, cosmic baryon cycle, and the evolution of metals across cosmic time. I also use cosmological simulations, including Illustris, TNG-100, TNG-50 and others, to connect observations with the underlying physical processes that regulate galaxy growth. In parallel, I develop community software for robust analysis of current and future spectroscopic survey data.
-
-\vspace{-1.5mm}
-\subsection{Professional Experience}
-\begin{list}{}{\cvlist}
-
-\item Dec 2025 - present: Independent Postdoctoral Fellow, IUCAA, Pune, India; \textit{Affiliate Postdoctoral Scientist}, Lawrence Berkeley National Lab, Berkeley, CA, USA (from Feb 2026) \\
-
-\begin{itemize}
-  \item Leading an independent research program on the statistical properties of metals in the Universe and the physical state of gas in and around galaxies, using observations from SDSS, DESI, MUSE and HST.
-
-  \item Developing community software for scalable analysis of large spectroscopic survey data, including \href{https://github.com/abhi0395/qsoabsfind}{qsoabsfind} for metal absorber detection and \href{https://github.com/abhi0395/nmfqsofit}{nmfqsofit} for fast, robust quasar continuum fitting.
-
-  \item \href{https://www.desi.lbl.gov/collaboration/desi-builders/}{DESI Builder} and core contributor to the DESI redshift-fitting pipeline \href{https://github.com/desihub/redrock}{redrock}.
-
-  \vspace{-1mm}
+\section*{Academic Appointments and Selected Research Contributions}
+\begin{cvitems}
+\item \textbf{Independent Postdoctoral Fellow}, IUCAA, Pune, India \hfill Dec 2025--present
+\begin{itemize}[leftmargin=1.3em,itemsep=1pt,topsep=2pt,parsep=0pt]
+\item Developing and extending \texttt{nmfqsofit}, a survey-agnostic, open-source pipeline for automated and robust quasar continuum modeling across large spectroscopic surveys.
+\item Independently initiated and led the \href{https://arxiv.org/abs/2609.26794}{first large blind survey of intervening Na\,I absorbers}, finding a factor of 3.4 increase in their incidence toward low redshift.
+\item Developing research on cold gas and diffuse circumgalactic emission with DESI; co-mentoring graduate and visiting research students.
 \end{itemize}
-
-\item Sep 2022 - Oct 2025: Postdoctoral Fellow, Lawrence Berkeley National Lab, Berkeley, CA, USA \\
-\begin{itemize}
-  \item Led independent projects on metal absorbers in and around galaxies using DESI, constructing one of the largest absorber catalogs from quasar spectra and deriving some of the tightest constraints to date on the cosmic mass density of C\,IV absorbers and its evolution with redshift.
-
-  \item Developer and support scientist for the DESI spectral reduction pipeline (\href{https://github.com/desihub/desispec}{desispec}); developed a hybrid archetype+PCA method in \href{https://github.com/desihub/redrock}{redrock} for fitting galaxy spectra with synthetic templates, improving redshift measurements and reducing catastrophic failures by $\sim 30\%$.
-
-  \item Contributed to DESI collaboration papers and initiated and reviewed independent science projects within and beyond the collaboration.
-
-  \vspace{-1mm}
+\item \textbf{Affiliate Postdoctoral Fellow}, Lawrence Berkeley National Laboratory \hfill Feb 2026--present
+\item \textbf{Postdoctoral Fellow}, Lawrence Berkeley National Laboratory \hfill Sep 2022--Oct 2025
+\begin{itemize}[leftmargin=1.3em,itemsep=1pt,topsep=2pt,parsep=0pt]
+\item Independently conceived and led a \href{https://doi.org/10.3847/1538-4357/adef3c}{DESI study of 101,487 C\,IV absorbers}, constraining their cosmic incidence and mass-density evolution.
+\item Led development and implementation of \href{https://doi.org/10.3847/1538-3881/ad60c2}{archetype-based redshift fitting} in DESI's \texttt{redrock}, reducing catastrophic redshift failures by 10--30\% in validation samples.
+\item DESI spectroscopic pipeline support scientist; led development of cross-camera coaddition and spectral model reconstruction routines.
 \end{itemize}
-
-\item Sep 2018 - Jul 2022: \href{https://www.imprs-astro.mpg.de/content/student-class-2018-2021.html}{IMPRS\footnote{International Max Planck Research School on Astrophysics} PhD Fellow}, Max Planck Institute for Astrophysics, Garching, Germany
-\begin{itemize}
-
-  \item Studied the origin and distribution of cool metal-enriched gas in low-redshift galaxy clusters, and compared its properties with gas around field galaxies using SDSS spectroscopy and Dark Energy Survey Legacy Imaging data.
-
-  \item Characterized the abundance, distribution, and nature of circumgalactic gas around star-forming and passive galaxies using SDSS quasar absorption-line systems and galaxy samples.
-
-  \item Developed the first version of \href{https://github.com/abhi0395/qsoabsfind}{qsoabsfind}, a tool for detecting and analyzing metal absorbers in low-resolution quasar spectra.
-
+\item \textbf{IMPRS Doctoral Fellow}, Max Planck Institute for Astrophysics \hfill Sep 2018--Jul 2022
+\begin{itemize}[leftmargin=1.3em,itemsep=1pt,topsep=2pt,parsep=0pt]
+\item Characterized cool circumgalactic gas around galaxies and clusters using SDSS spectroscopy and the DESI Legacy Imaging Surveys; developed the initial \texttt{qsoabsfind} software.
 \end{itemize}
+\item \textbf{UGC Junior Research Fellow}, National Institute of Advanced Studies, Bangalore \hfill Sep 2017--Jul 2018
+\end{cvitems}
 
-\item Sep 2017 - Jul 2018: UGC - JRF\footnote{University Grants Commission, Govt. of India - Junior Research Fellowship}, National Institute of Advanced Studies, Bangalore, India
-\end{list}
-\vspace{-1.5mm}
-\subsection{Education}
-\begin{list}{}{\cvlist}
-  \item Sep 2018 - Jul 2022: PhD in Astrophysics, Ludwig Maximilian University -- Max Planck Institute for Astrophysics (MPA), Germany (\emph{magna cum laude})
-\begin{itemize}
-    \item Thesis: \href{https://edoc.ub.uni-muenchen.de/30337/}{Probing cool and warm circumgalactic gas in galaxies and clusters with large spectroscopic and imaging surveys}
-    \item Advisors: \href{https://www.mpa-garching.mpg.de/galaxyformation}{Prof. Dr. Guinevere Kauffmann} \& \href{https://www.ita.uni-heidelberg.de/~dnelson/}{Dr. Dylan Nelson}
-\end{itemize}
+\section*{Education}
+\begin{cvitems}
+\item \textbf{PhD in Astrophysics}, Ludwig Maximilian University of Munich / Max Planck Institute for Astrophysics, Germany (\emph{magna cum laude}), 2022.\\
+Thesis: \href{https://edoc.ub.uni-muenchen.de/30337/}{Probing cool and warm circumgalactic gas in galaxies and clusters with large spectroscopic and imaging surveys}. Advisors: Guinevere Kauffmann and Dylan Nelson.
+\item \textbf{MS in Physics}, Indian Institute of Science, Bangalore, India, 2017 (Grade: 7.0/8).\\
+Thesis: \href{https://raw.githubusercontent.com/abhi0395/mycv/main/files/MS_thesis.pdf}{A sensitive search for H\,I 21 cm emission from super disks in radio galaxies}. Advisor: Nirupam Roy.
+\item \textbf{BSc (Research) in Physics}, Indian Institute of Science, Bangalore, India, 2016 (Grade: 6.6/8).\\
+Thesis: \href{https://raw.githubusercontent.com/abhi0395/mycv/main/files/BS_thesis.pdf}{Sources of Continuum Opacity in Hydrogen deficient stars}. Advisor: Gajendra Pandey (Indian Institute of Astrophysics).
+\end{cvitems}
 
-\item Jul 2016 - Jul 2017: MS, Physics, Indian Institute of Science (IISc), Bangalore, India (\emph{Grade: 7.0/8}).
-\begin{itemize}
-    \item Thesis: \href{https://raw.githubusercontent.com/abhi0395/mycv/main/files/MS_thesis.pdf}{A sensitive search for HI 21 cm emission from super disks in radio galaxies}
-      \vspace{-1mm}
-    \item Advisor: \href{http://www.physics.iisc.ernet.in/%7Enroy/}{Prof. Nirupam Roy}
-  \end{itemize}
-\item Aug 2012 - June 2016: BSc (Research), Physics, Indian Institute of Science, Bangalore, India (\emph{Grade: 6.6/8}).
-\begin{itemize}
-    \item Thesis: \href{https://raw.githubusercontent.com/abhi0395/mycv/main/files/BS_thesis.pdf}{Sources of Continuum Opacity in Hydrogen deficient stars}
-      \vspace{-1mm}
-    \item Advisors: \href{https://www.iiap.res.in/?q=user/29}{Prof. Gajendra Pandey}, \href{https://www.iiap.res.in/}{Indian Institute of Astrophysics (IIA)}
-  \end{itemize}
-\end{list}
+\section*{Competitive Funding and Fellowships}
+\begin{cvitems}
+\item \textbf{Max Planck--India Mobility Grant}, Max Planck Society (2026--2029; EUR 15,000 total over three funded years). Supports research collaboration and visits to Germany.
+\item \textbf{IUCAA Independent Postdoctoral Fellowship} (2025--2028).
+\item DESI Early Career Travel Grant (2024--2025).
+\item International Max Planck Research School (IMPRS) Doctoral Fellowship (2018--2022).
+\item University Grants Commission Junior Research Fellowship, Government of India (2017--2018).
+\item Department of Science \& Technology Higher Studies Scholarship, Government of India (2012--2017).
+\end{cvitems}
 
-\vspace{-1.5mm}
-\subsection{Selected Invited Talks and Research Visits}
-\vspace{-1mm}
-\begin{list}{}{\cvlist}
-\item Dec 2026: \emph{CGM Group Meeting}, ESO, Garching, Germany --- invited talk
-\item Dec 2026: \emph{Cosmology Seminar}, Max Planck Institute for Astrophysics, Garching, Germany --- invited seminar
+\section*{Honors and Recognition}
+\begin{cvitems}
+\item \textbf{\href{https://www.desi.lbl.gov/collaboration/desi-builders/}{DESI Builder status}} (2025), recognizing substantial contributions to DESI software, data systems, and survey operations.
+\item Member of the DESI Data Systems Team and DESI Collaboration, recipient of the 2026 \href{https://aas.org/press/desi-collaboration-receive-2026-berkeley-prize}{AAS Berkeley Prize} (collaboration award).
+\end{cvitems}
+
+\section*{Scientific Software, Survey Infrastructure, and Data Products}
+\begin{cvitems}
+\item \textbf{\href{https://github.com/abhi0395/qsoabsfind}{qsoabsfind}} --- Sole developer and maintainer of an open-source framework for detecting and characterizing metal absorption systems in low-resolution quasar spectra.
+\item \textbf{\href{https://github.com/abhi0395/nmfqsofit}{nmfqsofit}} --- Sole developer and maintainer of a non-negative matrix factorization framework for automated quasar continuum modeling.
+\item \textbf{\href{https://github.com/desihub/redrock}{redrock}} --- Led implementation of archetype-based galaxy redshift fitting, including bounded-variable least squares and linear combinations of neighboring archetypes; developed and validated DESI-based archetypes.
+\item \textbf{\href{https://github.com/desihub/desispec}{desispec}} --- Pipeline developer and support scientist; contributed to daily processing, resolution of nightly failures, cross-camera coaddition, spectral model reconstruction, and software development.
+\item \textbf{\href{https://github.com/abhi0395/desi-dr1-nai}{DESI DR1 Na\,I absorber value-added catalog}} --- Led development of a public catalog of Na\,I absorption systems with characterized selection functions, to be released soon.
+\item \textbf{\href{https://data.desi.lbl.gov/doc/releases/dr1/vac/civ-absorber/}{DESI DR1 C\,IV absorber value-added catalog}} --- Led development of a public catalog of C\,IV absorption systems with characterized selection functions.
+\item \textbf{\href{https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/}{SDSS DR16 Mg\,II/Fe\,II absorber value-added catalog}} --- Led development of a public catalog of Mg\,II and Fe\,II absorption systems with characterized selection functions.
+\item \textbf{Computational expertise:} Python, statistical inference, scalable spectroscopic analysis, Git, and high-performance computing (Slurm/\href{https://www.nersc.gov/}{NERSC}).
+\end{cvitems}
+
+\section*{Teaching, Mentoring, and Supervision}
+\subsection*{PhD research co-mentoring}
+\begin{cvitems}
+\item \textbf{Priya Sharma} (PhD, Central University of Himachal Pradesh): Co-mentoring with Prof. Sowgat Muzahid on the nature of cold, shielded metal gas in and around galaxies (2026--present).
+\item \textbf{Paryag Sharma} (PhD, Central University of Himachal Pradesh): Co-mentoring with Prof. Raghunathan Srianand and Prof. Hum Chand on the circumgalactic medium of quasars using SDSS and DESI data (2026--present).
+\item \textbf{Joanne Tan} (PhD, Max Planck Institute for Astrophysics): Co-mentored with Dr. Thorsten Naab on metal absorbers in the TNG100 simulation (2025--2026; now a postdoctoral researcher at ASIAA, Taiwan).
+\end{cvitems}
+\subsection*{Master's research co-mentoring}
+\begin{cvitems}
+\item \textbf{Suman Sourav Biswal} (MS, IISER Berhampur): Co-mentored with Prof. Sowgat Muzahid on a project characterizing neutral gas in the ISM of nearby galaxies (Jun--Aug 2026; IUCAA Visiting Students Programme).
+\item \textbf{Roshna V} (MSc, Central University of Andhra Pradesh): Co-mentored with Prof. Sowgat Muzahid on a data-driven approach to modeling quasar continua (Jun--Aug 2026; IUCAA Visiting Students Programme).
+\end{cvitems}
+\subsection*{Undergraduate research supervision and teaching}
+\begin{cvitems}
+\item \textbf{Corey Dodeson} (Undergraduate, UC Berkeley): Supervised a short-term reading project on the circumgalactic medium (2023).
+\item Online physics tutor, E-acharya, an initiative supporting students in suburban and rural areas of Bihar, India; taught more than 20 students (Jun 2017--Aug 2018).
+\end{cvitems}
+
+\section*{Professional Service and Scientific Collaborations}
+\begin{cvitems}
+\item \textbf{Scientific reviewing:} ESO observing proposal reviewer (2026); referee for \emph{Nature Astronomy} (2026--present), \emph{Astronomy \& Astrophysics} and \emph{The Astrophysical Journal} (2023--present); internal reviewer for DESI collaboration papers (2023--present).
+\item Core committee member, IUCAA Computing Facilities (2026--2027).
+\item Core committee member, \href{https://desi.lbl.gov/trac/wiki/PublicPages/Contacts#ProfessionalDevelopmentCommittee}{DESI Professional Development Committee} (2024--2025); contributed to early-career support and mentoring initiatives.
+\item Co-organizer, \href{https://inpa.lbl.gov/events/}{INPA Weekly Seminar}, Physics Division, Lawrence Berkeley National Laboratory (2023--2024).
+\item Continuing participant, DESI Collaboration (2026--present; membership category recognizing substantial prior contributions).
+\item Co-investigator, NANCY (Next-generation All-sky Near-infrared Community surveY), proposed Roman Space Telescope survey concept (2024--present).
+\end{cvitems}
+
+\section*{Selected Scientific Talks and Research Visits}
+\subsection*{Invited talks and seminars}
+\begin{cvitems}
+\item Dec 2026: \emph{CGM Group Meeting}, ESO, Garching, Germany --- invited talk (scheduled)
+\item Dec 2026: \emph{Cosmology Seminar}, Max Planck Institute for Astrophysics, Garching, Germany --- invited seminar (scheduled)
 \item Sep 2026: \emph{Department of Astronomy (DAASE) Seminar}, IIT Indore, India --- invited seminar
 \item Sep 2026: \emph{Bridging Observations and Simulations in CGM-IGM Science}, CUHP, Dharamshala, India --- invited talk
 \item May 2026: \emph{Department of Physics Seminar}, Presidency University, Kolkata, India --- invited seminar
-\item Apr 2026: \emph{Galaxy Formation and Evolution Group}, Indian Institute of Astrophysics, Bangalore, India --- invited research visit
 \item June 2025: \emph{Astro Webinar}, Raman Research Institute, Bangalore, India --- invited virtual seminar
 \item May 2025: \emph{Astro Lunch Seminar}, University of Washington, Seattle, USA --- invited seminar
 \item Dec 2024: \emph{Joint Astronomy Program Seminar}, IISc, Bangalore, India --- invited seminar
 \item Feb 2024: \emph{Extragalactic Seminar}, Max Planck Institute for Astrophysics, Garching, Germany --- invited seminar
 \item Feb 2024: \emph{Cosmology Seminar}, Max Planck Institute for Astrophysics, Garching, Germany --- invited seminar
-\item Mar 2022: \emph{Computational Galaxy Formation and Evolution Group}, ZAH/ITA, University of Heidelberg, Heidelberg, Germany --- research visit
 \item Feb 2022: \emph{High Energy Group Seminar}, Max Planck Institute for Extraterrestrial Physics, Garching, Germany --- invited virtual seminar
 \item Feb 2022: \emph{DESI Group Seminar}, Lawrence Berkeley National Laboratory, Berkeley, USA --- invited virtual seminar
 \item Dec 2021: \emph{Galaxies \& Cosmology Seminar}, CfA Harvard, Cambridge, USA --- invited virtual seminar
 \item Sep 2021: \emph{STARs Lab}, Arizona State University, USA --- invited virtual seminar
-\end{list}
-
-\vspace{-1.5mm}
-\subsection{Selected Contributed Talks}
-\begin{list}{}{\cvlist}
+\end{cvitems}
+\subsection*{Contributed conference talks}
+\begin{cvitems}
 \item May 2026: \emph{ASI Annual Meeting}, IIT Guwahati, India --- contributed talk
 \item Dec 2024: \emph{Baryons Beyond Galactic Boundaries}, IUCAA, Pune, India --- contributed talk
 \item Nov 2024: \emph{ISSAC Conference}, St. Stephen's College, New Delhi, India --- contributed talk
-\end{list}
-\vspace{-1.5mm}
+\end{cvitems}
+\subsection*{Research visits}
+\begin{cvitems}
+\item Apr 2026: \emph{Galaxy Formation and Evolution Group}, Indian Institute of Astrophysics, Bangalore, India --- invited research visit
+\item Mar 2022: \emph{Computational Galaxy Formation and Evolution Group}, ZAH/ITA, University of Heidelberg, Heidelberg, Germany --- research visit
+\end{cvitems}
 
-\subsection{Grants and Awards}
-\begin{list}{}{\cvlist}
-\item Max Planck-India Mobility Grant, Max Planck Society (2026--2029; EUR 5000 p.a.): awarded to support annual research visits to German research institutes.
-\item IUCAA Independent Postdoctoral Fellowship (2025--2028).
-\item \href{https://www.desi.lbl.gov/collaboration/desi-builders/}{DESI Builder Award} (2025) for outstanding contributions to DESI data systems and survey operations.
-\item Member of the DESI Data Systems Team, recognized as part of the DESI Collaboration with the 2026 \href{https://aas.org/press/desi-collaboration-receive-2026-berkeley-prize}{Berkeley Prize} of the American Astronomical Society.
-\item DESI Early Career Travel Grant (2024--2025).
-\item \href{https://www.imprs-astro.mpg.de/content/student-class-2018-2021.html}{IMPRS PhD Fellowship} (2018--2022).
-\item University Grants Commission Junior Research Fellowship, Government of India (2017--2018).
-\item Department of Science \& Technology Higher Studies Scholarship, Government of India (2012--2017).
-\end{list}
+\section*{Outreach and Public Engagement}
+\begin{cvitems}
+\item Research featured in MPA research highlights (\href{https://www.mpa-garching.mpg.de/964620/hl202107}{I}, \href{https://www.mpa-garching.mpg.de/1066558/hl202211?c=27981}{II}) and \href{https://astrobites.org/2021/05/06/cool-metal-gas-search-thanks-it-was-automated/}{Astrobites}.
+\item \href{https://www.youtube.com/watch?v=WmA_PnYLeCg}{Vidpeds podcast} on my journey in astronomy and pathways for students from small towns in India; \href{https://theinterviewportal.com/2020/03/13/astrophysicist-interview-8/}{The Interview Portal} interview on science careers.
+\item Presented pedagogical and scientific posters for the public on National Science Day 2026, IUCAA, Pune.
+\end{cvitems}
 
-\vspace{-1.5mm}
+\section*{Publications}
+{\small Full publication list; publication status as of \lastupdatedate. Titles link to the corresponding DOI. Individual citation counts, where supplied, link to NASA ADS (\lastupdatedate\ snapshot). Manuscripts in preparation are not included in the publication counts.}
+\input{pub_cites}
+\input{pubs_summary}
+\subsection*{First-author manuscript under review (\nfirstreview)}
+\begin{publist}
+\input{first_author_under_review_full}
+\end{publist}
+\subsection*{First-author refereed publications (\nfirstrefereed)}
+\begin{publist}
+\input{first_author_refereed_full}
+\end{publist}
+\needspace{8\baselineskip}
+\subsection*{Selected co-authored publications with substantial contributions (\nsignificant)}
+\begin{publist}
+\input{significant_author_full}
+\end{publist}
+\localmanuscriptssection
+\needspace{7\baselineskip}
+\subsection*{Other co-authored publications and preprints (\ncollaboration)}
+{\small All entries in this section include A. Anand as a co-author.}
+\begin{publist}[itemsep=1pt]
+\input{collaboration_author}
+\end{publist}
 
-\subsection{Mentoring and Supervision}
-\begin{list}{}{\cvlist}
-
-\item Priya Sharma (PhD, Central University of Himachal Pradesh): Co-mentoring with Prof. Sowgat Muzahid on the nature of cold, shielded metal gas in and around galaxies (2026--present).
-
-\item Paryag Sharma (PhD, Central University of Himachal Pradesh): Co-mentoring with Prof. Raghunathan Srianand and Prof. Hum Chand on the circumgalactic medium of quasars using SDSS and DESI data (2026--present).
-
-\item Suman Sourav Biswal (MS, IISER Berhampur): Co-mentored with Prof. Sowgat Muzahid on a project characterizing neutral gas in the ISM of nearby galaxies (Jun--Aug 2026; IUCAA VSP student).
-
-\item Roshna V (MSc, Central University of Andhra Pradesh): Co-mentored with Prof. Sowgat Muzahid on a data-driven approach to modeling quasar continua (Jun--Aug 2026; IUCAA VSP student).
-
-%\item Sumukha Bharadwaj (PhD, Indian Institute of Space Science and Technology): Co-mentoring with Prof. Anand Narayanan on the circumgalactic medium of low-redshift galaxies using SDSS, DESI, and HST data (2026--present).
-
-\item Joanne Tan (PhD, Max Planck Institute for Astrophysics): Co-mentored with Dr. Thorsten Naab on metal absorbers in the TNG100 simulation (2025--2026; now a postdoctoral researcher at ASIAA, Taiwan).
-
-\item Corey Dodeson (Undergraduate, UC Berkeley): Supervised a short-term reading project on the circumgalactic medium (2023).
-\end{list}
-
-\vspace{-1.5mm}
-
-\subsection{Software, Computation, and Survey Infrastructure}
-\begin{list}{}{\cvlist}
-\item Scientific Software Leadership --- \\
--- \href{https://github.com/abhi0395/qsoabsfind}{qsoabsfind}: metal absorber detection framework for low-resolution quasar spectra (\textit{sole developer})\\
--- \href{https://github.com/abhi0395/nmfqsofit}{nmfqsofit}: fast, robust quasar continuum-fitting framework for large spectroscopic surveys (\textit{sole developer})
-
-\item Survey Pipeline Contributions --- \\
--- \href{https://github.com/desihub/redrock}{redrock}: major contributor to the DESI redshift-fitting pipeline\\
--- \href{https://github.com/desihub/desispec}{desispec}: contributor to the DESI spectroscopic reduction pipeline
-
-\item Computational Tools and Workflows --- \\
--- Python (numpy, scipy, astropy, scikit-learn, matplotlib), bash; scalable analysis of large spectroscopic datasets and high-performance computing workflows\\
--- Git, Jupyter, Slurm (\href{https://www.nersc.gov/}{NERSC}), LaTeX, Unix/Linux, CI/CD workflows
-\end{list}
-
-\vspace{-1.5mm}
-\subsection{Professional Service and Academic Activities}
-\begin{list}{}{\cvlist}
-\item Refereeing --- \\
--- Proposal reviewer for VLT/MUSE (2026--present)\\
--- Nature Astronomy (2026--present)\\
--- Astronomy \& Astrophysics (2023--present)\\
--- Astrophysical Journal (2023--present)\\
--- Internal reviewer for DESI collaboration papers (2023--present)
-
-\item Leadership and Committee Service --- \\
--- Core committee member, IUCAA Computing Facilities (2026--2027)\\
--- Core committee member, \href{https://desi.lbl.gov/trac/wiki/PublicPages/Contacts#ProfessionalDevelopmentCommittee}{DESI Professional Development Committee} (2024--2025); contributed to early-career support and mentoring initiatives\\
--- Co-organizer, \href{https://inpa.lbl.gov/events/}{INPA Weekly Seminar}, Physics Division, Lawrence Berkeley National Laboratory (2023--2024)
-
-\item Collaboration and Community Activities --- \\
--- Continuing participant, DESI Collaboration (2026--present, membership category recognizing substantial prior contributions)\\
--- Co-Investigator, NANCY\footnote{Next-generation All-sky Near-infrared Community surveY} Survey on the Roman Space Telescope (2024--present)
-\end{list}
-
-\vspace{-1.5mm}
-\subsection{Teaching Experience}
-\begin{list}{}{\cvlist}
-\item Online physics tutor, E-acharya\footnote{An initiative to help students in suburban and rural areas of Bihar, India.}; taught more than 20 students from June 2017 to Aug 2018.
-\end{list}
-
-\vspace{-1.5mm}
-\subsection{Outreach and Public Engagement}
-\begin{list}{}{\cvlist}
-\item Press and Research Highlights --- \\
--- Research featured in monthly highlights of the Max Planck Institute for Astrophysics (\href{https://www.mpa-garching.mpg.de/964620/hl202107}{I}, \href{https://www.mpa-garching.mpg.de/1066558/hl202211?c=27981}{II}) and on \href{https://astrobites.org/2021/05/06/cool-metal-gas-search-thanks-it-was-automated/}{Astrobites}
-
-\item Interviews and Public Communication --- \\
--- Interviewed on the \href{https://www.youtube.com/watch?v=WmA_PnYLeCg}{Vidpeds podcast} about my journey in astronomy and pathways for students from small towns in India\\
--- Featured in an \href{https://theinterviewportal.com/2020/03/13/astrophysicist-interview-8/}{interview} with \href{https://theinterviewportal.com/}{The Interview Portal} on careers in science and astronomy
-
-\item Public Presentations --- \\
--- Presented pedagogical and scientific posters for the general public on National Science Day 2026, IUCAA, Pune, India
-\end{list}
-
-\ifdefined\withpubs
-  \input{pub_cites}
-  \subsection{Publications}
-  \input{pubs_summary}
-
-  \subsubsection{First-author publications (citations: \firstcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{first_author_full}
-  \else
-    \input{first_author}
-  \fi
-\end{list}
-
-\subsubsection{Selected significant contributions (citations: \sigcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{significant_author_full}
-  \else
-    \input{significant_author}
-  \fi
-\end{list}
-
-\subsubsection{Collaboration papers (citations: \collabcites)}
-\begin{list}{}{\cvlist}
-  \input{collaboration_author}
-\end{list}
-\fi
-\noindent\textit{Last update on: \lastupdatedate}
+\vspace{4pt}
+{\small\itshape Last updated: \lastupdatedate.}
 \end{document}

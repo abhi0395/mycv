@@ -1,0 +1,161 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+import argparse
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_TEX = ROOT / "tex"
+BUILD_ROOT = ROOT / ".local-build"
+
+
+def run(command, cwd=ROOT):
+    subprocess.run(command, cwd=cwd, check=True)
+
+
+def merge(papers, roles, output, allow_extra=False):
+    command = [
+        sys.executable,
+        str(ROOT / "scripts" / "merge-sig-roles"),
+        "--papers",
+        str(papers),
+        "--roles",
+        str(roles),
+        "--output",
+        str(output),
+    ]
+    if allow_extra:
+        command.append("--allow-extra-roles")
+    run(command)
+
+
+def prepare_in_prep(content):
+    count = len(re.findall(r"(?m)^\s*\\item(?:\s|\[)", content))
+    content = re.sub(
+        r"(?m)^\\textbf\{Manuscripts in preparation\.\}[ \t]*\\\\[ \t]*$",
+        "",
+        content,
+        count=1,
+    )
+    content = re.sub(
+        r"(?m)^\\item\[\{\\color\{numcolor\}\\scriptsize\d+\}\]",
+        r"\\item",
+        content,
+    )
+    return count, content
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Build an isolated local academic CV variant."
+    )
+    parser.add_argument("--journal-metrics", action="store_true")
+    parser.add_argument("--in-prep", action="store_true")
+    args = parser.parse_args()
+
+    in_prep_path = SOURCE_TEX / "in_prep.tex"
+    if args.in_prep and not in_prep_path.is_file():
+        parser.error(
+            "IN_PREP=1 requires the local file tex/in_prep.tex; "
+            "create it before building."
+        )
+
+    variant = "metrics-{}-inprep-{}".format(
+        int(args.journal_metrics), int(args.in_prep)
+    )
+    variant_dir = BUILD_ROOT / variant
+    tex_dir = variant_dir / "tex"
+    output_dir = variant_dir / "pdf"
+    tex_dir.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    for filename in (
+        "cv.tex",
+        "cv_full.tex",
+        "academic_cvstyle.tex",
+        "references.tex",
+        "first_author_roles.tex",
+        "significant_roles.tex",
+    ):
+        shutil.copy2(SOURCE_TEX / filename, tex_dir / filename)
+    if args.in_prep:
+        shutil.copy2(in_prep_path, tex_dir / "in_prep.tex")
+
+    count = 0
+    options = r"\def\localmanuscriptssection{}" + "\n"
+    if args.in_prep:
+        content = in_prep_path.read_text(encoding="utf-8")
+        count, content = prepare_in_prep(content)
+        (tex_dir / "in_prep.tex").write_text(content, encoding="utf-8")
+        options = (
+            r"\def\withinprep{}"
+            "\n"
+            r"\def\localmanuscriptssection{%"
+            "\n"
+            r"  \needspace{5\baselineskip}"
+            "\n"
+            r"  \subsection*{Manuscripts in preparation ("
+            + str(count)
+            + r")}"
+            "\n"
+            r"  \begin{publist}"
+            "\n"
+            r"    \input{in_prep}"
+            "\n"
+            r"  \end{publist}}"
+            "\n"
+        )
+    (tex_dir / "cv_options.tex").write_text(options, encoding="utf-8")
+
+    render_command = [
+        sys.executable,
+        str(ROOT / "scripts" / "render"),
+        "--output-dir",
+        str(tex_dir),
+    ]
+    if args.journal_metrics:
+        render_command.append("--journal-metrics")
+    run(render_command)
+
+    merge(
+        tex_dir / "significant_author.tex",
+        SOURCE_TEX / "significant_roles.tex",
+        tex_dir / "significant_author_full.tex",
+    )
+    merge(
+        tex_dir / "first_author.tex",
+        SOURCE_TEX / "first_author_roles.tex",
+        tex_dir / "first_author_full.tex",
+    )
+    merge(
+        tex_dir / "first_author_under_review.tex",
+        SOURCE_TEX / "first_author_roles.tex",
+        tex_dir / "first_author_under_review_full.tex",
+        allow_extra=True,
+    )
+    merge(
+        tex_dir / "first_author_refereed.tex",
+        SOURCE_TEX / "first_author_roles.tex",
+        tex_dir / "first_author_refereed_full.tex",
+        allow_extra=True,
+    )
+
+    run(
+        [
+            "tectonic",
+            "--outdir",
+            str(output_dir),
+            "cv_full.tex",
+        ],
+        cwd=tex_dir,
+    )
+    print(f"Local CV written to {output_dir / 'cv_full.pdf'}")
+
+
+if __name__ == "__main__":
+    main()
