@@ -86,7 +86,7 @@ def is_self_author(author):
     return SELF_AUTHOR in author
 
 
-def format_authors(authors):
+def format_authors(authors, first_author_only=False):
     formatted = list(authors)
     self_positions = [i for i, author in enumerate(formatted) if is_self_author(author)]
     if len(self_positions) != 1:
@@ -96,6 +96,9 @@ def format_authors(authors):
         )
     self_position = self_positions[0]
     formatted[self_position] = r"\textbf{Anand, Abhijeet}"
+
+    if first_author_only and len(formatted) > 1:
+        return formatted[0] + r"; \etal"
 
     if len(formatted) > 5:
         result = "; ".join(formatted[:5]) + r"; \etal"
@@ -139,10 +142,12 @@ def metric_suffix(pub, journal_details):
     return r"\ \textit{[" + "; ".join(parts) + "]}" if parts else ""
 
 
-def format_pub(pub, journal_details=None, include_journal_metrics=False):
+def format_pub(
+    pub, journal_details=None, include_journal_metrics=False, first_author_only=False
+):
     formatted = (
         r"\item "
-        + format_authors(pub["authors"])
+        + format_authors(pub["authors"], first_author_only)
         + f", {pub['year']}"
     )
 
@@ -232,9 +237,11 @@ def format_legacy_pub(pub, index, journal_details):
     return formatted
 
 
-def write_list(path, papers, journal_details, include_journal_metrics):
+def write_list(
+    path, papers, journal_details, include_journal_metrics, first_author_only=False
+):
     entries = [
-        format_pub(paper, journal_details, include_journal_metrics)
+        format_pub(paper, journal_details, include_journal_metrics, first_author_only)
         for paper in papers
     ]
     with open(path, "w", encoding="utf-8") as file:
@@ -369,6 +376,7 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
             group,
             journal_details,
             include_journal_metrics,
+            first_author_only=filename == "collaboration_author.tex",
         )
 
     # These two legacy files are also consumed by the unchanged resume build.
