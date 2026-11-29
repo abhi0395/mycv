@@ -34,6 +34,13 @@ methods informed by my experience developing and operating the DESI
 spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
+## Publication record:
+
+ 54 publications and preprints, including
+42 refereed papers (**5** *first-author*, with 1 under review and **8**
+*significant contributions*). Manuscripts in preparation are listed
+separately.
+
 # Academic Appointments and Selected Research Contributions
 
 <div class="cvitems">
@@ -406,15 +413,8 @@ Science Day 2026, IUCAA, Pune.
 
 # Publications
 
-Full publication list; publication status as of 2026-11-30. Titles link
-to the corresponding DOI. Individual citation counts, where supplied,
-link to NASA ADS (2026-11-30 snapshot). Manuscripts in preparation are
-not included in the publication counts.
-
-Publication record: 54 publications and preprints, including 42 refereed
-papers (5 first-author refereed; 1 first-author manuscript under review;
-8 selected co-authored publications with substantial contributions).
-Total citations: 8,599; h-index: 20.
+Full publication list; publication status as of 2026-11-30. Manuscripts
+in preparation are not included in the publication counts.
 
 ## First-author manuscript under review (1)
 

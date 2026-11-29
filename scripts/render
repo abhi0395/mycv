@@ -336,27 +336,14 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
     first_refereed_count = len(first_refereed)
     first_under_review_count = len(first_under_review)
 
-    summary = (
-        "Publication record: {total} publications and preprints, including "
-        "{refereed} refereed papers ({first_refereed} first-author refereed; "
-        "{first_review} first-author manuscript under review; "
-        "{significant} selected co-authored publications with substantial "
-        "contributions). Total citations: {citations:,}; h-index: {hindex}."
-    ).format(
-        total=len(papers),
-        refereed=refereed_count,
-        first_refereed=first_refereed_count,
-        first_review=first_under_review_count,
-        significant=len(significant),
-        citations=sum(citations),
-        hindex=hindex,
-    )
-    with open(os.path.join(output_dir, "pubs_summary.tex"), "w", encoding="utf-8") as file:
-        file.write(summary + "\n")
     with open(os.path.join(output_dir, "pub_cites.tex"), "w", encoding="utf-8") as file:
         file.write(f"\\def\\firstcites{{{first_cites}}}\n")
         file.write(f"\\def\\sigcites{{{significant_cites}}}\n")
         file.write(f"\\def\\collabcites{{{collaboration_cites}}}\n")
+        file.write(f"\\def\\npublications{{{len(papers)}}}\n")
+        file.write(f"\\def\\nrefereed{{{refereed_count}}}\n")
+        file.write(f"\\def\\totalcites{{{sum(citations):,}}}\n")
+        file.write(f"\\def\\hindex{{{hindex}}}\n")
         file.write(f"\\def\\nfirstreview{{{first_under_review_count}}}\n")
         file.write(f"\\def\\nfirstrefereed{{{first_refereed_count}}}\n")
         file.write(f"\\def\\nsignificant{{{len(significant)}}}\n")

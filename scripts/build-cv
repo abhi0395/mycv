@@ -78,6 +78,7 @@ def main():
         "cv.tex",
         "cv_full.tex",
         "academic_cvstyle.tex",
+        "pubs_summary.tex",
         "references.tex",
         "first_author_roles.tex",
         "significant_roles.tex",
