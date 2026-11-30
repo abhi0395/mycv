@@ -14,3 +14,12 @@ __pycache__
 *.fls
 *.synctex.gz
 cache
+.local-build/
+uci_reference/
+tex/in_prep.tex
+.env
+.env.*
+*.key
+*.pem
+.venv/
+/results/

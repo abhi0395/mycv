@@ -1,9 +1,21 @@
 #!/bin/sh -l
 set -e
 
-tectonic tex/cv.tex
+python scripts/render
 python scripts/merge-sig-roles
 python scripts/merge-first-roles
+python scripts/merge-sig-roles \
+  --papers tex/first_author_under_review.tex \
+  --roles tex/first_author_roles.tex \
+  --output tex/first_author_under_review_full.tex \
+  --allow-extra-roles
+python scripts/merge-sig-roles \
+  --papers tex/first_author_refereed.tex \
+  --roles tex/first_author_roles.tex \
+  --output tex/first_author_refereed_full.tex \
+  --allow-extra-roles
+
+tectonic tex/cv.tex
 tectonic tex/pubs.tex
 tectonic tex/cv_pubs.tex
 tectonic tex/biosketch.tex

@@ -1,35 +1,33 @@
-\documentclass[letterpaper,12pt,preprint]{article}
-
-\def\withfull{}
-\input{cvstyle}
-\chead{\deemph{Publication List}}
+\documentclass[letterpaper,12pt]{article}
+\input{academic_cvstyle}
+\newcommand{\lastupdatedate}{\today}
+\providecommand{\localmanuscriptssection}{}
 
 \begin{document}
-
+\section*{Publications}
+{\small Full publication list; publication status as of \lastupdatedate. Titles link to the corresponding DOI. Individual citation counts, where supplied, link to NASA ADS (\lastupdatedate\ snapshot). Manuscripts in preparation are not included in the publication counts.}
 \input{pub_cites}
-\subsection{Publications}
-\input{pubs_summary}
+\subsection*{First-author manuscript under review (\nfirstreview)}
+\begin{publist}
+\input{first_author_under_review_full}
+\end{publist}
+\subsection*{First-author refereed publications (\nfirstrefereed)}
+\begin{publist}
+\input{first_author_refereed_full}
+\end{publist}
+\needspace{8\baselineskip}
+\subsection*{Selected co-authored publications with substantial contributions (\nsignificant)}
+\begin{publist}
+\input{significant_author_full}
+\end{publist}
+\localmanuscriptssection
+\needspace{7\baselineskip}
+\subsection*{Other co-authored publications and preprints (\ncollaboration)}
+{\small All entries in this section include A. Anand as a co-author.}
+\begin{publist}[itemsep=1pt]
+\input{collaboration_author}
+\end{publist}
 
-\subsubsection{First-author publications (citations: \firstcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{first_author_full}
-  \else
-    \input{first_author}
-  \fi
-\end{list}
-
-\subsubsection{Selected significant contributions (citations: \sigcites)}
-\begin{list}{}{\cvlist}
-  \ifdefined\withfull
-    \input{significant_author_full}
-  \else
-    \input{significant_author}
-  \fi
-\end{list}
-
-\subsubsection{Collaboration papers (citations: \collabcites)}
-\begin{list}{}{\cvlist}
-  \input{collaboration_author}
-\end{list}
+\vspace{4pt}
+{\small\itshape Last updated: \lastupdatedate.}
 \end{document}

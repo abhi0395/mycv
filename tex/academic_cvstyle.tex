@@ -1,0 +1,43 @@
+\usepackage[margin=0.72in,footskip=0.36in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{enumitem,xcolor,titlesec,needspace,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{heading}{HTML}{20394C}
+\definecolor{linkcolor}{HTML}{244E70}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkcolor,
+    linkcolor=linkcolor,
+    pdftitle={Abhijeet Anand -- Curriculum Vitae},
+    pdfauthor={Abhijeet Anand}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\titleformat{\section}
+  {\large\bfseries\color{heading}}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{heading}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\newlist{cvitems}{itemize}{1}
+\setlist[cvitems]{label={},leftmargin=0pt,itemsep=2pt,topsep=2pt,parsep=0pt}
+\newlist{publist}{enumerate}{1}
+\setlist[publist]{label=\arabic*.,leftmargin=1.6em,labelsep=.45em,itemsep=4pt,topsep=2pt,parsep=0pt}
+
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\etal}{et al.}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small Abhijeet Anand}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\emergencystretch=1em
+\raggedbottom

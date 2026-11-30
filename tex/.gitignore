@@ -2,3 +2,10 @@ pubs_ref.tex
 pubs_submit.tex
 pubs_unref.tex
 resume.cls
+cv_options.tex
+first_author_full.tex
+first_author_under_review.tex
+first_author_refereed.tex
+first_author_under_review_full.tex
+first_author_refereed_full.tex
+significant_author_full.tex

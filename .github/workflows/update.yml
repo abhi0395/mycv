@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -42,7 +43,9 @@ jobs:
       - name: Push updated data files
         continue-on-error: true
         run: |
-          git add .
+          git add -u -- README.md data/pubs.json \
+            tex/pub_cites.tex tex/first_author.tex tex/significant_author.tex \
+            tex/collaboration_author.tex tex/pubs_ref.tex tex/pubs_unref.tex
           git -c user.name='gh-actions' -c user.email='gh-actions' commit -m "updating data"
           git push https://github.com/$GITHUB_REPOSITORY
       - name: Install tectonic
