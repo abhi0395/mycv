@@ -34,8 +34,7 @@ simulations and develop open-source software for precision spectroscopy.
 
 **Publication record:** 54 publications and preprints, including
 42 refereed papers (**5** *first-author*, with 1 under review and **8**
-*significant contributions*). Manuscripts in preparation are listed
-separately.
+*significant contributions*).
 
 ## Academic Appointments and Selected Research Contributions
 
@@ -335,6 +334,9 @@ contributed talk
 ### Research visits
 
 <div class="cvitems">
+
+Dec 2026: Max Planck Institute for Astrophysics, Garching, Germany — MPI
+Mobility Grant supported research visit
 
 Apr 2026: *Galaxy Formation and Evolution Group*, Indian Institute of
 Astrophysics, Bangalore, India — invited research visit
