@@ -13,8 +13,6 @@ I have made some modifications to include my one-page resume as well.
 
 ## Abhijeet Anand, PhD
 
-
-
 Independent Postdoctoral Fellow, Inter-University Centre for Astronomy
 and Astrophysics (IUCAA), Pune, India
 
@@ -25,7 +23,7 @@ USA
 [abhi0395.github.io](https://abhi0395.github.io/) \| [Google
 Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
 
-# Research Summary
+## Research Summary
 
 I study galaxy evolution and the cosmic baryon cycle through the
 distribution and physical state of circumgalactic and intergalactic gas.
@@ -34,20 +32,17 @@ methods informed by my experience developing and operating the DESI
 spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
-## Publication record:
-
- 54 publications and preprints, including
+**Publication record:** 54 publications and preprints, including
 42 refereed papers (**5** *first-author*, with 1 under review and **8**
 *significant contributions*). Manuscripts in preparation are listed
 separately.
 
-# Academic Appointments and Selected Research Contributions
+## Academic Appointments and Selected Research Contributions
 
 <div class="cvitems">
 
-## Independent Postdoctoral Fellow
+**Independent Postdoctoral Fellow**, IUCAA, Pune, India Dec 2025–present
 
-, IUCAA, Pune, India Dec 2025–present
 - Developing and extending `nmfqsofit`, a survey-agnostic, open-source
   pipeline for automated and robust quasar continuum modeling across
   large spectroscopic surveys.
@@ -59,14 +54,10 @@ separately.
 - Developing research on cold gas and diffuse circumgalactic emission
   with DESI; co-mentoring graduate and visiting research students.
 
-## Affiliate Postdoctoral Fellow
-
-, Lawrence Berkeley National Laboratory
+**Affiliate Postdoctoral Fellow**, Lawrence Berkeley National Laboratory
 Feb 2026–present
 
-## Postdoctoral Fellow
-
-, Lawrence Berkeley National Laboratory Sep
+**Postdoctoral Fellow**, Lawrence Berkeley National Laboratory Sep
 2022–Oct 2025
 
 - Independently conceived and led a [DESI study of 101,487 C IV
@@ -81,47 +72,37 @@ Feb 2026–present
 - DESI spectroscopic pipeline support scientist; led development of
   cross-camera coaddition and spectral model reconstruction routines.
 
-## IMPRS Doctoral Fellow
-
-, Max Planck Institute for Astrophysics Sep
+**IMPRS Doctoral Fellow**, Max Planck Institute for Astrophysics Sep
 2018–Jul 2022
 
 - Characterized cool circumgalactic gas around galaxies and clusters
   using SDSS spectroscopy and the DESI Legacy Imaging Surveys; developed
   the initial `qsoabsfind` software.
 
-## UGC Junior Research Fellow
-
-, National Institute of Advanced Studies,
+**UGC Junior Research Fellow**, National Institute of Advanced Studies,
 Bangalore Sep 2017–Jul 2018
 
 </div>
 
-# Education
+## Education
 
 <div class="cvitems">
 
-## PhD in Astrophysics
-
-, Ludwig Maximilian University of Munich / Max
+**PhD in Astrophysics**, Ludwig Maximilian University of Munich / Max
 Planck Institute for Astrophysics, Germany (*magna cum laude*), 2022.  
 Thesis: [Probing cool and warm circumgalactic gas in galaxies and
 clusters with large spectroscopic and imaging
 surveys](https://edoc.ub.uni-muenchen.de/30337/). Advisors: Guinevere
 Kauffmann and Dylan Nelson.
 
-## MS in Physics
-
-, Indian Institute of Science, Bangalore, India, 2017
+**MS in Physics**, Indian Institute of Science, Bangalore, India, 2017
 (Grade: 7.0/8).  
 Thesis: [A sensitive search for H I 21 cm emission from super disks in
 radio
 galaxies](https://raw.githubusercontent.com/abhi0395/mycv/main/files/MS_thesis.pdf).
 Advisor: Nirupam Roy.
 
-## BSc (Research) in Physics
-
-, Indian Institute of Science, Bangalore,
+**BSc (Research) in Physics**, Indian Institute of Science, Bangalore,
 India, 2016 (Grade: 6.6/8).  
 Thesis: [Sources of Continuum Opacity in Hydrogen deficient
 stars](https://raw.githubusercontent.com/abhi0395/mycv/main/files/BS_thesis.pdf).
@@ -129,19 +110,15 @@ Advisor: Gajendra Pandey (Indian Institute of Astrophysics).
 
 </div>
 
-# Competitive Funding and Fellowships
+## Competitive Funding and Fellowships
 
 <div class="cvitems">
 
-## Max Planck–India Mobility Grant
-
-, Max Planck Society (2026–2029; EUR
+**Max Planck–India Mobility Grant**, Max Planck Society (2026–2029; EUR
 15,000 total over three funded years). Supports research collaboration
 and visits to Germany.
 
-## IUCAA Independent Postdoctoral Fellowship
-
- (2025–2028).
+**IUCAA Independent Postdoctoral Fellowship** (2025–2028).
 
 DESI Early Career Travel Grant (2024–2025).
 
@@ -156,7 +133,7 @@ Government of India (2012–2017).
 
 </div>
 
-# Honors and Recognition
+## Honors and Recognition
 
 <div class="cvitems">
 
@@ -172,33 +149,25 @@ Prize](https://aas.org/press/desi-collaboration-receive-2026-berkeley-prize)
 
 </div>
 
-# Scientific Software, Survey Infrastructure, and Data Products
+## Scientific Software, Survey Infrastructure, and Data Products
 
 <div class="cvitems">
 
-## [qsoabsfind](https://github.com/abhi0395/qsoabsfind)
-
- — Sole
+**[qsoabsfind](https://github.com/abhi0395/qsoabsfind)** — Sole
 developer and maintainer of an open-source framework for detecting and
 characterizing metal absorption systems in low-resolution quasar
 spectra.
 
-## [nmfqsofit](https://github.com/abhi0395/nmfqsofit)
-
- — Sole developer
+**[nmfqsofit](https://github.com/abhi0395/nmfqsofit)** — Sole developer
 and maintainer of a non-negative matrix factorization framework for
 automated quasar continuum modeling.
 
-## [redrock](https://github.com/desihub/redrock)
-
- — Led implementation
+**[redrock](https://github.com/desihub/redrock)** — Led implementation
 of archetype-based galaxy redshift fitting, including bounded-variable
 least squares and linear combinations of neighboring archetypes;
 developed and validated DESI-based archetypes.
 
-## [desispec](https://github.com/desihub/desispec)
-
- — Pipeline developer
+**[desispec](https://github.com/desihub/desispec)** — Pipeline developer
 and support scientist; contributed to daily processing, resolution of
 nightly failures, cross-camera coaddition, spectral model
 reconstruction, and software development.
@@ -218,66 +187,52 @@ catalog](https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/)** — Led
 development of a public catalog of Mg II and Fe II absorption systems
 with characterized selection functions.
 
-## Computational expertise:
-
- Python, statistical inference, scalable
+**Computational expertise:** Python, statistical inference, scalable
 spectroscopic analysis, Git, and high-performance computing
 (Slurm/[NERSC](https://www.nersc.gov/)).
 
 </div>
 
-# Teaching, Mentoring, and Supervision
+## Teaching, Mentoring, and Supervision
 
-## PhD research co-mentoring
+### PhD research co-mentoring
 
 <div class="cvitems">
 
-## Priya Sharma
-
- (PhD, Central University of Himachal Pradesh):
+**Priya Sharma** (PhD, Central University of Himachal Pradesh):
 Co-mentoring with Prof. Sowgat Muzahid on the nature of cold, shielded
 metal gas in and around galaxies (2026–present).
 
-## Paryag Sharma
-
- (PhD, Central University of Himachal Pradesh):
+**Paryag Sharma** (PhD, Central University of Himachal Pradesh):
 Co-mentoring with Prof. Raghunathan Srianand and Prof. Hum Chand on the
 circumgalactic medium of quasars using SDSS and DESI data
 (2026–present).
 
-## Joanne Tan
-
- (PhD, Max Planck Institute for Astrophysics): Co-mentored
+**Joanne Tan** (PhD, Max Planck Institute for Astrophysics): Co-mentored
 with Dr. Thorsten Naab on metal absorbers in the TNG100 simulation
 (2025–2026; now a postdoctoral researcher at ASIAA, Taiwan).
 
 </div>
 
-## Master’s research co-mentoring
+### Master’s research co-mentoring
 
 <div class="cvitems">
 
-## Suman Sourav Biswal
-
- (MS, IISER Berhampur): Co-mentored with Prof.
+**Suman Sourav Biswal** (MS, IISER Berhampur): Co-mentored with Prof.
 Sowgat Muzahid on a project characterizing neutral gas in the ISM of
 nearby galaxies (Jun–Aug 2026; IUCAA Visiting Students Programme).
 
-## Roshna V
-
- (MSc, Central University of Andhra Pradesh): Co-mentored
+**Roshna V** (MSc, Central University of Andhra Pradesh): Co-mentored
 with Prof. Sowgat Muzahid on a data-driven approach to modeling quasar
 continua (Jun–Aug 2026; IUCAA Visiting Students Programme).
 
 </div>
 
-## Undergraduate research supervision and teaching
+### Undergraduate research supervision and teaching
 
 <div class="cvitems">
 
-## Corey Dodeson
-
- (Undergraduate, UC Berkeley): Supervised a short-term
+**Corey Dodeson** (Undergraduate, UC Berkeley): Supervised a short-term
 reading project on the circumgalactic medium (2023).
 
 Online physics tutor, E-acharya, an initiative supporting students in
@@ -286,13 +241,11 @@ suburban and rural areas of Bihar, India; taught more than 20 students
 
 </div>
 
-# Professional Service and Scientific Collaborations
+## Professional Service and Scientific Collaborations
 
 <div class="cvitems">
 
-## Scientific reviewing:
-
- ESO observing proposal reviewer (2026);
+**Scientific reviewing:** ESO observing proposal reviewer (2026);
 referee for *Nature Astronomy* (2026–present), *Astronomy &
 Astrophysics* and *The Astrophysical Journal* (2023–present); internal
 reviewer for DESI collaboration papers (2023–present).
@@ -315,9 +268,9 @@ surveY), proposed Roman Space Telescope survey concept (2024–present).
 
 </div>
 
-# Selected Scientific Talks and Research Visits
+## Selected Scientific Talks and Research Visits
 
-## Invited talks and seminars
+### Invited talks and seminars
 
 <div class="cvitems">
 
@@ -365,7 +318,7 @@ seminar
 
 </div>
 
-## Contributed conference talks
+### Contributed conference talks
 
 <div class="cvitems">
 
@@ -379,7 +332,7 @@ contributed talk
 
 </div>
 
-## Research visits
+### Research visits
 
 <div class="cvitems">
 
@@ -391,7 +344,7 @@ University of Heidelberg, Heidelberg, Germany — research visit
 
 </div>
 
-# Outreach and Public Engagement
+## Outreach and Public Engagement
 
 <div class="cvitems">
 
@@ -411,12 +364,12 @@ Science Day 2026, IUCAA, Pune.
 
 </div>
 
-# Publications
+## Publications
 
 Full publication list; publication status as of 2026-11-30. Manuscripts
 in preparation are not included in the publication counts.
 
-## First-author manuscript under review (1)
+### First-author manuscript under review (1)
 
 <div class="publist">
 
@@ -425,13 +378,9 @@ Intervening NaI Absorbers: Incidence and Cosmic Evolution with
 DESI](https://doi.org/10.48550/arXiv.2609.26794), ArXiv,
 arXiv:2609.26794, [arXiv:2609.26794](https://arxiv.org/abs/2609.26794)
 
-*Contribution:* Independently initiated and led the first large blind
-survey of intervening Na I absorbers, measuring their low-redshift
-incidence and cosmic evolution.
-
 </div>
 
-## First-author refereed publications (5)
+### First-author refereed publications (5)
 
 <div class="publist">
 
@@ -443,10 +392,6 @@ Journal, **990**, 151,
 [arXiv:2504.20299](https://arxiv.org/abs/2504.20299) \[[8
 citations](https://ui.adsabs.harvard.edu/abs/2025ApJ...990..151A)\]
 
-*Contribution:* Independently conceived and led the study, developed the
-methodology, constructed a catalog of 101,487 C IV absorbers, and
-measured the cosmic evolution of their incidence and mass density.
-
 **Anand, Abhijeet**; Guy, Julien; Bailey, Stephen; Moustakas, John;
 Aguilar, J.; et al., 2024, [Archetype-based Redshift Estimation for the
 Dark Energy Spectroscopic Instrument
@@ -454,11 +399,6 @@ Survey](https://doi.org/10.3847/1538-3881/ad60c2), The Astronomical
 Journal, **168**, 124,
 [arXiv:2405.19288](https://arxiv.org/abs/2405.19288) \[[60
 citations](https://ui.adsabs.harvard.edu/abs/2024AJ....168..124A)\]
-
-*Contribution:* Led algorithm and software development, implementing
-bounded-variable least squares (BVLS) and flexible combinations of
-archetypes in DESI redshift fitting; reduced catastrophic failures by
-10–30% in validation samples.
 
 **Anand, Abhijeet**; Kauffmann, Guinevere; & Nelson, Dylan, 2022, [Cool
 circumgalactic gas in galaxy clusters: connecting the DESI legacy
@@ -468,10 +408,6 @@ the Royal Astronomical Society, **513**, 3210,
 [arXiv:2201.07811](https://arxiv.org/abs/2201.07811) \[[33
 citations](https://ui.adsabs.harvard.edu/abs/2022MNRAS.513.3210A)\]
 
-*Contribution:* Mapped cool gas in galaxy clusters, showing that
-absorbers lie near member galaxies but are unrelated to their star
-formation, consistent with gas stripped from infalling satellites.
-
 **Anand, Abhijeet**; Nelson, Dylan; & Kauffmann, Guinevere, 2021,
 [Characterizing the abundance, properties, and kinematics of the cool
 circumgalactic medium of galaxies in absorption with SDSS
@@ -480,10 +416,6 @@ Royal Astronomical Society, **504**, 65,
 [arXiv:2103.15842](https://arxiv.org/abs/2103.15842) \[[69
 citations](https://ui.adsabs.harvard.edu/abs/2021MNRAS.504...65A)\]
 
-*Contribution:* Constructed a large SDSS Mg II absorber sample and
-characterized the spatial distribution and kinematics of cool gas around
-star-forming and passive galaxies.
-
 **Anand, Abhijeet**; Roy, Nirupam; & Gopal-Krishna, 2019, [Search for H
 I emission from superdisk candidates associated with radio
 galaxies](https://doi.org/10.1088/1674-4527/19/6/83), Research in
@@ -491,12 +423,9 @@ Astronomy and Astrophysics, **19**, 083,
 [arXiv:1812.06875](https://arxiv.org/abs/1812.06875) \[[3
 citations](https://ui.adsabs.harvard.edu/abs/2019RAA....19...83A)\]
 
-*Contribution:* Analyzed VLA observations and led the interpretation and
-writing of the H I 21-cm study conducted as part of my MS thesis.
-
 </div>
 
-## Selected co-authored publications with substantial contributions (8)
+### Selected co-authored publications with substantial contributions (8)
 
 <div class="publist">
 
@@ -506,9 +435,6 @@ Fitting for the Dark Energy Spectroscopic
 Instrument](https://doi.org/10.48550/arXiv.2611.23636), ArXiv,
 arXiv:2611.23636, [arXiv:2611.23636](https://arxiv.org/abs/2611.23636)
 
-*Contribution:* Developed the DESI-based archetypes and validated
-Redrock’s archetype-fitting performance on DESI data.
-
 Napolitano, Lucas; Myers, Adam D.; Tedeschi, Adam; **Anand, Abhijeet**;
 Herrera-Alcantar, Hiram K.; et al., 2026, [The Composite Spectrum of QSO
 Absorption Line Systems in DESI
@@ -516,10 +442,6 @@ DR2](https://doi.org/10.3847/1538-3881/aea6da), The Astronomical
 Journal, **172**, 250,
 [arXiv:2512.02992](https://arxiv.org/abs/2512.02992) \[[1
 citation](https://ui.adsabs.harvard.edu/abs/2026AJ....172..250N)\]
-
-*Contribution:* Contributed to absorber selection for the stacking
-analysis and served as an internal reviewer during the
-collaboration-wide review.
 
 Lan, Ting-Wen; Prochaska, J. Xavier; Aguilar, J.; Ahlen, S.; **Anand,
 Abhijeet**; et al., 2026, [The Multiphase Circumgalactic Medium of DESI
@@ -529,9 +451,6 @@ Journal, **1012**, 55,
 [arXiv:2511.03195](https://arxiv.org/abs/2511.03195) \[[5
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1012...55L)\]
 
-*Contribution:* Contributed to C IV column-density measurements and to
-interpreting the results in the context of previous CGM studies.
-
 Galiullin, Ilkham; Rodriguez, Antonio C.; El-Badry, Kareem; Szkody,
 Paula; **Anand, Abhijeet**; et al., 2024, [Searching for new cataclysmic
 variables in the Chandra Source
@@ -539,10 +458,6 @@ Catalog](https://doi.org/10.1051/0004-6361/202450734), Astronomy and
 Astrophysics, **690**, A374,
 [arXiv:2408.00078](https://arxiv.org/abs/2408.00078) \[[9
 citations](https://ui.adsabs.harvard.edu/abs/2024A&A...690A.374G)\]
-
-*Contribution:* Contributed to cross-matching Chandra sources with SDSS
-and DESI EDR data, leading to the identification of new cataclysmic
-variables.
 
 Wu, Xuanyi; Cai, Z.; Lan, T.-W.; Zou, S.; **Anand, Abhijeet**; et al.,
 2025, [Tracing the Evolution of the Cool Gas in CGM and IGM Environments
@@ -552,9 +467,6 @@ Astrophysical Journal, **983**, 186,
 [arXiv:2407.17809](https://arxiv.org/abs/2407.17809) \[[16
 citations](https://ui.adsabs.harvard.edu/abs/2025ApJ...983..186W)\]
 
-*Contribution:* Contributed to the discussion and interpretation of the
-results in the context of the CGM of emission-line galaxies.
-
 Chang, Yu-Ling; Lan, Ting-Wen; Prochaska, J. Xavier; Napolitano, Lucas;
 **Anand, Abhijeet**; et al., 2024, [Probing the Impact of Radio-mode
 Feedback on the Properties of the Cool Circumgalactic
@@ -562,10 +474,6 @@ Medium](https://doi.org/10.3847/1538-4357/ad6c44), The Astrophysical
 Journal, **974**, 191,
 [arXiv:2405.08314](https://arxiv.org/abs/2405.08314) \[[9
 citations](https://ui.adsabs.harvard.edu/abs/2024ApJ...974..191C)\]
-
-*Contribution:* Contributed to the writing and interpretation of gas
-profiles around luminous red galaxies in the context of previous
-studies.
 
 Napolitano, Lucas; Pandey, Agnesh; Myers, Adam D.; Lan, Ting-Wen;
 **Anand, Abhijeet**; et al., 2023, [Detecting and Characterizing Mg II
@@ -575,9 +483,6 @@ Journal, **166**, 99,
 [arXiv:2305.20016](https://arxiv.org/abs/2305.20016) \[[33
 citations](https://ui.adsabs.harvard.edu/abs/2023AJ....166...99N)\]
 
-*Contribution:* Contributed to algorithm development and to the physical
-interpretation of Mg II absorbers detected in early DESI quasar data.
-
 Ayromlou, Mohammadreza; Kauffmann, Guinevere; **Anand, Abhijeet**; &
 White, Simon D. M., 2023, [The physical origin of galactic conformity:
 from theory to observation](https://doi.org/10.1093/mnras/stac3637),
@@ -585,12 +490,9 @@ Monthly Notices of the Royal Astronomical Society, **519**, 1913,
 [arXiv:2207.02218](https://arxiv.org/abs/2207.02218) \[[34
 citations](https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1913A)\]
 
-*Contribution:* Contributed to comparing galactic conformity in
-simulations with observations from the Legacy Imaging Surveys and SDSS.
-
 </div>
 
-## Other co-authored publications and preprints (40)
+### Other co-authored publications and preprints (40)
 
 All entries in this section include A. Anand as a co-author.
 
