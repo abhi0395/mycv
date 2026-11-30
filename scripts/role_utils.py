@@ -116,7 +116,7 @@ def render_with_roles(papers_path, roles_path, output_path, warn_extra_roles=Tru
         blocks.extend((paper, ""))
         role = roles.get(arxiv_id)
         if role:
-            blocks.extend((r"\par\textit{Contribution:} " + role, ""))
+            blocks.extend((r"\par{\small\textit{Contribution:} " + role + r"\par}", ""))
 
     with open(output_path, "w", encoding="utf-8") as file:
         file.write("\n".join(blocks).rstrip() + "\n")
