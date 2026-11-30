@@ -602,7 +602,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...04..004Z)\]
 Ebina, H.; et al., 2026, [Clustering analysis of medium-band selected
 high-redshift galaxies](https://doi.org/10.1088/1475-7516/2026/03/019),
 Journal of Cosmology and Astroparticle Physics, **2026**, 019,
-[arXiv:2509.26467](https://arxiv.org/abs/2509.26467) \[[7
+[arXiv:2509.26467](https://arxiv.org/abs/2509.26467) \[[8
 citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...03..019E)\]
 
 Treiber, Helena; et al., 2026, [Dwarf Galaxy Halo Masses from
@@ -663,7 +663,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...12..053H)\]
 DESI Collaboration; et al., 2026, [Data Release 1 of the Dark Energy
 Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ae4c43), The
 Astronomical Journal, **171**, 285,
-[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[769
+[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[775
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
@@ -683,28 +683,28 @@ Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1925
+\[[1933
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
 from the full-shape modeling of clustering
 measurements](https://doi.org/10.1088/1475-7516/2025/07/028), Journal of
 Cosmology and Astroparticle Physics, **2025**, 028,
-[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[429
+[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[431
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..028A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/09/008), Journal of
 Cosmology and Astroparticle Physics, **2025**, 008,
-[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[241
+[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[243
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...09..008A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 II: sample definitions,
 characteristics, and two-point clustering
 statistics](https://doi.org/10.1088/1475-7516/2025/07/017), Journal of
 Cosmology and Astroparticle Physics, **2025**, 017,
-[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[158
+[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[159
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..017A)\]
 
 Scholte, Dirk; et al., 2024, [The atomic gas sequence and
@@ -725,7 +725,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2117
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2121
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
@@ -739,7 +739,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 III: baryon acoustic oscillations
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/04/012), Journal of
 Cosmology and Astroparticle Physics, **2025**, 012,
-[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[598
+[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[600
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...04..012A)\]
 
 Han, Jiwon Jesse; et al., 2023, [NANCY: Next-generation All-sky
