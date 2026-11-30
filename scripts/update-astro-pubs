@@ -21,12 +21,14 @@ def fix_latex_typesetting(sorted_papers):
     return sorted_papers
 
 def remove_arxiv_duplicates(sorted_papers):
-    """Deduplicate by title and first author, preferring published records."""
+    """Deduplicate by arXiv ID or title and first author, preferring published records."""
     def normalize_title(title):
         title = ' '.join(title.casefold().replace('$', '').split())
         return re.sub(r'\s*~\s*', '~', title)
 
     papers_by_key = {}
+    titles = {}
+    arxiv_ids = {}
 
     for item in sorted_papers:
         if item["doctype"] in ["inproceedings", "phdthesis"]:
@@ -36,23 +38,32 @@ def remove_arxiv_duplicates(sorted_papers):
         if not title or not authors or not authors[0].strip():
             raise ValueError("A paper must have a title and first author for deduplication")
         first_author = ' '.join(authors[0].casefold().split())
-        key = (title, first_author)
+        title_key = (title, first_author)
+        arxiv_id = re.sub(r'v\d+$', '', item.get("arxiv") or "", flags=re.IGNORECASE)
+        title_match = titles.get(title_key)
+        arxiv_match = arxiv_ids.get(arxiv_id) if arxiv_id else None
+        if title_match is not None and arxiv_match is not None and title_match != arxiv_match:
+            raise ValueError(f"Conflicting duplicate matches for: {item['title']}")
+        key = arxiv_match if arxiv_match is not None else title_match
 
-        if key not in papers_by_key:
+        if key is None:
+            key = len(papers_by_key)
             papers_by_key[key] = item
-            continue
-
-        existing = papers_by_key[key]
-        existing_published = existing["volume"] is not None
-        item_published = item["volume"] is not None
-        replace = (item_published and not existing_published) or (
-            not existing_published and not item_published
-            and item["pubdate"] > existing["pubdate"]
-        )
-        kept, removed = (item, existing) if replace else (existing, item)
-        if not kept.get("arxiv") and removed.get("arxiv"):
-            kept["arxiv"] = removed["arxiv"]
-        papers_by_key[key] = kept
+        else:
+            existing = papers_by_key[key]
+            existing_published = existing["volume"] is not None
+            item_published = item["volume"] is not None
+            replace = (item_published and not existing_published) or (
+                not existing_published and not item_published
+                and item["pubdate"] > existing["pubdate"]
+            )
+            kept, removed = (item, existing) if replace else (existing, item)
+            if not kept.get("arxiv") and removed.get("arxiv"):
+                kept["arxiv"] = removed["arxiv"]
+            papers_by_key[key] = kept
+        titles[title_key] = key
+        if arxiv_id:
+            arxiv_ids[arxiv_id] = key
 
     return sorted(papers_by_key.values(), key=itemgetter("pubdate"), reverse=True)
 
