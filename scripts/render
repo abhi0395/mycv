@@ -350,6 +350,15 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
         file.write(f"\\def\\nfirstrefereed{{{first_refereed_count}}}\n")
         file.write(f"\\def\\nsignificant{{{len(significant)}}}\n")
         file.write(f"\\def\\ncollaboration{{{len(collaboration)}}}\n")
+        if first_under_review_count:
+            file.write(r"\def\firstreviewsummary{, with \nfirstreview\ under review}" + "\n")
+            file.write(
+                r"\def\firstreviewsection#1{\subsection*{First-author manuscript under review "
+                r"(\nfirstreview)}\begin{publist}#1\end{publist}}" + "\n"
+            )
+        else:
+            file.write("\\def\\firstreviewsummary{}\n")
+            file.write("\\def\\firstreviewsection#1{}\n")
 
     journal_details = load_journal_details(metrics_path)
     legacy_journal_details = load_journal_details(metrics_path, normalize_names=False)

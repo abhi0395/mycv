@@ -139,9 +139,6 @@ def main():
         tex_dir / "first_author_under_review_full.tex",
         allow_extra=True,
     )
-    under_review_full = tex_dir / "first_author_under_review_full.tex"
-    if not under_review_full.read_text(encoding="utf-8").strip():
-        under_review_full.write_text(r"\item[]\strut" + "\n", encoding="utf-8")
     merge(
         tex_dir / "first_author_refereed.tex",
         SOURCE_TEX / "first_author_roles.tex",

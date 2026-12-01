@@ -9,9 +9,6 @@ python scripts/merge-sig-roles \
   --roles tex/first_author_roles.tex \
   --output tex/first_author_under_review_full.tex \
   --allow-extra-roles
-if ! grep -q '[^[:space:]]' tex/first_author_under_review_full.tex; then
-  printf '\\item[]\\strut\n' > tex/first_author_under_review_full.tex
-fi
 python scripts/merge-sig-roles \
   --papers tex/first_author_refereed.tex \
   --roles tex/first_author_roles.tex \

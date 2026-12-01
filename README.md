@@ -33,8 +33,8 @@ spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
 **Publication record:** 54 publications and preprints, including
-43 refereed papers (**6** *first-author*, with 0 under review and **8**
-*significant contributions*).
+43 refereed papers (**6** *first-author* and **8** *significant
+contributions*).
 
 ## Academic Appointments and Selected Research Contributions
 
@@ -370,12 +370,6 @@ Science Day 2026, IUCAA, Pune.
 
 Full publication list; publication status as of 2026-12-01. Manuscripts
 in preparation are not included in the publication counts.
-
-### First-author manuscript under review (0)
-
-<div class="publist">
-
-</div>
 
 ### First-author refereed publications (6)
 

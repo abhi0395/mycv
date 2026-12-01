@@ -106,7 +106,7 @@ class PublicationTransitionTests(unittest.TestCase):
             summary = output / "pubs_summary.tex"
             summary.write_text((ROOT / "tex" / "pubs_summary.tex").read_text())
             original_summary = summary.read_text()
-            self.assertIn(r"\nfirstreview", original_summary)
+            self.assertIn(r"\firstreviewsummary", original_summary)
             self.assertIn(r"\nfirstrefereed", original_summary)
             self.assertIn(r"\nrefereed", original_summary)
 
@@ -125,6 +125,12 @@ class PublicationTransitionTests(unittest.TestCase):
 
                     counts = (output / "pub_cites.tex").read_text()
                     self.assertIn(r"\def\nfirstreview{" + str(expected_review) + "}", counts)
+                    if expected_review:
+                        self.assertIn(r"\def\firstreviewsummary{, with \nfirstreview\ under review}", counts)
+                        self.assertIn(r"\def\firstreviewsection#1{\subsection*", counts)
+                    else:
+                        self.assertIn(r"\def\firstreviewsummary{}", counts)
+                        self.assertIn(r"\def\firstreviewsection#1{}", counts)
                     self.assertIn(r"\def\nfirstrefereed{" + str(expected_refereed) + "}", counts)
                     self.assertIn(r"\def\nrefereed{" + str(expected_refereed) + "}", counts)
                     self.assertIn(r"\def\npublications{1}", counts)
