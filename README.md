@@ -251,10 +251,11 @@ reviewer for DESI collaboration papers (2023–present).
 
 Core committee member, IUCAA Computing Facilities (2026–2027).
 
-Core committee member, [DESI Professional Development
-Committee](https://desi.lbl.gov/trac/wiki/PublicPages/Contacts#ProfessionalDevelopmentCommittee)
-(2024–2025); contributed to early-career support and mentoring
-initiatives.
+Core committee member, [DESI Professional Development Committee
+(formerly DEI
+Committee)](https://desi.lbl.gov/trac/wiki/PublicPages/Contacts#ProfessionalDevelopmentCommittee)
+(2024–2025); contributed to early-career professional development,
+mentoring, and inclusive research initiatives.
 
 Co-organizer, [INPA Weekly Seminar](https://inpa.lbl.gov/events/),
 Physics Division, Lawrence Berkeley National Laboratory (2023–2024).
