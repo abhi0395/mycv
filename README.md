@@ -33,7 +33,7 @@ spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
 **Publication record:** 54 publications and preprints, including
-42 refereed papers (**5** *first-author*, with 1 under review and **8**
+43 refereed papers (**6** *first-author*, with 0 under review and **8**
 *significant contributions*).
 
 ## Academic Appointments and Selected Research Contributions
@@ -371,20 +371,20 @@ Science Day 2026, IUCAA, Pune.
 Full publication list; publication status as of 2026-12-01. Manuscripts
 in preparation are not included in the publication counts.
 
-### First-author manuscript under review (1)
+### First-author manuscript under review (0)
 
 <div class="publist">
-
-**Anand, Abhijeet**; & Muzahid, Sowgat, 2026, [The First Blind Survey of
-Intervening NaI Absorbers: Incidence and Cosmic Evolution with
-DESI](https://doi.org/10.48550/arXiv.2609.26794), ArXiv,
-arXiv:2609.26794, [arXiv:2609.26794](https://arxiv.org/abs/2609.26794)
 
 </div>
 
-### First-author refereed publications (5)
+### First-author refereed publications (6)
 
 <div class="publist">
+
+**Anand, Abhijeet**; & Muzahid, Sowgat, 2026, The First Blind Survey of
+Intervening NaI Absorbers: Incidence and Cosmic Evolution with DESI, The
+Astrophysical Journal,
+[arXiv:2609.26794](https://arxiv.org/abs/2609.26794) *(accepted in ApJ)*
 
 **Anand, Abhijeet**; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brodzeller,
 A.; et al., 2025, [The Cosmic Evolution of C IV Absorbers at 1.4 \< z \<

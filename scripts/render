@@ -182,6 +182,8 @@ def format_pub(
         )
     if include_journal_metrics and journal_details:
         formatted += metric_suffix(pub, journal_details)
+    if pub.get("status"):
+        formatted += r" \textit{(" + pub["status"] + ")}"
     return formatted
 
 

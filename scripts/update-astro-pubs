@@ -68,6 +68,24 @@ def remove_arxiv_duplicates(sorted_papers):
     return sorted(papers_by_key.values(), key=itemgetter("pubdate"), reverse=True)
 
 
+def preserve_manual_status(papers, existing_papers):
+    """Keep local acceptance metadata until ADS reports the journal record."""
+    overrides = {
+        paper["arxiv"]: paper
+        for paper in existing_papers
+        if paper.get("arxiv") and paper.get("status")
+    }
+    for paper in papers:
+        existing = overrides.get(paper.get("arxiv"))
+        if existing is None:
+            continue
+        paper["status"] = existing["status"]
+        if existing["doctype"] == "article" and paper["doctype"] == "eprint":
+            for field in ("doctype", "doi", "page", "pub", "volume"):
+                paper[field] = existing.get(field)
+    return papers
+
+
 here = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location(
     "utf8totex", os.path.join(here, "utf8totex.py")
@@ -171,7 +189,12 @@ if __name__ == "__main__":
         with open("data/pubs.json") as f:
             papers = json.load(f)
     else:
+        existing_papers = []
+        if os.path.isfile("data/pubs.json"):
+            with open("data/pubs.json") as f:
+                existing_papers = json.load(f)
         papers = get_papers("Anand, Abhijeet")
+        papers = preserve_manual_status(papers, existing_papers)
     papers = remove_arxiv_duplicates(fix_latex_typesetting(papers))
     with open("data/pubs.json", "w") as f:
         json.dump(papers, f, sort_keys=True, indent=2, separators=(",", ": "))

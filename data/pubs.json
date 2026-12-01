@@ -680,12 +680,13 @@
       "Muzahid, Sowgat"
     ],
     "citations": 0,
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2609.26794",
-    "page": "arXiv:2609.26794",
-    "pub": "arXiv e-prints",
+    "doctype": "article",
+    "doi": null,
+    "page": null,
+    "pub": "The Astrophysical Journal",
     "pubdate": "2026-09-00",
     "title": "The First Blind Survey of Intervening NaI Absorbers: Incidence and Cosmic Evolution with DESI",
+    "status": "accepted in ApJ",
     "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260926794A",
     "volume": null,
     "year": "2026"

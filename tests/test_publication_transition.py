@@ -44,6 +44,45 @@ def ads_record(**changes):
 
 
 class PublicationTransitionTests(unittest.TestCase):
+    def test_manual_acceptance_survives_until_ads_has_a_journal_record(self):
+        accepted = {
+            "arxiv": "2609.26794",
+            "doctype": "article",
+            "doi": None,
+            "page": None,
+            "pub": "The Astrophysical Journal",
+            "status": "accepted in ApJ",
+            "volume": None,
+        }
+        eprint = {
+            "arxiv": "2609.26794",
+            "doctype": "eprint",
+            "doi": "10.48550/arXiv.2609.26794",
+            "page": "arXiv:2609.26794",
+            "pub": "arXiv e-prints",
+            "volume": None,
+        }
+
+        updated = update.preserve_manual_status([eprint], [accepted])[0]
+
+        self.assertEqual(updated["doctype"], "article")
+        self.assertEqual(updated["pub"], "The Astrophysical Journal")
+        self.assertEqual(updated["status"], "accepted in ApJ")
+        self.assertIsNone(updated["doi"])
+        self.assertIsNone(updated["volume"])
+
+        journal = {
+            **eprint,
+            "doctype": "article",
+            "doi": "10.1234/journal",
+            "page": "42",
+            "volume": "1000",
+        }
+        updated_journal = update.preserve_manual_status([journal], [accepted])[0]
+        self.assertEqual(updated_journal["doi"], "10.1234/journal")
+        self.assertEqual(updated_journal["volume"], "1000")
+        self.assertEqual(updated_journal["status"], "accepted in ApJ")
+
     def test_ads_journal_record_moves_first_author_and_updates_counts(self):
         preprint = ads_record()
         published = ads_record(
