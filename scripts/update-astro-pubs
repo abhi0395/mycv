@@ -81,7 +81,7 @@ def preserve_manual_status(papers, existing_papers):
             continue
         paper["status"] = existing["status"]
         if existing["doctype"] == "article" and paper["doctype"] == "eprint":
-            for field in ("doctype", "doi", "page", "pub", "volume"):
+            for field in ("doctype", "page", "pub", "volume"):
                 paper[field] = existing.get(field)
     return papers
 

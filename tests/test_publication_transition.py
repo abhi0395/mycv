@@ -44,7 +44,7 @@ def ads_record(**changes):
 
 
 class PublicationTransitionTests(unittest.TestCase):
-    def test_manual_acceptance_survives_until_ads_has_a_journal_record(self):
+    def test_manual_acceptance_survives_without_overwriting_ads_doi(self):
         accepted = {
             "arxiv": "2609.26794",
             "doctype": "article",
@@ -68,7 +68,7 @@ class PublicationTransitionTests(unittest.TestCase):
         self.assertEqual(updated["doctype"], "article")
         self.assertEqual(updated["pub"], "The Astrophysical Journal")
         self.assertEqual(updated["status"], "accepted in ApJ")
-        self.assertIsNone(updated["doi"])
+        self.assertEqual(updated["doi"], eprint["doi"])
         self.assertIsNone(updated["volume"])
 
         journal = {
