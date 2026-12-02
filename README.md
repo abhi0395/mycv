@@ -369,17 +369,18 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-01. Manuscripts
+Full publication list; publication status as of 2026-12-02. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
 
 <div class="publist">
 
-**Anand, Abhijeet**; & Muzahid, Sowgat, 2026, The First Blind Survey of
-Intervening NaI Absorbers: Incidence and Cosmic Evolution with DESI, The
-Astrophysical Journal,
-[arXiv:2609.26794](https://arxiv.org/abs/2609.26794) *(accepted in ApJ)*
+**Anand, Abhijeet**; & Muzahid, Sowgat, 2026, [The First Blind Survey of
+Intervening NaI Absorbers: Incidence and Cosmic Evolution with
+DESI](https://doi.org/10.48550/arXiv.2609.26794), The Astrophysical
+Journal, [arXiv:2609.26794](https://arxiv.org/abs/2609.26794) *(accepted
+in ApJ)*
 
 **Anand, Abhijeet**; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brodzeller,
 A.; et al., 2025, [The Cosmic Evolution of C IV Absorbers at 1.4 \< z \<
@@ -762,4 +763,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-01.*
+*Last updated: 2026-12-02.*
