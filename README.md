@@ -369,7 +369,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-04. Manuscripts
+Full publication list; publication status as of 2026-12-05. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
@@ -688,21 +688,21 @@ Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
 from the full-shape modeling of clustering
 measurements](https://doi.org/10.1088/1475-7516/2025/07/028), Journal of
 Cosmology and Astroparticle Physics, **2025**, 028,
-[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[431
+[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[436
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..028A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/09/008), Journal of
 Cosmology and Astroparticle Physics, **2025**, 008,
-[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[242
+[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[232
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...09..008A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 II: sample definitions,
 characteristics, and two-point clustering
 statistics](https://doi.org/10.1088/1475-7516/2025/07/017), Journal of
 Cosmology and Astroparticle Physics, **2025**, 017,
-[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[159
+[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[162
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..017A)\]
 
 Scholte, Dirk; et al., 2024, [The atomic gas sequence and
@@ -716,28 +716,28 @@ Ross, A. J.; et al., 2025, [The construction of large-scale structure
 catalogs for the Dark Energy Spectroscopic
 Instrument](https://doi.org/10.1088/1475-7516/2025/01/125), Journal of
 Cosmology and Astroparticle Physics, **2025**, 125,
-[arXiv:2405.16593](https://arxiv.org/abs/2405.16593) \[[80
+[arXiv:2405.16593](https://arxiv.org/abs/2405.16593) \[[82
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...01..125R)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2120
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2139
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
 from the Lyman alpha
 forest](https://doi.org/10.1088/1475-7516/2025/01/124), Journal of
 Cosmology and Astroparticle Physics, **2025**, 124,
-[arXiv:2404.03001](https://arxiv.org/abs/2404.03001) \[[428
+[arXiv:2404.03001](https://arxiv.org/abs/2404.03001) \[[434
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...01..124A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 III: baryon acoustic oscillations
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/04/012), Journal of
 Cosmology and Astroparticle Physics, **2025**, 012,
-[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[598
+[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[604
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...04..012A)\]
 
 Han, Jiwon Jesse; et al., 2023, [NANCY: Next-generation All-sky
@@ -751,16 +751,16 @@ DESI Collaboration; et al., 2024, [The Early Data Release of the Dark
 Energy Spectroscopic
 Instrument](https://doi.org/10.3847/1538-3881/ad3217), The Astronomical
 Journal, **168**, 58,
-[arXiv:2306.06308](https://arxiv.org/abs/2306.06308) \[[636
+[arXiv:2306.06308](https://arxiv.org/abs/2306.06308) \[[642
 citations](https://ui.adsabs.harvard.edu/abs/2024AJ....168...58D)\]
 
 DESI Collaboration; et al., 2024, [Validation of the Scientific Program
 for the Dark Energy Spectroscopic
 Instrument](https://doi.org/10.3847/1538-3881/ad0b08), The Astronomical
 Journal, **167**, 62,
-[arXiv:2306.06307](https://arxiv.org/abs/2306.06307) \[[342
+[arXiv:2306.06307](https://arxiv.org/abs/2306.06307) \[[343
 citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-04.*
+*Last updated: 2026-12-05.*
