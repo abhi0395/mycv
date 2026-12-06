@@ -368,7 +368,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-05. Manuscripts
+Full publication list; publication status as of 2026-12-06. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
@@ -722,7 +722,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2122
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2121
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
@@ -743,7 +743,7 @@ Han, Jiwon Jesse; et al., 2023, [NANCY: Next-generation All-sky
 Near-infrared Community
 surveY](https://doi.org/10.48550/arXiv.2306.11784), ArXiv,
 arXiv:2306.11784, [arXiv:2306.11784](https://arxiv.org/abs/2306.11784)
-\[[12
+\[[13
 citations](https://ui.adsabs.harvard.edu/abs/2023arXiv230611784H)\]
 
 DESI Collaboration; et al., 2024, [The Early Data Release of the Dark
@@ -762,4 +762,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-05.*
+*Last updated: 2026-12-06.*
