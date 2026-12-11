@@ -368,7 +368,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-09. Manuscripts
+Full publication list; publication status as of 2026-12-10. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
@@ -431,6 +431,7 @@ C.; et al., 2026, [Redrock: Spectroscopic Classification and Redshift
 Fitting for the Dark Energy Spectroscopic
 Instrument](https://doi.org/10.48550/arXiv.2611.23636), ArXiv,
 arXiv:2611.23636, [arXiv:2611.23636](https://arxiv.org/abs/2611.23636)
+\[[1 citation](https://ui.adsabs.harvard.edu/abs/2026arXiv261123636B)\]
 
 Napolitano, Lucas; Myers, Adam D.; Tedeschi, Adam; **Anand, Abhijeet**;
 Herrera-Alcantar, Hiram K.; et al., 2026, [The Composite Spectrum of QSO
@@ -516,7 +517,7 @@ DESI Collaboration; et al., 2026, [DESI DR2 Results IV: Alcock-Paczyński
 Measurements from the Lyman Alpha Forest and Cosmological
 Constraints](https://doi.org/10.48550/arXiv.2607.27410), ArXiv,
 arXiv:2607.27410, [arXiv:2607.27410](https://arxiv.org/abs/2607.27410)
-\[[18
+\[[19
 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260727410D)\]
 
 Negi, Vibhore; et al., 2026, [DESI as sparse Integral Field Spectrograph
@@ -534,7 +535,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2026AJ....172...65D)\]
 Han, Jiwon Jesse; et al., 2026, [A Path to an All-Sky Survey with
 Roman](https://doi.org/10.48550/arXiv.2602.21280), ArXiv,
 arXiv:2602.21280, [arXiv:2602.21280](https://arxiv.org/abs/2602.21280)
-\[[4 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
+\[[5 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
 
 Kamalinejad, Farshad; et al., 2026, [First Detection of the Baryon
 Acoustic Oscillation (BAO) Feature in the 3-Point Correlation Function
@@ -561,7 +562,7 @@ Chang, Yu-Ling; et al., 2026, [Tracing the Cosmic Evolution of the Cool
 Circumgalactic Medium of Luminous Red Galaxies with DESI Year 1
 Data](https://doi.org/10.3847/1538-4357/ae96b2), The Astrophysical
 Journal, **1009**, 121,
-[arXiv:2512.03845](https://arxiv.org/abs/2512.03845) \[[5
+[arXiv:2512.03845](https://arxiv.org/abs/2512.03845) \[[6
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1009..121C)\]
 
 Crespi, Andrea; et al., 2026, [Baryon fraction from the BAO amplitude: A
@@ -660,7 +661,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...12..053H)\]
 DESI Collaboration; et al., 2026, [Data Release 1 of the Dark Energy
 Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ae4c43), The
 Astronomical Journal, **171**, 285,
-[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[784
+[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[781
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
@@ -673,21 +674,21 @@ citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3510B)\]
 Abdul Karim, M.; et al., 2025, [DESI DR2 results. I. Baryon acoustic
 oscillations from the Lyman alpha
 forest](https://doi.org/10.1103/2wwn-xjm5), Physical Review D, **112**,
-083514, [arXiv:2503.14739](https://arxiv.org/abs/2503.14739) \[[367
+083514, [arXiv:2503.14739](https://arxiv.org/abs/2503.14739) \[[366
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3514A)\]
 
 Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1956
+\[[1954
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
 from the full-shape modeling of clustering
 measurements](https://doi.org/10.1088/1475-7516/2025/07/028), Journal of
 Cosmology and Astroparticle Physics, **2025**, 028,
-[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[437
+[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[436
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..028A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
@@ -708,7 +709,7 @@ Scholte, Dirk; et al., 2024, [The atomic gas sequence and
 mass-metallicity relation from dwarfs to massive
 galaxies](https://doi.org/10.1093/mnras/stae2477), Monthly Notices of
 the Royal Astronomical Society, **535**, 2341,
-[arXiv:2408.03996](https://arxiv.org/abs/2408.03996) \[[42
+[arXiv:2408.03996](https://arxiv.org/abs/2408.03996) \[[43
 citations](https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2341S)\]
 
 Ross, A. J.; et al., 2025, [The construction of large-scale structure
@@ -762,4 +763,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-09.*
+*Last updated: 2026-12-10.*

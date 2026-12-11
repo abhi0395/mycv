@@ -269,7 +269,7 @@
       "Zhou, R.",
       "Zou, H."
     ],
-    "citations": 0,
+    "citations": 1,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2611.23636",
     "page": "arXiv:2611.23636",
@@ -510,7 +510,7 @@
       "Zhou, R.",
       "Zou, H."
     ],
-    "citations": 5,
+    "citations": 6,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ae96b2",
     "page": "121",
@@ -589,6 +589,24 @@
     "title": "Effect of Local Environment on Ly{\\ensuremath{\\alpha}} Line Profile in DESI/ODIN LAEs",
     "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1010...76U",
     "volume": "1010",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2609.26794",
+    "authors": [
+      "Anand, Abhijeet",
+      "Muzahid, Sowgat"
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.48550/arXiv.2609.26794",
+    "page": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-09-00",
+    "status": "accepted in ApJ",
+    "title": "The First Blind Survey of Intervening Na I Absorbers: Incidence and Cosmic Evolution with DESI",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260926794A",
+    "volume": null,
     "year": "2026"
   },
   {
@@ -671,24 +689,6 @@
     "title": "The Power of DESI for Photometric Redshift Calibration: A Case Study with KiDS-1000",
     "url": "https://ui.adsabs.harvard.edu/abs/2026OJAp....963965B",
     "volume": "9",
-    "year": "2026"
-  },
-  {
-    "arxiv": "2609.26794",
-    "authors": [
-      "Anand, Abhijeet",
-      "Muzahid, Sowgat"
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.48550/arXiv.2609.26794",
-    "page": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-09-00",
-    "status": "accepted in ApJ",
-    "title": "The First Blind Survey of Intervening Na I Absorbers: Incidence and Cosmic Evolution with DESI",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260926794A",
-    "volume": null,
     "year": "2026"
   },
   {
@@ -1129,7 +1129,7 @@
       "Zhao, R.",
       "Zhou, R."
     ],
-    "citations": 18,
+    "citations": 19,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2607.27410",
     "page": "arXiv:2607.27410",
@@ -1631,7 +1631,7 @@
       "Zou, S.",
       "Zu, Y."
     ],
-    "citations": 784,
+    "citations": 781,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ae4c43",
     "page": "285",
@@ -2112,7 +2112,7 @@
       "Williams, Christina C.",
       "Wu, John F."
     ],
-    "citations": 4,
+    "citations": 5,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2602.21280",
     "page": "arXiv:2602.21280",
@@ -2668,7 +2668,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 1956,
+    "citations": 1954,
     "doctype": "article",
     "doi": "10.1103/tr6y-kpc6",
     "page": "083515",
@@ -2834,7 +2834,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 367,
+    "citations": 366,
     "doctype": "article",
     "doi": "10.1103/2wwn-xjm5",
     "page": "083514",
@@ -3673,7 +3673,7 @@
       "Zou, H.",
       "The DESI collaboration"
     ],
-    "citations": 437,
+    "citations": 436,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/07/028",
     "page": "028",
@@ -4751,7 +4751,7 @@
       "Tojeiro, R.",
       "Weaver, B. A."
     ],
-    "citations": 42,
+    "citations": 43,
     "doctype": "article",
     "doi": "10.1093/mnras/stae2477",
     "page": "2341",
