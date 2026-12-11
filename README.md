@@ -32,7 +32,7 @@ methods informed by my experience developing and operating the DESI
 spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
-**Publication record:** 54 publications and preprints, including
+**Publication record:** 53 publications and preprints, including
 43 refereed papers (**6** *first-author* and **8** *significant
 contributions*).
 
@@ -490,7 +490,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1913A)\]
 
 </div>
 
-### Other co-authored publications and preprints (40)
+### Other co-authored publications and preprints (39)
 
 All entries in this section include A. Anand as a co-author.
 
@@ -519,11 +519,6 @@ Constraints](https://doi.org/10.48550/arXiv.2607.27410), ArXiv,
 arXiv:2607.27410, [arXiv:2607.27410](https://arxiv.org/abs/2607.27410)
 \[[19
 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260727410D)\]
-
-Negi, Vibhore; et al., 2026, [DESI as sparse Integral Field Spectrograph
-I: Spatially resolved chemical enrichment in star-forming galaxies at
-z\leq 0.1](https://doi.org/10.48550/arXiv.2606.12541), ArXiv,
-arXiv:2606.12541, [arXiv:2606.12541](https://arxiv.org/abs/2606.12541)
 
 Dey, Biprateep; et al., 2026, [Deep Spectroscopy with DESI for
 Photometric Redshift Training and
