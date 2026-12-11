@@ -141,8 +141,8 @@ status](https://www.desi.lbl.gov/collaboration/desi-builders/)** (2025),
 recognizing substantial contributions to DESI software, data systems,
 and survey operations.
 
-Member of the DESI Data Systems Team and DESI Collaboration, recipient
-of the 2026 [AAS Berkeley
+Member of the DESI Data Systems Team; the DESI Collaboration received
+the [2026 AAS Lancelot M. Berkeley
 Prize](https://aas.org/press/desi-collaboration-receive-2026-berkeley-prize)
 (collaboration award).
 
@@ -209,7 +209,7 @@ circumgalactic medium of quasars using SDSS and DESI data
 
 **Joanne Tan** (PhD, Max Planck Institute for Astrophysics): Co-mentored
 with Dr. Thorsten Naab on metal absorbers in the TNG100 simulation
-(2025–2026; now a postdoctoral researcher at ASIAA, Taiwan).
+(2025–2026; now a postdoctoral researcher at NTU, Taiwan).
 
 </div>
 
@@ -368,7 +368,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-10. Manuscripts
+Full publication list; publication status as of 2026-12-11. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
@@ -555,7 +555,7 @@ Lange, J. U.; et al., 2026, [Cosmological Constraints from Full-scale
 Clustering and Galaxy-Galaxy Lensing with DESI
 DR1](https://doi.org/10.3847/1538-4357/aeaa3b), The Astrophysical
 Journal, **1010**, 170,
-[arXiv:2512.15962](https://arxiv.org/abs/2512.15962) \[[7
+[arXiv:2512.15962](https://arxiv.org/abs/2512.15962) \[[8
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1010..170L)\]
 
 Chang, Yu-Ling; et al., 2026, [Tracing the Cosmic Evolution of the Cool
@@ -681,7 +681,7 @@ Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1954
+\[[1960
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
@@ -695,7 +695,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/09/008), Journal of
 Cosmology and Astroparticle Physics, **2025**, 008,
-[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[245
+[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[248
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...09..008A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 II: sample definitions,
@@ -723,7 +723,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2141
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2145
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
@@ -737,7 +737,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 III: baryon acoustic oscillations
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/04/012), Journal of
 Cosmology and Astroparticle Physics, **2025**, 012,
-[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[600
+[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[601
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...04..012A)\]
 
 Han, Jiwon Jesse; et al., 2023, [NANCY: Next-generation All-sky
@@ -763,4 +763,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-10.*
+*Last updated: 2026-12-11.*
