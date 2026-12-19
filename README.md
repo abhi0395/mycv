@@ -368,7 +368,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-18. Manuscripts
+Full publication list; publication status as of 2026-12-19. Manuscripts
 in preparation are not included in the publication counts.
 
 ### First-author refereed publications (6)
@@ -535,7 +535,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2026AJ....172...65D)\]
 Han, Jiwon Jesse; et al., 2026, [A Path to an All-Sky Survey with
 Roman](https://doi.org/10.48550/arXiv.2602.21280), ArXiv,
 arXiv:2602.21280, [arXiv:2602.21280](https://arxiv.org/abs/2602.21280)
-\[[5 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
+\[[6 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
 
 Kamalinejad, Farshad; et al., 2026, [First Detection of the Baryon
 Acoustic Oscillation (BAO) Feature in the 3-Point Correlation Function
@@ -568,8 +568,8 @@ citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1009..121C)\]
 Crespi, Andrea; et al., 2026, [Baryon fraction from the BAO amplitude: A
 consistent approach to parametrizing perturbation
 growth](https://doi.org/10.1103/fcb6-7xpx), Physical Review D, **114**,
-043545, [arXiv:2511.23459](https://arxiv.org/abs/2511.23459) \[[1
-citation](https://ui.adsabs.harvard.edu/abs/2026PhRvD.114d3545C)\]
+043545, [arXiv:2511.23459](https://arxiv.org/abs/2511.23459) \[[2
+citations](https://ui.adsabs.harvard.edu/abs/2026PhRvD.114d3545C)\]
 
 Uzsoy, Ana Sofı́a M.; et al., 2026, [Effect of Local Environment on
 Ly\alpha Line Profile in DESI/ODIN
@@ -594,7 +594,7 @@ Zaborowski, E. A.; et al., 2026, [H \<SUB\>0\</SUB\> without the sound
 horizon (or supernovae): A 2% measurement in DESI
 DR1](https://doi.org/10.1088/1475-7516/2026/04/004), Journal of
 Cosmology and Astroparticle Physics, **2026**, 004,
-[arXiv:2510.19149](https://arxiv.org/abs/2510.19149) \[[10
+[arXiv:2510.19149](https://arxiv.org/abs/2510.19149) \[[11
 citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...04..004Z)\]
 
 Ebina, H.; et al., 2026, [Clustering analysis of medium-band selected
@@ -661,7 +661,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...12..053H)\]
 DESI Collaboration; et al., 2026, [Data Release 1 of the Dark Energy
 Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ae4c43), The
 Astronomical Journal, **171**, 285,
-[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[783
+[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[785
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
@@ -674,35 +674,35 @@ citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3510B)\]
 Abdul Karim, M.; et al., 2025, [DESI DR2 results. I. Baryon acoustic
 oscillations from the Lyman alpha
 forest](https://doi.org/10.1103/2wwn-xjm5), Physical Review D, **112**,
-083514, [arXiv:2503.14739](https://arxiv.org/abs/2503.14739) \[[366
+083514, [arXiv:2503.14739](https://arxiv.org/abs/2503.14739) \[[369
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3514A)\]
 
 Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1956
+\[[1964
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
 from the full-shape modeling of clustering
 measurements](https://doi.org/10.1088/1475-7516/2025/07/028), Journal of
 Cosmology and Astroparticle Physics, **2025**, 028,
-[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[436
+[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[439
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..028A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/09/008), Journal of
 Cosmology and Astroparticle Physics, **2025**, 008,
-[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[246
+[arXiv:2411.12021](https://arxiv.org/abs/2411.12021) \[[248
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...09..008A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 II: sample definitions,
 characteristics, and two-point clustering
 statistics](https://doi.org/10.1088/1475-7516/2025/07/017), Journal of
 Cosmology and Astroparticle Physics, **2025**, 017,
-[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[159
+[arXiv:2411.12020](https://arxiv.org/abs/2411.12020) \[[160
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..017A)\]
 
 Scholte, Dirk; et al., 2024, [The atomic gas sequence and
@@ -716,28 +716,28 @@ Ross, A. J.; et al., 2025, [The construction of large-scale structure
 catalogs for the Dark Energy Spectroscopic
 Instrument](https://doi.org/10.1088/1475-7516/2025/01/125), Journal of
 Cosmology and Astroparticle Physics, **2025**, 125,
-[arXiv:2405.16593](https://arxiv.org/abs/2405.16593) \[[80
+[arXiv:2405.16593](https://arxiv.org/abs/2405.16593) \[[82
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...01..125R)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2143
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2150
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
 from the Lyman alpha
 forest](https://doi.org/10.1088/1475-7516/2025/01/124), Journal of
 Cosmology and Astroparticle Physics, **2025**, 124,
-[arXiv:2404.03001](https://arxiv.org/abs/2404.03001) \[[431
+[arXiv:2404.03001](https://arxiv.org/abs/2404.03001) \[[432
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...01..124A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 III: baryon acoustic oscillations
 from galaxies and
 quasars](https://doi.org/10.1088/1475-7516/2025/04/012), Journal of
 Cosmology and Astroparticle Physics, **2025**, 012,
-[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[601
+[arXiv:2404.03000](https://arxiv.org/abs/2404.03000) \[[603
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...04..012A)\]
 
 Han, Jiwon Jesse; et al., 2023, [NANCY: Next-generation All-sky
@@ -763,4 +763,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-18.*
+*Last updated: 2026-12-19.*
