@@ -23,7 +23,7 @@ USA
 [abhi0395.github.io](https://abhi0395.github.io/) \| [Google
 Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
 \|
-[SciX/ADS](https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw)
+[SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw)
 
 ## Research Summary
 
