@@ -373,7 +373,7 @@ Science Day 2026, IUCAA, Pune.
 
 Full publication list; publication status as of 2026-12-20. Manuscripts
 in preparation are not included in the publication counts. Source:
-[SciX/ADS](https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw).
+[SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author refereed publications (6)
 
