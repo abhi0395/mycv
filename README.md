@@ -22,6 +22,8 @@ USA
 <abhijeet.anand@iucaa.in> \|
 [abhi0395.github.io](https://abhi0395.github.io/) \| [Google
 Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
+\|
+[SciX/ADS](https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw)
 
 ## Research Summary
 
@@ -34,7 +36,8 @@ simulations and develop open-source software for precision spectroscopy.
 
 **Publication record:** 54 publications and preprints, including
 43 refereed papers (**6** *first-author* and **8** *significant
-contributions*).
+contributions*). Source:
+[SciX/ADS](https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw)
 
 ## Academic Appointments and Selected Research Contributions
 
@@ -369,7 +372,8 @@ Science Day 2026, IUCAA, Pune.
 ## Publications
 
 Full publication list; publication status as of 2026-12-20. Manuscripts
-in preparation are not included in the publication counts.
+in preparation are not included in the publication counts. Source:
+[SciX/ADS](https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author refereed publications (6)
 
