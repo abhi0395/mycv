@@ -1,23 +1,47 @@
 \documentclass[letterpaper,12pt]{article}
 \input{academic_cvstyle}
 \newcommand{\lastupdatedate}{\today}
-\providecommand{\localmanuscriptssection}{}
+
 
 \begin{document}
-\section*{Publications}
-{\small Full publication list; publication status as of \lastupdatedate. Manuscripts in preparation are not included in the publication counts.}
+
+% ---- Header ----
+\begin{center}
+{\Large\bfseries Abhijeet Anand, PhD}\\[2pt]
+Independent Postdoctoral Fellow, IUCAA, Pune, India\\
+Affiliate Postdoctoral Fellow, Lawrence Berkeley National Laboratory, USA\\
+\href{mailto:abhijeet.anand@iucaa.in}{abhijeet.anand@iucaa.in} \;|\;
+\href{https://abhi0395.github.io}{abhi0395.github.io}
+\end{center}
+\;|\;
+\href{https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ}{Google Scholar}
+\;|\;
+\href{https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw}{SciX/ADS}
+
+\section*{Publication List}
 \input{pub_cites}
+\input{pubs_summary}
+
+{\small Publication status as of \lastupdatedate. Manuscripts in preparation are not included in the publication counts. Source: \href{https://scixplorer.org/user/libraries/YPXGQEsNQg-zR9R9YBYFXw}{NASA ADS}}
+
 \firstreviewsection{\input{first_author_under_review_full}}
 \subsection*{First-author refereed publications (\nfirstrefereed)}
 \begin{publist}
 \input{first_author_refereed_full}
 \end{publist}
+
 \needspace{8\baselineskip}
 \subsection*{Selected co-authored publications with substantial contributions (\nsignificant)}
 \begin{publist}
 \input{significant_author_full}
 \end{publist}
-\localmanuscriptssection
+
+\needspace{6\baselineskip}
+\subsection*{Manuscripts in preparation (3)}
+\begin{publist}
+\input{in_prep}
+\end{publist}
+
 \needspace{7\baselineskip}
 \subsection*{Other co-authored publications and preprints (\ncollaboration)}
 {\small All entries in this section include A. Anand as a co-author.}
