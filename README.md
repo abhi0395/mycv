@@ -34,8 +34,8 @@ methods informed by my experience developing and operating the DESI
 spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
-**Publication record:** 54 publications and preprints, including
-43 refereed papers (**6** *first-author* and **8** *significant
+**Publication record:** 47 publications and preprints, including
+39 refereed papers (**6** *first-author* and **8** *significant
 contributions*). Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw)
 
@@ -371,7 +371,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-20. Manuscripts
+Full publication list; publication status as of 2026-12-21. Manuscripts
 in preparation are not included in the publication counts. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
@@ -494,17 +494,11 @@ citations](https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1913A)\]
 
 </div>
 
-### Other co-authored publications and preprints (40)
+### Other co-authored publications and preprints (33)
 
 All entries in this section include A. Anand as a co-author.
 
 <div class="publist">
-
-Moustakas, John; et al., 2026, [FastSpecFit: Spectrophotometric Modeling
-of 38 Million Extragalactic Targets from the Dark Energy Spectroscopic
-Instrument Second Data
-Release](https://doi.org/10.48550/arXiv.2611.22914), ArXiv,
-arXiv:2611.22914, [arXiv:2611.22914](https://arxiv.org/abs/2611.22914)
 
 Saydjari, Andrew K.; et al., 2026, [Spatially-Resolved Spectra of
 Diffuse Galactic Light using 10.8 M DESI Sky
@@ -524,11 +518,6 @@ arXiv:2607.27410, [arXiv:2607.27410](https://arxiv.org/abs/2607.27410)
 \[[20
 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260727410D)\]
 
-Negi, Vibhore; et al., 2026, [DESI as sparse Integral Field Spectrograph
-I: Spatially resolved chemical enrichment in star-forming galaxies at
-z\leq 0.1](https://doi.org/10.48550/arXiv.2606.12541), ArXiv,
-arXiv:2606.12541, [arXiv:2606.12541](https://arxiv.org/abs/2606.12541)
-
 Dey, Biprateep; et al., 2026, [Deep Spectroscopy with DESI for
 Photometric Redshift Training and
 Calibration](https://doi.org/10.3847/1538-3881/ae7441), The Astronomical
@@ -539,21 +528,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2026AJ....172...65D)\]
 Han, Jiwon Jesse; et al., 2026, [A Path to an All-Sky Survey with
 Roman](https://doi.org/10.48550/arXiv.2602.21280), ArXiv,
 arXiv:2602.21280, [arXiv:2602.21280](https://arxiv.org/abs/2602.21280)
-\[[6 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
-
-Kamalinejad, Farshad; et al., 2026, [First Detection of the Baryon
-Acoustic Oscillation (BAO) Feature in the 3-Point Correlation Function
-of DESI DR1 Luminous Red
-Galaxies](https://doi.org/10.48550/arXiv.2602.16134), ArXiv,
-arXiv:2602.16134, [arXiv:2602.16134](https://arxiv.org/abs/2602.16134)
-\[[6 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260216134K)\]
-
-Blanco, Diana; et al., 2026, [The Power of DESI for Photometric Redshift
-Calibration: A Case Study with
-KiDS-1000](https://doi.org/10.33232/001c.163965), The Open Journal of
-Astrophysics, **9**, 63965,
-[arXiv:2512.15964](https://arxiv.org/abs/2512.15964) \[[5
-citations](https://ui.adsabs.harvard.edu/abs/2026OJAp....963965B)\]
+\[[7 citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260221280H)\]
 
 Lange, J. U.; et al., 2026, [Cosmological Constraints from Full-scale
 Clustering and Galaxy-Galaxy Lensing with DESI
@@ -568,12 +543,6 @@ Data](https://doi.org/10.3847/1538-4357/ae96b2), The Astrophysical
 Journal, **1009**, 121,
 [arXiv:2512.03845](https://arxiv.org/abs/2512.03845) \[[6
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1009..121C)\]
-
-Crespi, Andrea; et al., 2026, [Baryon fraction from the BAO amplitude: A
-consistent approach to parametrizing perturbation
-growth](https://doi.org/10.1103/fcb6-7xpx), Physical Review D, **114**,
-043545, [arXiv:2511.23459](https://arxiv.org/abs/2511.23459) \[[2
-citations](https://ui.adsabs.harvard.edu/abs/2026PhRvD.114d3545C)\]
 
 Uzsoy, Ana Sofı́a M.; et al., 2026, [Effect of Local Environment on
 Ly\alpha Line Profile in DESI/ODIN
@@ -628,25 +597,12 @@ arXiv:2509.15308, [arXiv:2509.15308](https://arxiv.org/abs/2509.15308)
 \[[32
 citations](https://ui.adsabs.harvard.edu/abs/2025arXiv250915308C)\]
 
-Turner, Wynne; et al., 2026, [Probing the limits of cosmological
-information from the Lyman-\alpha forest 2-point correlation
-functions](https://doi.org/10.1088/1475-7516/2026/05/010), Journal of
-Cosmology and Astroparticle Physics, **2026**, 010,
-[arXiv:2509.14322](https://arxiv.org/abs/2509.14322) \[[5
-citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...05..010T)\]
-
 Karaçaylı, Naim Göksel; et al., 2026, [DESI DR1 Ly\alpha 1D power
 spectrum: Validation of
 estimators](https://doi.org/10.1088/1475-7516/2026/04/048), Journal of
 Cosmology and Astroparticle Physics, **2026**, 048,
 [arXiv:2509.13593](https://arxiv.org/abs/2509.13593) \[[5
 citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...04..048K)\]
-
-Rashkovetskyi, Michael; et al., 2025, [Clustering of DESI galaxies split
-by thermal Sunyaev-Zeldovich
-effect](https://doi.org/10.33232/001c.146033), The Open Journal of
-Astrophysics, **8**, 46033,
-[arXiv:2508.20904](https://arxiv.org/abs/2508.20904)
 
 Medina, Gustavo E.; et al., 2025, [The mass of the Milky Way from outer
 halo stars measured by DESI
@@ -665,7 +621,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...12..053H)\]
 DESI Collaboration; et al., 2026, [Data Release 1 of the Dark Energy
 Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ae4c43), The
 Astronomical Journal, **171**, 285,
-[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[784
+[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[789
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
@@ -767,4 +723,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-21.*
