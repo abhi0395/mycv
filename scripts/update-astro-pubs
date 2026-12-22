@@ -73,7 +73,8 @@ def preserve_manual_status(papers, existing_papers):
     overrides = {
         paper["arxiv"]: paper
         for paper in existing_papers
-        if paper.get("arxiv") and paper.get("status")
+        if (paper.get("arxiv") and paper.get("status")
+            and not paper["status"].startswith("under review"))
     }
     for paper in papers:
         existing = overrides.get(paper.get("arxiv"))

@@ -40,6 +40,36 @@ def arxiv_sort_key(pub):
     return tuple(map(int, match.groups()))
 
 
+def load_under_review_papers(filename):
+    under_review = {}
+    if not os.path.isfile(filename):
+        return under_review
+    with open(filename, "r", encoding="utf-8-sig", newline="") as file:
+        reader = csv.DictReader(file)
+        if not reader.fieldnames or not {"arxiv", "journal"} <= set(reader.fieldnames):
+            raise ValueError(f"{filename}: expected arxiv,journal header")
+        for line, row in enumerate(reader, start=2):
+            arxiv = (row.get("arxiv") or "").strip()
+            journal = (row.get("journal") or "").strip()
+            if not arxiv or not journal or arxiv in under_review:
+                raise ValueError(f"{filename}:{line}: missing or duplicate arXiv ID or journal")
+            under_review[arxiv] = journal
+    return under_review
+
+
+def apply_under_review_metadata(papers, under_review):
+    overlaid = []
+    for paper in papers:
+        paper = dict(paper)
+        arxiv = paper.get("arxiv")
+        if arxiv in under_review and paper.get("doctype") == "eprint":
+            paper["pub"] = None
+            paper["status"] = "under review " + under_review[arxiv]
+            paper["page"] = None
+        overlaid.append(paper)
+    return overlaid
+
+
 def load_journal_details(filename, normalize_names=True):
     journal_details = {}
     with open(filename, "r", encoding="utf-8-sig", newline="") as file:
@@ -160,7 +190,7 @@ def format_pub(
     journal = format_journal(pub)
     if journal:
         formatted += ", " + journal
-    elif pub.get("doctype") == "eprint":
+    elif pub.get("doctype") == "eprint" and not (pub.get("status") or "").startswith("under review"):
         formatted += r" \textit{(preprint)}"
 
     if pub.get("volume") is not None:
@@ -221,6 +251,8 @@ def format_legacy_pub(pub, index, journal_details):
         formatted += f", {str(pub['page'])}"
     if pub.get("arxiv") is not None:
         formatted += r" (\arxiv{" + pub["arxiv"] + "})"
+    if (pub.get("status") or "").startswith("under review "):
+        formatted += r" \textit{(" + pub["status"] + ")}"
     citations = int(pub.get("citations") or 0)
     if citations >= 1:
         formatted += (
@@ -262,6 +294,10 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
 
     with open(pubs_path, encoding="utf-8") as file:
         all_papers = json.load(file)
+    under_review = load_under_review_papers(
+        os.path.join(data_dir, "data", "under_review_papers.csv")
+    )
+    all_papers = apply_under_review_metadata(all_papers, under_review)
     papers = [
         paper
         for paper in all_papers

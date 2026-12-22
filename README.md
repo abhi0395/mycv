@@ -116,6 +116,10 @@ Advisor: Gajendra Pandey (Indian Institute of Astrophysics).
 
 <div class="cvitems">
 
+**VLT/MUSE observing proposal** (PI; submitted 2026, under review): host
+galaxies and spatially resolved kinematics of
+Na <span class="smallcaps">i</span> absorbers.
+
 **Max Planck–India Mobility Grant**, Max Planck Society (2026–2029; EUR
 15,000 total over three funded years). Supports research collaboration
 and visits to Germany.
@@ -277,6 +281,9 @@ surveY), proposed Roman Space Telescope survey concept (2024–present).
 
 <div class="cvitems">
 
+Jan 2027: *Cosmic Baryon Cycle Conference*, IIT Tirupati, India —
+invited talk (scheduled)
+
 Dec 2026: *CGM Group Meeting*, ESO, Garching, Germany — invited talk
 
 Dec 2026: *Cosmology Seminar*, Max Planck Institute for Astrophysics,
@@ -381,8 +388,8 @@ in preparation are not included in the publication counts. Source:
 
 **Anand, Abhijeet**; & Hadzhiyska, Boryana, 2026, Stacked circumgalactic
 metal absorption around DESI galaxies seen through background galaxies
-and quasars, ArXiv, arXiv:2612.29562,
-[arXiv:2612.29562](https://arxiv.org/abs/2612.29562)
+and quasars, [arXiv:2612.29562](https://arxiv.org/abs/2612.29562)
+*(under review MNRAS)*
 
 </div>
 
