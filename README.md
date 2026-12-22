@@ -386,10 +386,12 @@ in preparation are not included in the publication counts. Source:
 
 <div class="publist">
 
-**Anand, Abhijeet**; & Hadzhiyska, Boryana, 2026, Stacked circumgalactic
-metal absorption around DESI galaxies seen through background galaxies
-and quasars, [arXiv:2612.29562](https://arxiv.org/abs/2612.29562)
-*(under review MNRAS)*
+**Anand, Abhijeet**; & Hadzhiyska, Boryana, 2026, [Stacked
+circumgalactic metal absorption around DESI galaxies seen through
+background galaxies and
+quasars](https://doi.org/10.48550/arXiv.2612.29562),
+[arXiv:2612.29562](https://arxiv.org/abs/2612.29562) *(under review
+MNRAS)*
 
 </div>
 
