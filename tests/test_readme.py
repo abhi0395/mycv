@@ -109,6 +109,41 @@ class ReadmeGenerationTests(unittest.TestCase):
             for document in ("cv.tex", "pubs.tex"):
                 subprocess.run(["tectonic", document], cwd=path / "tex", check=True)
 
+    @unittest.skipUnless(shutil.which("tectonic"), "tectonic is required")
+    def test_publications_include_in_prep_only_when_file_exists(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            for name in ("pubs.tex", "academic_cvstyle.tex"):
+                shutil.copy2(root / "tex" / name, path / name)
+            (path / "pub_cites.tex").write_text(
+                "\\def\\firstreviewsection#1{}\n"
+                "\\def\\nfirstrefereed{1}\n"
+                "\\def\\nsignificant{1}\n"
+                "\\def\\ncollaboration{1}\n"
+            )
+            (path / "pubs_summary.tex").write_text("")
+            for name in (
+                "first_author_refereed_full.tex",
+                "significant_author_full.tex",
+                "collaboration_author.tex",
+            ):
+                (path / name).write_text("\\item Example paper\n")
+
+            for present in (False, True):
+                with self.subTest(present=present):
+                    if present:
+                        (path / "in_prep.tex").write_text(
+                            "\\typeout{INPREP-TEST-MARKER}\n\\item Example manuscript\n"
+                        )
+                    result = subprocess.run(
+                        ["tectonic", "--print", "pubs.tex"],
+                        cwd=path, check=True, capture_output=True, text=True,
+                    )
+                    self.assertEqual(
+                        "INPREP-TEST-MARKER" in (result.stdout + result.stderr),
+                        present,
+                    )
+
 
 if __name__ == "__main__":
     unittest.main()

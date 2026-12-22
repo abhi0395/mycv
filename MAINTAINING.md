@@ -30,4 +30,4 @@ make cv JOURNAL_METRICS=1 IN_PREP=1
 
 The first option adds impact factors and Scopus quartiles from `data/journal_impact_scopus.csv`. Maintain that CSV manually; do not add inferred values. Source and reference year are shown only when recorded in the CSV.
 
-For the second option, maintain the local-only `tex/in_prep.tex` using the same `\item` format as the reference entries. The file is required when `IN_PREP=1`; it is never included in the public README or default PDF. Do not remove its ignore rule or add it to Git.
+For the second option, maintain the local-only `tex/in_prep.tex` using the same `\item` format as the reference entries. The file is required when `IN_PREP=1` and is not included in the public README or default CV PDF. The separate `pubs.pdf` automatically includes it whenever the file exists, including during `make cv`; check that PDF before sharing or publishing it. Do not remove the file's ignore rule or add it to Git.
