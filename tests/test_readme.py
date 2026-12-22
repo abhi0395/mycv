@@ -74,12 +74,12 @@ class ReadmeGenerationTests(unittest.TestCase):
                     readme = (path / "README.md").read_text()
                     if status == "eprint":
                         self.assertIn("First-author manuscript under review (1)", readme)
-                        self.assertRegex(readme, r"with 1\s+under review")
+                        self.assertRegex(readme, r"with \*\*1\*\*\s+under review")
                         self.assertIn("The First Blind Survey of", readme)
                         self.assertNotIn("*Contribution:*", readme)
                     else:
                         self.assertNotIn("First-author manuscript under review", readme)
-                        self.assertNotRegex(readme, r"with 1\s+under review")
+                        self.assertNotRegex(readme, r"with \*\*1\*\*\s+under review")
 
     @unittest.skipUnless(shutil.which("tectonic"), "tectonic is required")
     def test_cv_and_publications_build_with_a_paper_under_review(self):

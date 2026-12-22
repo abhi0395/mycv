@@ -35,8 +35,8 @@ spectroscopic pipeline. I combine these measurements with cosmological
 simulations and develop open-source software for precision spectroscopy.
 
 **Publication record:** 55 publications and preprints, including
-43 refereed papers (**6** *first-author*, with 1 under review and **8**
-*significant contributions*). Source:
+43 refereed papers (**6** *first-author*, with **1** under review and
+**8** *significant contributions*). Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw)
 
 ## Academic Appointments and Selected Research Contributions
@@ -378,7 +378,7 @@ Science Day 2026, IUCAA, Pune.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-22. Manuscripts
+Full publication list; publication status as of 2026-12-23. Manuscripts
 in preparation are not included in the publication counts. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
@@ -514,7 +514,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2023MNRAS.519.1913A)\]
 
 ### Other co-authored publications and preprints (40)
 
-All entries in this section include A. Anand as a co-author.
+All entries in this section include **A. Anand** as a co-author.
 
 <div class="publist">
 
@@ -785,4 +785,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-22.*
+*Last updated: 2026-12-23.*

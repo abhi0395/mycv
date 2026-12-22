@@ -126,7 +126,7 @@ class PublicationTransitionTests(unittest.TestCase):
                     counts = (output / "pub_cites.tex").read_text()
                     self.assertIn(r"\def\nfirstreview{" + str(expected_review) + "}", counts)
                     if expected_review:
-                        self.assertIn(r"\def\firstreviewsummary{, with \nfirstreview\ under review}", counts)
+                        self.assertIn(r"\def\firstreviewsummary{, with \textbf{\nfirstreview}\ under review}", counts)
                         self.assertIn(r"\def\firstreviewsection#1{\subsection*", counts)
                     else:
                         self.assertIn(r"\def\firstreviewsummary{}", counts)
