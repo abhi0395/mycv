@@ -286,7 +286,7 @@
       "Zhou, R.",
       "Zou, H."
     ],
-    "citations": 1,
+    "citations": 2,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2611.23636",
     "page": "arXiv:2611.23636",
@@ -609,24 +609,6 @@
     "year": "2026"
   },
   {
-    "arxiv": "2609.26794",
-    "authors": [
-      "Anand, Abhijeet",
-      "Muzahid, Sowgat"
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.48550/arXiv.2609.26794",
-    "page": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-09-00",
-    "status": "accepted in ApJ",
-    "title": "The First Blind Survey of Intervening Na I Absorbers: Incidence and Cosmic Evolution with DESI",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260926794A",
-    "volume": null,
-    "year": "2026"
-  },
-  {
     "arxiv": "2512.15964",
     "authors": [
       "Blanco, Diana",
@@ -706,6 +688,24 @@
     "title": "The Power of DESI for Photometric Redshift Calibration: A Case Study with KiDS-1000",
     "url": "https://ui.adsabs.harvard.edu/abs/2026OJAp....963965B",
     "volume": "9",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2609.26794",
+    "authors": [
+      "Anand, Abhijeet",
+      "Muzahid, Sowgat"
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.48550/arXiv.2609.26794",
+    "page": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-09-00",
+    "status": "accepted in ApJ",
+    "title": "The First Blind Survey of Intervening Na I Absorbers: Incidence and Cosmic Evolution with DESI",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260926794A",
+    "volume": null,
     "year": "2026"
   },
   {
@@ -1648,7 +1648,7 @@
       "Zou, S.",
       "Zu, Y."
     ],
-    "citations": 789,
+    "citations": 784,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ae4c43",
     "page": "285",
@@ -1806,7 +1806,7 @@
       "Zhou, R.",
       "Zou, H."
     ],
-    "citations": 11,
+    "citations": 10,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2026/04/004",
     "page": "004",
@@ -2685,7 +2685,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 1966,
+    "citations": 1957,
     "doctype": "article",
     "doi": "10.1103/tr6y-kpc6",
     "page": "083515",
@@ -2851,7 +2851,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 369,
+    "citations": 366,
     "doctype": "article",
     "doi": "10.1103/2wwn-xjm5",
     "page": "083514",
@@ -3244,7 +3244,7 @@
       "Zou, H.",
       "The DESI collaboration"
     ],
-    "citations": 248,
+    "citations": 246,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/09/008",
     "page": "008",
@@ -3690,7 +3690,7 @@
       "Zou, H.",
       "The DESI collaboration"
     ],
-    "citations": 440,
+    "citations": 436,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/07/028",
     "page": "028",
@@ -3908,7 +3908,7 @@
       "Zou, H.",
       "The DESI collaboration"
     ],
-    "citations": 160,
+    "citations": 159,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/07/017",
     "page": "017",
@@ -4121,7 +4121,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 603,
+    "citations": 601,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/04/012",
     "page": "012",
@@ -4391,7 +4391,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 2154,
+    "citations": 2146,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/02/021",
     "page": "021",
@@ -4605,7 +4605,7 @@
       "Zou, H.",
       "DESI Collaboration"
     ],
-    "citations": 432,
+    "citations": 431,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/01/124",
     "page": "124",
@@ -4706,7 +4706,7 @@
       "Zhou, R.",
       "Zou, H."
     ],
-    "citations": 82,
+    "citations": 80,
     "doctype": "article",
     "doi": "10.1088/1475-7516/2025/01/125",
     "page": "125",
@@ -5200,7 +5200,7 @@
       "Zou, S.",
       "Zu, Y."
     ],
-    "citations": 642,
+    "citations": 640,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad3217",
     "page": "58",
@@ -5481,7 +5481,7 @@
       "Zu, Y.",
       "DESI Collaboration"
     ],
-    "citations": 343,
+    "citations": 342,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad0b08",
     "page": "62",
