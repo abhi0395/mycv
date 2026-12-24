@@ -22,6 +22,9 @@ cv:
 		scripts/compile; \
 	fi
 
+cv_without_pubs:
+	$(MAKE) -C tex cv_without_pubs.pdf
+
 ifneq ($(filter-out 1,$(JOURNAL_METRICS)),)
 $(error JOURNAL_METRICS must be empty or 1)
 endif
@@ -29,4 +32,4 @@ ifneq ($(filter-out 1,$(IN_PREP)),)
 $(error IN_PREP must be empty or 1)
 endif
 
-.PHONY: all readme tex cv
+.PHONY: all readme tex cv cv_without_pubs

@@ -37,6 +37,12 @@ def merge(papers, roles, output, allow_extra=False):
 def prepare_in_prep(content):
     count = len(re.findall(r"(?m)^\s*\\item(?:\s|\[)", content))
     content = re.sub(
+        r"(?m)^[ \t]*\\needspace\*?\{[^{}\n]*\}[ \t]*\n"
+        r"(?=(?:[ \t]*\n)*[ \t]*\\item(?:\s|\[))",
+        "",
+        content,
+    )
+    content = re.sub(
         r"(?m)^\\textbf\{Manuscripts in preparation\.\}[ \t]*\\\\[ \t]*$",
         "",
         content,
