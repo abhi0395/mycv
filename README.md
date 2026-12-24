@@ -50,16 +50,29 @@ redshift-fitting method now used in DESI production.
 
 **Independent Postdoctoral Fellow**, IUCAA, Pune, India Dec 2025–present
 
-- Developing and extending `nmfqsofit`, a survey-agnostic, open-source
-  pipeline for automated and robust quasar continuum modeling across
-  large spectroscopic surveys.
+- Initiated and led the [first large blind survey of intervening Na I
+  absorbers](https://arxiv.org/abs/2609.26794) (∼<!-- -->3,700
+  systems; accepted in ApJ), finding a factor of ∼<!-- -->3.4 rise
+  in the incidence of strong absorbers from z∼eq0.25 to
+  z∼eq0.03.
 
-- Independently initiated and led the [first large blind survey of
-  intervening Na I absorbers](https://arxiv.org/abs/2609.26794), finding
-  a factor of 3.4 increase in their incidence toward low redshift.
+- Co-led the [first measurement of circumgalactic absorption using DESI
+  galaxy spectra as background
+  sources](https://arxiv.org/abs/2612.29562) (under review in MNRAS),
+  showing that cool gas is more centrally concentrated than ionized gas
+  around massive galaxies.
 
-- Developing research on cold gas and diffuse circumgalactic emission
-  with DESI; co-mentoring graduate and visiting research students.
+- Leading follow-up of Na I absorbers: PI of a VLT/MUSE proposal (under
+  review) to map host-galaxy gas kinematics, and preparing a uGMRT
+  proposal for H I 21-cm absorption toward radio-bright sources.
+
+- Extending `nmfqsofit`, first developed for SDSS during my PhD, into a
+  survey-agnostic, open-source pipeline for quasar continuum modeling,
+  and validating stacked DESI sky-fiber spectra for diffuse
+  circumgalactic emission.
+
+- Co-mentoring graduate and visiting students, including a PhD student
+  studying the host galaxies of Na I absorbers.
 
 **Affiliate Postdoctoral Fellow**, Lawrence Berkeley National Laboratory
 Feb 2026–present
@@ -85,10 +98,6 @@ Feb 2026–present
 
 **IMPRS Doctoral Fellow**, Max Planck Institute for Astrophysics Sep
 2018–Jul 2022
-
-- Characterized cool circumgalactic gas around galaxies and clusters
-  using SDSS spectroscopy and the DESI Legacy Imaging Surveys; developed
-  the initial `qsoabsfind` software.
 
 **UGC Junior Research Fellow**, National Institute of Advanced Studies,
 Bangalore Sep 2017–Jul 2018
