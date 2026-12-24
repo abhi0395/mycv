@@ -50,29 +50,27 @@ redshift-fitting method now used in DESI production.
 
 **Independent Postdoctoral Fellow**, IUCAA, Pune, India Dec 2025–present
 
-- Initiated and led the [first large blind survey of intervening Na I
+- Initiated and led the [first large blind survey of intervening
+  Na <span class="smallcaps">i</span>
   absorbers](https://arxiv.org/abs/2609.26794) (∼<!-- -->3,700
-  systems; accepted in ApJ), finding a factor of ∼<!-- -->3.4 rise
-  in the incidence of strong absorbers from z∼eq0.25 to
-  z∼eq0.03.
+  systems; accepted in ApJ), finding a ∼<!-- -->3.4-fold rise in
+  strong absorbers from z∼eq0.25 to z∼eq0.03.
 
 - Co-led the [first measurement of circumgalactic absorption using DESI
-  galaxy spectra as background
-  sources](https://arxiv.org/abs/2612.29562) (under review in MNRAS),
-  showing that cool gas is more centrally concentrated than ionized gas
-  around massive galaxies.
+  background galaxies](https://arxiv.org/abs/2612.29562) (under review
+  in MNRAS), showing that cool gas is more centrally concentrated than
+  ionized gas.
 
-- Leading follow-up of Na I absorbers: PI of a VLT/MUSE proposal (under
-  review) to map host-galaxy gas kinematics, and preparing a uGMRT
-  proposal for H I 21-cm absorption toward radio-bright sources.
+- Leading Na <span class="smallcaps">i</span> follow-up: PI of a
+  VLT/MUSE proposal on host galaxies (under review), with a uGMRT
+  H <span class="smallcaps">i</span> 21-cm proposal in preparation.
 
-- Extending `nmfqsofit`, first developed for SDSS during my PhD, into a
-  survey-agnostic, open-source pipeline for quasar continuum modeling,
-  and validating stacked DESI sky-fiber spectra for diffuse
-  circumgalactic emission.
+- Developing `nmfqsofit` into a survey-agnostic quasar continuum
+  pipeline, and searching for diffuse circumgalactic emission with
+  stacked DESI sky fibers.
 
-- Co-mentoring graduate and visiting students, including a PhD student
-  studying the host galaxies of Na I absorbers.
+- Co-mentoring two PhD students; co-mentored two visiting master’s
+  students.
 
 **Affiliate Postdoctoral Fellow**, Lawrence Berkeley National Laboratory
 Feb 2026–present
@@ -80,12 +78,11 @@ Feb 2026–present
 **Postdoctoral Fellow**, Lawrence Berkeley National Laboratory Sep
 2022–Oct 2025
 
-- Position divided equally between independent research and DESI
-  spectroscopic pipeline support.
-
-- **Independent research (50%):** Conceived and led a [DESI study of
-  101,487 C IV absorbers](https://doi.org/10.3847/1538-4357/adef3c),
-  constraining their cosmic incidence and mass-density evolution.
+- **Independent research (50%):** Conceived and led a [study of 101,487
+  C <span class="smallcaps">iv</span> absorbers from DESI
+  DR2](https://doi.org/10.3847/1538-4357/adef3c), finding a
+  ∼<!-- -->3.8-fold rise in their cosmic mass density from
+  z∼eq4.5 to z∼eq1.4.
 
 - **DESI pipeline (50%):** Led development of [archetype-based redshift
   fitting](https://doi.org/10.3847/1538-3881/ad60c2) in `redrock`, now
@@ -206,9 +203,9 @@ least squares and linear combinations of neighboring archetypes;
 developed and validated DESI-based archetypes.
 
 **[desispec](https://github.com/desihub/desispec)** — Pipeline developer
-and support scientist; contributed to daily processing, resolution of
-nightly failures, cross-camera coaddition, spectral model
-reconstruction, and software development.
+and support scientist; led development of cross-camera coaddition and
+spectral model reconstruction, and contributed to daily processing and
+resolution of nightly failures.
 
 **[DESI DR1 Na I absorber value-added
 catalog](https://github.com/abhi0395/desi-dr1-nai)** — Led development
