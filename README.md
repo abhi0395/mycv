@@ -99,6 +99,20 @@ Feb 2026–present
 **IMPRS Doctoral Fellow**, Max Planck Institute for Astrophysics Sep
 2018–Jul 2022
 
+- Built what was then the largest Mg II absorber catalog
+  (∼<!-- -->160,000 systems) from about one million SDSS quasar
+  spectra, with completeness and purity measured from ∼<!-- -->33
+  million injected absorbers.
+
+- Showed that star-forming galaxies have 2–5 times higher cool-gas
+  covering fractions than passive galaxies within ∼<!-- -->50 kpc,
+  and found cool gas in galaxy clusters consistent with stripping from
+  infalling satellites.
+
+- Developed the automated continuum-fitting and absorber-detection
+  pipeline behind these results, including the first SDSS code that
+  later became `nmfqsofit` and the initial version of `qsoabsfind`.
+
 **UGC Junior Research Fellow**, National Institute of Advanced Studies,
 Bangalore Sep 2017–Jul 2018
 
