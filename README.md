@@ -27,12 +27,17 @@ Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
 
 ## Research Summary
 
-I study galaxy evolution and the cosmic baryon cycle through the
-distribution and physical state of circumgalactic and intergalactic gas.
-I measure weak signals of this gas in large spectroscopic surveys, using
-methods informed by my experience developing and operating the DESI
-spectroscopic pipeline. I combine these measurements with cosmological
-simulations and develop open-source software for precision spectroscopy.
+I study where galaxies put their baryons and metals, and how feedback
+moves them. Using millions of DESI and SDSS spectra, I have shown that
+cool gas (Mg <span class="smallcaps">ii</span>) is more centrally
+concentrated than ionized gas around massive galaxies, that the mass
+density of highly ionized carbon (C <span class="smallcaps">iv</span>)
+grew by a factor of ∼<!-- -->3.8 from z∼eq4.5 to 1.4, and
+that strong absorbers tracing cold, neutral gas
+(Na <span class="smallcaps">i</span>) have become about three times more
+common from z∼eq0.25 to today. I built the absorber catalogs and
+open-source tools behind these results, and led development of a
+redshift-fitting method now used in DESI production.
 
 **Publication record:** 55 publications and preprints, including
 43 refereed papers (**6** *first-author*, with **1** under review and
