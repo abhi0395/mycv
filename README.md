@@ -28,16 +28,16 @@ Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
 ## Research Summary
 
 I study where galaxies put their baryons and metals, and how feedback
-moves them. Using millions of DESI and SDSS spectra, I have shown that
-cool gas (Mg <span class="smallcaps">ii</span>) is more centrally
+moves them. Using millions of DESI and SDSS spectra, my work has shown
+that cool gas (Mg <span class="smallcaps">ii</span>) is more centrally
 concentrated than ionized gas around massive galaxies, that the mass
 density of highly ionized carbon (C <span class="smallcaps">iv</span>)
 grew by a factor of ∼<!-- -->3.8 from z∼eq4.5 to 1.4, and
 that strong absorbers tracing cold, neutral gas
-(Na <span class="smallcaps">i</span>) have become about three times more
-common from z∼eq0.25 to today. I built the absorber catalogs and
+(Na <span class="smallcaps">i</span>) have become about 3.4 times more
+common from z∼eq0.25 to 0.03. I built the absorber catalogs and
 open-source tools behind these results, and led development of a
-redshift-fitting method now used in DESI production.
+redshift-fitting method now integrated into the main DESI pipeline.
 
 **Publication record:** 55 publications and preprints, including
 43 refereed papers (**6** *first-author*, with **1** under review and
@@ -65,6 +65,9 @@ redshift-fitting method now used in DESI production.
   VLT/MUSE proposal on host galaxies (under review), with a uGMRT
   H <span class="smallcaps">i</span> 21-cm proposal in preparation.
 
+- Leading a project with MPA and Heidelberg collaborators to trace the
+  origin of simulated metal absorbers using SALSA synthetic spectra.
+
 - Developing `nmfqsofit` into a survey-agnostic quasar continuum
   pipeline, and searching for diffuse circumgalactic emission with
   stacked DESI sky fibers.
@@ -86,8 +89,8 @@ Feb 2026–present
 
 - **DESI pipeline (50%):** Led development of [archetype-based redshift
   fitting](https://doi.org/10.3847/1538-3881/ad60c2) in `redrock`, now
-  used in production, reducing catastrophic redshift failures by 10–30%
-  in validation samples.
+  integrated into the main DESI pipeline, reducing catastrophic redshift
+  failures by 10–30% in validation samples.
 
 - As pipeline support scientist, ran nightly data processing, diagnosed
   failures, and led development of cross-camera coaddition and spectral
@@ -145,10 +148,6 @@ Advisor: Gajendra Pandey (Indian Institute of Astrophysics).
 
 <div class="cvitems">
 
-**VLT/MUSE observing proposal** (PI; submitted 2026, under review): host
-galaxies and spatially resolved kinematics of
-Na <span class="smallcaps">i</span> absorbers.
-
 **Max Planck–India Mobility Grant**, Max Planck Society (2026–2029; EUR
 15,000 total over three funded years). Supports research collaboration
 and visits to Germany.
@@ -165,6 +164,15 @@ India (2017–2018).
 
 Department of Science & Technology Higher Studies Scholarship,
 Government of India (2012–2017).
+
+</div>
+
+## Submitted Observing Proposals
+
+<div class="cvitems">
+
+**VLT/MUSE** (PI; submitted 2026, under review): host galaxies of strong
+Na <span class="smallcaps">i</span> absorbers.
 
 </div>
 
@@ -200,30 +208,27 @@ automated quasar continuum modeling.
 **[redrock](https://github.com/desihub/redrock)** — Led implementation
 of archetype-based galaxy redshift fitting, including bounded-variable
 least squares and linear combinations of neighboring archetypes;
-developed and validated DESI-based archetypes.
+developed and validated DESI-based archetypes; supports either a single
+archetype file or a directory of multiple archetypes.
 
 **[desispec](https://github.com/desihub/desispec)** — Pipeline developer
-and support scientist; led development of cross-camera coaddition and
-spectral model reconstruction, and contributed to daily processing and
-resolution of nightly failures.
+and support scientist; led the redesign of cross-camera coaddition (also
+used in SPARCL) and wrote the spectral model reconstruction now saved in
+production (public from DR2).
 
-**[DESI DR1 Na I absorber value-added
-catalog](https://github.com/abhi0395/desi-dr1-nai)** — Led development
-of a public catalog of Na I absorption systems with characterized
-selection functions, to be released soon.
+**Absorber catalogs** (led; with characterized selection functions):
+[SDSS DR16
+Mg <span class="smallcaps">ii</span>/Fe <span class="smallcaps">ii</span>](https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/)
+(public); [DESI DR1
+C <span class="smallcaps">iv</span>](https://data.desi.lbl.gov/doc/releases/dr1/vac/civ-absorber/)
+(public); [DESI DR1
+Na <span class="smallcaps">i</span>](https://github.com/abhi0395/desi-dr1-nai)
+(public release in preparation).
 
-**[DESI DR1 C IV absorber value-added
-catalog](https://data.desi.lbl.gov/doc/releases/dr1/vac/civ-absorber/)**
-— Led development of a public catalog of C IV absorption systems with
-characterized selection functions.
-
-**[SDSS DR16 Mg II/Fe II absorber value-added
-catalog](https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/)** — Led
-development of a public catalog of Mg II and Fe II absorption systems
-with characterized selection functions.
-
-**Computational expertise:** Python, statistical inference, scalable
-spectroscopic analysis, Git, and high-performance computing
+**Computational expertise:** Python and open-source package development;
+large-scale spectral analysis (matrix factorization, template fitting,
+spectral stacking, automated line detection); injection–recovery tests
+and statistical inference; Git; and high-performance computing
 (Slurm/[NERSC](https://www.nersc.gov/)).
 
 </div>
@@ -263,12 +268,18 @@ continua (Jun–Aug 2026; IUCAA Visiting Students Programme).
 
 </div>
 
-### Undergraduate research supervision and teaching
+### Undergraduate research supervision
 
 <div class="cvitems">
 
 **Corey Dodeson** (Undergraduate, UC Berkeley): Supervised a short-term
 reading project on the circumgalactic medium (2023).
+
+</div>
+
+### Teaching
+
+<div class="cvitems">
 
 Online physics tutor, E-acharya, an initiative supporting students in
 suburban and rural areas of Bihar, India; taught more than 20 students
@@ -310,19 +321,23 @@ surveY), proposed Roman Space Telescope survey concept (2024–present).
 
 <div class="cvitems">
 
+May 2027: [*Backlighting the
+Universe*](https://indico.ipmu.jp/event/536/), KMI, Nagoya University,
+Nagoya, Japan — invited talk (scheduled)
+
 Jan 2027: *Cosmic Baryon Cycle Conference*, IIT Tirupati, India —
 invited talk (scheduled)
 
 Dec 2026: *CGM Group Meeting*, ESO, Garching, Germany — invited talk
 
-Dec 2026: *Cosmology Seminar*, Max Planck Institute for Astrophysics,
-Garching, Germany — invited seminar
-
-Sep 2026: *Department of Astronomy (DAASE) Seminar*, IIT Indore, India —
-invited seminar
+Dec 2026: *Cosmology Seminar*, Max Planck Institute for Astrophysics
+(MPA), Garching, Germany — invited seminar
 
 Sep 2026: *Bridging Observations and Simulations in CGM-IGM Science*,
 CUHP, Dharamshala, India — invited talk
+
+Sep 2026: *Department of Astronomy (DAASE) Seminar*, IIT Indore, India —
+invited seminar
 
 May 2026: *Department of Physics Seminar*, Presidency University,
 Kolkata, India — invited seminar
@@ -336,11 +351,8 @@ May 2025: *Astro Lunch Seminar*, University of Washington, Seattle, USA
 Dec 2024: *Joint Astronomy Program Seminar*, IISc, Bangalore, India —
 invited seminar
 
-Feb 2024: *Extragalactic Seminar*, Max Planck Institute for
-Astrophysics, Garching, Germany — invited seminar
-
-Feb 2024: *Cosmology Seminar*, Max Planck Institute for Astrophysics,
-Garching, Germany — invited seminar
+Feb 2024: *Extragalactic Seminar* and *Cosmology Seminar*, MPA,
+Garching, Germany — two invited seminars
 
 Feb 2022: *High Energy Group Seminar*, Max Planck Institute for
 Extraterrestrial Physics, Garching, Germany — invited virtual seminar
@@ -374,8 +386,8 @@ contributed talk
 
 <div class="cvitems">
 
-Dec 2026: Max Planck Institute for Astrophysics, Garching, Germany — MPI
-Mobility Grant supported research visit
+Dec 2026: MPA, Garching, Germany — research visit supported by the Max
+Planck–India Mobility Grant
 
 Apr 2026: *Galaxy Formation and Evolution Group*, Indian Institute of
 Astrophysics, Bangalore, India — invited research visit
