@@ -36,6 +36,15 @@ class RemoveArxivDuplicatesTests(unittest.TestCase):
     def deduplicate(self, *papers):
         return update_astro_pubs.remove_arxiv_duplicates(list(papers))
 
+    def test_fix_latex_typesetting_normalizes_html_subscripts_and_redshift_tilde(self):
+        papers = [
+            paper(title="H <SUB>0</SUB> without the sound horizon"),
+            paper(title="Galaxies at z ~ 1.5"),
+        ]
+        result = update_astro_pubs.fix_latex_typesetting(papers)
+        self.assertEqual(result[0]["title"], "H$_0$ without the sound horizon")
+        self.assertEqual(result[1]["title"], "Galaxies at z$\\sim$1.5")
+
     def test_previous_under_review_override_does_not_replace_published_metadata(self):
         old = paper(arxiv="2612.29562", doctype="eprint")
         old["status"] = "under review"

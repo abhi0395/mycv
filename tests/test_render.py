@@ -213,6 +213,13 @@ class PublicationFormattingTests(unittest.TestCase):
             self.assertIn(r"\def\npublications{" + str(len(relevant)) + "}", counts)
             refereed = sum(paper["doctype"] == "article" for paper in relevant)
             self.assertIn(r"\def\nrefereed{" + str(refereed) + "}", counts)
+            citation_summary = (
+                r"\def\citationsummary{\textbf{Citations:} first-author papers: "
+                r"\firstcites; significant-contribution papers: \sigcites; "
+                r"DESI collaboration papers: \collabcites; total: \totalcites; "
+                r"$h$-index: \hindex\ (all papers).}"
+            )
+            self.assertTrue(counts.rstrip().endswith(citation_summary))
 
 
 if __name__ == "__main__":

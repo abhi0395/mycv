@@ -11,10 +11,132 @@ def fix_latex_inline(line):
     """
     def replacer(match):
         content = match.group(1)
-        content = content.replace(r"\sim", "∼").replace(r"\%", "%")
+        content = convert_latex_math(content)
         return content
 
     return re.sub(r"\$(.*?)\$", lambda m: replacer(m), line)
+
+LATEX_COMMANDS = (
+    (r"{\ensuremath{\alpha}}", "α"),
+    (r"\ensuremath{\alpha}", "α"),
+    (r"\ensuremath{\simeq}", "≃"),
+    (r"\ensuremath{\sim}", "∼"),
+    (r"\ensuremath{\approx}", "≈"),
+    (r"\ensuremath{\leq}", "≤"),
+    (r"\ensuremath{\geq}", "≥"),
+    (r"\ensuremath{\pm}", "±"),
+    (r"\ensuremath{\times}", "×"),
+    (r"\simeq", "≃"),
+    (r"\lesssim", "≲"),
+    (r"\gtrsim", "≳"),
+    (r"\approx", "≈"),
+    (r"\leqslant", "⩽"),
+    (r"\geqslant", "⩾"),
+    (r"\leqq", "≦"),
+    (r"\geqq", "≧"),
+    (r"\leq", "≤"),
+    (r"\geq", "≥"),
+    (r"\neq", "≠"),
+    (r"\sim", "∼"),
+    (r"\times", "×"),
+    (r"\cdot", "·"),
+    (r"\pm", "±"),
+    (r"\mp", "∓"),
+    (r"\infty", "∞"),
+    (r"\propto", "∝"),
+    (r"\alpha", "α"),
+    (r"\beta", "β"),
+    (r"\gamma", "γ"),
+    (r"\delta", "δ"),
+    (r"\epsilon", "ε"),
+    (r"\varepsilon", "ε"),
+    (r"\eta", "η"),
+    (r"\theta", "θ"),
+    (r"\lambda", "λ"),
+    (r"\mu", "μ"),
+    (r"\nu", "ν"),
+    (r"\xi", "ξ"),
+    (r"\pi", "π"),
+    (r"\rho", "ρ"),
+    (r"\sigma", "σ"),
+    (r"\tau", "τ"),
+    (r"\phi", "φ"),
+    (r"\varphi", "ϕ"),
+    (r"\chi", "χ"),
+    (r"\psi", "ψ"),
+    (r"\omega", "ω"),
+    (r"\Gamma", "Γ"),
+    (r"\Delta", "Δ"),
+    (r"\Theta", "Θ"),
+    (r"\Lambda", "Λ"),
+    (r"\Xi", "Ξ"),
+    (r"\Pi", "Π"),
+    (r"\Sigma", "Σ"),
+    (r"\Phi", "Φ"),
+    (r"\Psi", "Ψ"),
+    (r"\Omega", "Ω"),
+    (r"\lt", "<"),
+    (r"\gt", ">"),
+    (r"\%", "%"),
+)
+
+def convert_latex_math(text):
+    """Convert common LaTeX math expressions to readable Unicode."""
+    for latex, unicode_text in LATEX_COMMANDS:
+        text = text.replace(latex, unicode_text)
+    return text
+
+def clean_pandoc_math(line):
+    """Clean LaTeX and HTML-math artifacts left by Pandoc in generated Markdown."""
+    line = (
+        line.replace(r"\&lt;", "<")
+        .replace(r"\&gt;", ">")
+        .replace("&lt;", "<")
+        .replace("&gt;", ">")
+    )
+    line = convert_latex_math(line)
+
+    line = re.sub(
+        r"\\?<SUB\\?>\s*(.*?)\s*\\?</SUB\\?>",
+        lambda m: "_" + m.group(1),
+        line,
+        flags=re.I,
+    )
+    line = re.sub(
+        r"\\?<SUP\\?>\s*(.*?)\s*\\?</SUP\\?>",
+        lambda m: "^" + m.group(1),
+        line,
+        flags=re.I,
+    )
+    line = re.sub(r"<sub>\s*(.*?)\s*</sub>", lambda m: "_" + m.group(1), line, flags=re.I)
+    line = re.sub(r"<sup>\s*(.*?)\s*</sup>", lambda m: "^" + m.group(1), line, flags=re.I)
+    line = re.sub(
+        r"<span class=\"smallcaps\">(.*?)</span>",
+        lambda m: m.group(1).upper(),
+        line,
+        flags=re.I,
+    )
+
+    line = re.sub(r"\$([^$]+)\$", lambda m: convert_latex_math(m.group(1)), line)
+    line = line.replace(r"\<", "<").replace(r"\>", ">")
+    line = re.sub(r"H_\{([^{}]+)\}", r"H_\1", line)
+    line = re.sub(r"([A-Za-z])_{\s*([^{}]+)\s*}", r"\1_\2", line)
+    line = re.sub(r"\b([A-Za-z])\s+_([A-Za-z0-9]+)\b", r"\1_\2", line)
+    line = re.sub(r"∼eq\b", "≃", line)
+    line = re.sub(r"∼<!--\s*-->", "∼", line)
+    line = re.sub(r"([A-Za-z]) ([ivxlcdm]+)\b", lambda m: m.group(1) + " " + m.group(2).upper(), line)
+    line = re.sub(r"\b(Mg|C|Na|H|Fe|Si|O|N)\s+([ivxlcdm]+)\b", lambda m: m.group(1) + " " + m.group(2).upper(), line)
+    line = line.replace(r"\,", " ")
+    line = re.sub(r"\b(Mg|C|Na|H|Fe|Si|O|N)\s+([IVXLCDM]+)\b", lambda m: m.group(1) + " " + m.group(2), line)
+    line = re.sub(r"\\\b", "", line)
+    line = re.sub(r"\s*∼\s*", " ∼ ", line)
+    line = re.sub(r"\s*≃\s*", " ≃ ", line)
+    line = re.sub(r"\s*≈\s*", " ≈ ", line)
+    line = re.sub(r"\s*≤\s*", " ≤ ", line)
+    line = re.sub(r"\s*≥\s*", " ≥ ", line)
+    line = re.sub(r"\b([0-9.]+)\s*<\s*(z|[A-Za-z])\s*<\s*([0-9.]+)\b", r"\1 < \2 < \3", line)
+    line = re.sub(r"\s+([,.;)\]])", r"\1", line)
+    return line
 
 def replace_superscripts(line, use_html=True):
     """
@@ -51,6 +173,7 @@ if __name__ == "__main__":
             continue
 
         line = fix_latex_inline(line)
+        line = clean_pandoc_math(line)
         line = replace_superscripts(line, use_html=True)  # Set to False for Unicode
 
         # Remove blank lines between bullet items

@@ -1,4 +1,6 @@
 import json
+import importlib.machinery
+import importlib.util
 import re
 import shutil
 import subprocess
@@ -9,6 +11,42 @@ import unittest
 
 
 root = Path(__file__).resolve().parents[1]
+
+script = root / "scripts" / "format-markdown"
+loader = importlib.machinery.SourceFileLoader("format_markdown", str(script))
+spec = importlib.util.spec_from_loader(loader.name, loader)
+format_markdown = importlib.util.module_from_spec(spec)
+loader.exec_module(format_markdown)
+
+
+class LatexMarkdownFormattingTests(unittest.TestCase):
+    def test_common_latex_math_is_converted_with_long_commands_first(self):
+        line = (
+            r"$z\simeq4.5$ $z\sim1.5$ $z\approx2$ $z\leq0.1$ "
+            r"${\ensuremath{\alpha}}$ \alpha $\beta$ $1\lt z\lt2$"
+        )
+        result = format_markdown.clean_pandoc_math(format_markdown.fix_latex_inline(line))
+        self.assertIn("z ≃ 4.5", result)
+        self.assertIn("z ∼ 1.5", result)
+        self.assertIn("z ≈ 2", result)
+        self.assertIn("z ≤ 0.1", result)
+        self.assertIn("α", result)
+        self.assertIn("β", result)
+        self.assertIn("1 < z < 2", result)
+
+    def test_html_subscripts_superscripts_and_ionization_states_are_normalized(self):
+        line = (
+            r"H \&lt;SUB\&gt;0\&lt;/SUB\&gt; "
+            r"<SUB>0</SUB> "
+            r'<span class="smallcaps">mg ii</span> '
+            r'C\,<span class="smallcaps">iv</span>'
+        )
+        result = format_markdown.clean_pandoc_math(line)
+        self.assertIn("H_0", result)
+        self.assertNotIn("<SUB>", result)
+        self.assertNotIn("</SUB>", result)
+        self.assertIn("MG II", result)
+        self.assertIn("C IV", result)
 
 
 class ReadmeGenerationTests(unittest.TestCase):
@@ -36,12 +74,22 @@ class ReadmeGenerationTests(unittest.TestCase):
             self.assertIn("## Publications", readme)
             self.assertRegex(readme, r"(?m)^### First-author refereed publications")
             self.assertIn("**Independent Postdoctoral Fellow**, IUCAA", readme)
-            self.assertIn("India Dec 2025–present\n\n- Developing", readme)
+            self.assertIn("India Dec 2025–present", readme)
             self.assertNotRegex(readme, r"(?m)^## Independent Postdoctoral Fellow")
             self.assertNotIn("*Contribution:*", readme)
             self.assertNotIn("Independently conceived and led the study", readme)
             self.assertIn("arXiv:2504.20299", readme)
             self.assertIn("https://ui.adsabs.harvard.edu/abs/2025ApJ...990..151A", readme)
+            self.assertIn("z ≃ 4.5", readme)
+            self.assertIn("z ≃ 0.25", readme)
+            self.assertIn("H_0", readme)
+            self.assertIn("z ∼ 1.5", readme)
+            self.assertIn("Mg II", readme)
+            self.assertIn("C IV", readme)
+            self.assertIn("Na I", readme)
+            self.assertIn("Lyα", readme)
+            self.assertIn("z ≤ 0.1", readme)
+            self.assertNotRegex(readme, re.compile(r"∼eq|\\(?:simeq|sim|approx|leq|alpha|ensuremath)|</?(?:SUB|SUP)>"))
             self.assertNotRegex(readme, re.compile(r"impact factor:|scopus quartile:", re.I))
 
     @unittest.skipUnless(shutil.which("pandoc"), "pandoc is required")

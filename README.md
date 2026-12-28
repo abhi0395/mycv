@@ -29,13 +29,13 @@ Scholar](https://scholar.google.com/citations?hl=en&user=MfOuq1IAAAAJ)
 
 I study where galaxies put their baryons and metals, and how feedback
 moves them. Using millions of DESI and SDSS spectra, my work has shown
-that cool gas (Mg <span class="smallcaps">ii</span>) is more centrally
+that cool gas (Mg II) is more centrally
 concentrated than ionized gas around massive galaxies, that the mass
-density of highly ionized carbon (C <span class="smallcaps">iv</span>)
-grew by a factor of ∼<!-- -->3.8 from z∼eq4.5 to 1.4, and
+density of highly ionized carbon (C IV)
+grew by a factor of ∼ 3.8 from z ≃ 4.5 to 1.4, and
 that strong absorbers tracing cold, neutral gas
-(Na <span class="smallcaps">i</span>) have become about 3.4 times more
-common from z∼eq0.25 to 0.03. I built the absorber catalogs and
+(Na I) have become about 3.4 times more
+common from z ≃ 0.25 to 0.03. I built the absorber catalogs and
 open-source tools behind these results, and led development of a
 redshift-fitting method now integrated into the main DESI pipeline.
 
@@ -51,19 +51,19 @@ redshift-fitting method now integrated into the main DESI pipeline.
 **Independent Postdoctoral Fellow**, IUCAA, Pune, India Dec 2025–present
 
 - Initiated and led the [first large blind survey of intervening
-  Na <span class="smallcaps">i</span>
-  absorbers](https://arxiv.org/abs/2609.26794) (∼<!-- -->3,700
-  systems; accepted in ApJ), finding a ∼<!-- -->3.4-fold rise in
-  strong absorbers from z∼eq0.25 to z∼eq0.03.
+  Na I
+  absorbers](https://arxiv.org/abs/2609.26794) ( ∼ 3,700
+  systems; accepted in ApJ), finding a ∼ 3.4-fold rise in
+  strong absorbers from z ≃ 0.25 to z ≃ 0.03.
 
 - Co-led the [first measurement of circumgalactic absorption using DESI
   background galaxies](https://arxiv.org/abs/2612.29562) (under review
   in MNRAS), showing that cool gas is more centrally concentrated than
   ionized gas.
 
-- Leading Na <span class="smallcaps">i</span> follow-up: PI of a
+- Leading Na I follow-up: PI of a
   VLT/MUSE proposal on host galaxies (under review), with a uGMRT
-  H <span class="smallcaps">i</span> 21-cm proposal in preparation.
+  H I 21-cm proposal in preparation.
 
 - Leading a project with MPA and Heidelberg collaborators to trace the
   origin of simulated metal absorbers using SALSA synthetic spectra.
@@ -82,10 +82,10 @@ Feb 2026–present
 2022–Oct 2025
 
 - **Independent research (50%):** Conceived and led a [study of 101,487
-  C <span class="smallcaps">iv</span> absorbers from DESI
+  C IV absorbers from DESI
   DR2](https://doi.org/10.3847/1538-4357/adef3c), finding a
-  ∼<!-- -->3.8-fold rise in their cosmic mass density from
-  z∼eq4.5 to z∼eq1.4.
+ ∼ 3.8-fold rise in their cosmic mass density from
+  z ≃ 4.5 to z ≃ 1.4.
 
 - **DESI pipeline (50%):** Led development of [archetype-based redshift
   fitting](https://doi.org/10.3847/1538-3881/ad60c2) in `redrock`, now
@@ -99,13 +99,13 @@ Feb 2026–present
 **IMPRS Doctoral Fellow**, Max Planck Institute for Astrophysics Sep
 2018–Jul 2022
 
-- Built what was then the largest Mg II absorber catalog
-  (∼<!-- -->160,000 systems) from about one million SDSS quasar
-  spectra, with completeness and purity measured from ∼<!-- -->33
+- Built what was then the largest Mg II absorber catalog
+  ( ∼ 160,000 systems) from about one million SDSS quasar
+  spectra, with completeness and purity measured from ∼ 33
   million injected absorbers.
 
 - Showed that star-forming galaxies have 2–5 times higher cool-gas
-  covering fractions than passive galaxies within ∼<!-- -->50 kpc,
+  covering fractions than passive galaxies within ∼ 50 kpc,
   and found cool gas in galaxy clusters consistent with stripping from
   infalling satellites.
 
@@ -131,7 +131,7 @@ Kauffmann and Dylan Nelson.
 
 **MS in Physics**, Indian Institute of Science, Bangalore, India, 2017
 (Grade: 7.0/8).  
-Thesis: [A sensitive search for H I 21 cm emission from super disks in
+Thesis: [A sensitive search for H I 21 cm emission from super disks in
 radio
 galaxies](https://raw.githubusercontent.com/abhi0395/mycv/main/files/MS_thesis.pdf).
 Advisor: Nirupam Roy.
@@ -172,7 +172,7 @@ Government of India (2012–2017).
 <div class="cvitems">
 
 **VLT/MUSE** (PI; submitted 2026, under review): host galaxies of strong
-Na <span class="smallcaps">i</span> absorbers.
+Na I absorbers.
 
 </div>
 
@@ -218,11 +218,11 @@ production (public from DR2).
 
 **Absorber catalogs** (led; with characterized selection functions):
 [SDSS DR16
-Mg <span class="smallcaps">ii</span>/Fe <span class="smallcaps">ii</span>](https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/)
+Mg II/Fe II](https://wwwmpa.mpa-garching.mpg.de/SDSS/MgII/)
 (public); [DESI DR1
-C <span class="smallcaps">iv</span>](https://data.desi.lbl.gov/doc/releases/dr1/vac/civ-absorber/)
+C IV](https://data.desi.lbl.gov/doc/releases/dr1/vac/civ-absorber/)
 (public); [DESI DR1
-Na <span class="smallcaps">i</span>](https://github.com/abhi0395/desi-dr1-nai)
+Na I](https://github.com/abhi0395/desi-dr1-nai)
 (public release in preparation).
 
 **Computational expertise:** Python and open-source package development;
@@ -425,9 +425,13 @@ for early-career researchers.
 
 ## Publications
 
-Full publication list; publication status as of 2026-12-28. Manuscripts
-in preparation are not included in the publication counts. Source:
+Full publication list; publication status and citation counts as of
+2026-12-29. Manuscripts in preparation are not included in the
+publication counts. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
+**Citations:** first-author papers: 175; significant-contribution
+papers: 110; DESI collaboration papers: 8440; total: 8,725; h-index:
+20 (all papers).
 
 ### First-author manuscript under review (1)
 
@@ -453,7 +457,7 @@ Journal, [arXiv:2609.26794](https://arxiv.org/abs/2609.26794) *(accepted
 in ApJ)*
 
 **Anand, Abhijeet**; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brodzeller,
-A.; et al., 2025, [The Cosmic Evolution of C IV Absorbers at 1.4 \< z \<
+A.; et al., 2025, [The Cosmic Evolution of C IV Absorbers at 1.4 < z <
 4.5: Insights from 100,000 Systems in DESI
 Quasars](https://doi.org/10.3847/1538-4357/adef3c), The Astrophysical
 Journal, **990**, 151,
@@ -514,9 +518,9 @@ citation](https://ui.adsabs.harvard.edu/abs/2026AJ....172..250N)\]
 
 Lan, Ting-Wen; Prochaska, J. Xavier; Aguilar, J.; Ahlen, S.; **Anand,
 Abhijeet**; et al., 2026, [The Multiphase Circumgalactic Medium of DESI
-Emission-line Galaxies at z  
-1.5](https://doi.org/10.3847/1538-4357/aeb118), The Astrophysical
-Journal, **1012**, 55,
+Emission-line Galaxies at
+z ∼ 1.5](https://doi.org/10.3847/1538-4357/aeb118), The
+Astrophysical Journal, **1012**, 55,
 [arXiv:2511.03195](https://arxiv.org/abs/2511.03195) \[[5
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJ..1012...55L)\]
 
@@ -579,7 +583,7 @@ Fibers](https://doi.org/10.48550/arXiv.2608.28740), ArXiv,
 arXiv:2608.28740, [arXiv:2608.28740](https://arxiv.org/abs/2608.28740)
 
 Yin, Gaocheng; et al., 2026, [Luminosity function of quasars at
-1.0<z<3.5 from SDSS and
+1.0 < z < 3.5 from SDSS and
 DESI](https://doi.org/10.48550/arXiv.2608.06000), ArXiv,
 arXiv:2608.06000, [arXiv:2608.06000](https://arxiv.org/abs/2608.06000)
 \[[1 citation](https://ui.adsabs.harvard.edu/abs/2026arXiv260806000Y)\]
@@ -593,7 +597,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2026arXiv260727410D)\]
 
 Negi, Vibhore; et al., 2026, [DESI as sparse Integral Field Spectrograph
 I: Spatially resolved chemical enrichment in star-forming galaxies at
-z\leq 0.1](https://doi.org/10.48550/arXiv.2606.12541), ArXiv,
+z ≤ 0.1](https://doi.org/10.48550/arXiv.2606.12541), ArXiv,
 arXiv:2606.12541, [arXiv:2606.12541](https://arxiv.org/abs/2606.12541)
 
 Dey, Biprateep; et al., 2026, [Deep Spectroscopy with DESI for
@@ -643,7 +647,7 @@ growth](https://doi.org/10.1103/fcb6-7xpx), Physical Review D, **114**,
 citations](https://ui.adsabs.harvard.edu/abs/2026PhRvD.114d3545C)\]
 
 Uzsoy, Ana Sofı́a M.; et al., 2026, [Effect of Local Environment on
-Ly\alpha Line Profile in DESI/ODIN
+Lyα Line Profile in DESI/ODIN
 LAEs](https://doi.org/10.3847/1538-4357/aea6d8), The Astrophysical
 Journal, **1010**, 76,
 [arXiv:2511.17498](https://arxiv.org/abs/2511.17498) \[[4
@@ -661,8 +665,8 @@ the Royal Astronomical Society, **549**, stag866,
 [arXiv:2511.01803](https://arxiv.org/abs/2511.01803) \[[11
 citations](https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag866M)\]
 
-Zaborowski, E. A.; et al., 2026, [H \<SUB\>0\</SUB\> without the sound
-horizon (or supernovae): A 2% measurement in DESI
+Zaborowski, E. A.; et al., 2026, [H_0 without the sound horizon (or
+supernovae): A 2% measurement in DESI
 DR1](https://doi.org/10.1088/1475-7516/2026/04/004), Journal of
 Cosmology and Astroparticle Physics, **2026**, 004,
 [arXiv:2510.19149](https://arxiv.org/abs/2510.19149) \[[10
@@ -688,7 +692,7 @@ Journal Supplement Series, **282**, 41,
 [arXiv:2509.16033](https://arxiv.org/abs/2509.16033) \[[6
 citations](https://ui.adsabs.harvard.edu/abs/2026ApJS..282...41H)\]
 
-Cuceu, Andrei; et al., 2025, [DESI DR1 Ly{\ensuremath{\alpha}} forest:
+Cuceu, Andrei; et al., 2025, [DESI DR1 Lyα forest:
 3D full-shape analysis and cosmological
 constraints](https://doi.org/10.48550/arXiv.2509.15308), ArXiv,
 arXiv:2509.15308, [arXiv:2509.15308](https://arxiv.org/abs/2509.15308)
@@ -696,13 +700,13 @@ arXiv:2509.15308, [arXiv:2509.15308](https://arxiv.org/abs/2509.15308)
 citations](https://ui.adsabs.harvard.edu/abs/2025arXiv250915308C)\]
 
 Turner, Wynne; et al., 2026, [Probing the limits of cosmological
-information from the Lyman-\alpha forest 2-point correlation
+information from the Lyman-α forest 2-point correlation
 functions](https://doi.org/10.1088/1475-7516/2026/05/010), Journal of
 Cosmology and Astroparticle Physics, **2026**, 010,
 [arXiv:2509.14322](https://arxiv.org/abs/2509.14322) \[[5
 citations](https://ui.adsabs.harvard.edu/abs/2026JCAP...05..010T)\]
 
-Karaçaylı, Naim Göksel; et al., 2026, [DESI DR1 Ly\alpha 1D power
+Karaçaylı, Naim Göksel; et al., 2026, [DESI DR1 Lyα 1D power
 spectrum: Validation of
 estimators](https://doi.org/10.1088/1475-7516/2026/04/048), Journal of
 Cosmology and Astroparticle Physics, **2026**, 048,
@@ -722,7 +726,7 @@ arXiv:2508.19351, [arXiv:2508.19351](https://arxiv.org/abs/2508.19351)
 \[[14
 citations](https://ui.adsabs.harvard.edu/abs/2025arXiv250819351M)\]
 
-Herrera-Alcantar, Hiram K.; et al., 2025, [The Lyman-\alpha forest
+Herrera-Alcantar, Hiram K.; et al., 2025, [The Lyman-α forest
 from LBGs: First 3D correlation measurement with DESI and prospects for
 cosmology](https://doi.org/10.1088/1475-7516/2025/12/053), Journal of
 Cosmology and Astroparticle Physics, **2025**, 053,
@@ -736,8 +740,8 @@ Astronomical Journal, **171**, 285,
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
-Ly{\ensuremath{\alpha}} absorber catalog for DESI DR2
-Ly{\ensuremath{\alpha}} BAO](https://doi.org/10.1103/wxyv-46kb),
+Lyα absorber catalog for DESI DR2
+Lyα BAO](https://doi.org/10.1103/wxyv-46kb),
 Physical Review D, **112**, 083510,
 [arXiv:2503.14740](https://arxiv.org/abs/2503.14740) \[[30
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3510B)\]
@@ -834,4 +838,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-28.*
+*Last updated: 2026-12-29.*

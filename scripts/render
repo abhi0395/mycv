@@ -395,6 +395,12 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
         else:
             file.write("\\def\\firstreviewsummary{}\n")
             file.write("\\def\\firstreviewsection#1{}\n")
+        file.write(
+            r"\def\citationsummary{\textbf{Citations:} first-author papers: "
+            r"\firstcites; significant-contribution papers: \sigcites; "
+            r"DESI collaboration papers: \collabcites; total: \totalcites; "
+            r"$h$-index: \hindex\ (all papers).}" + "\n"
+        )
 
     journal_details = load_journal_details(metrics_path)
     legacy_journal_details = load_journal_details(metrics_path, normalize_names=False)
