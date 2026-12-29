@@ -39,10 +39,11 @@ common from z ≃ 0.25 to 0.03. I built the absorber catalogs and
 open-source tools behind these results, and led development of a
 redshift-fitting method now integrated into the main DESI pipeline.
 
-**Publication record:** 55 publications and preprints, including
-43 refereed papers (**6** *first-author*, with **1** under review and
-**8** *significant contributions*). Source:
-[SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw)
+**Publication record:** 55 publications and preprints (43 refereed
+papers, including **6** *first-author*, **1** under review and **8**
+*significant contributions*). Source:
+[SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
+The full publication list is provided below.
 
 ## Academic Appointments and Selected Research Contributions
 
@@ -52,11 +53,11 @@ redshift-fitting method now integrated into the main DESI pipeline.
 
 - Initiated and led the [first large blind survey of intervening
   Na I
-  absorbers](https://arxiv.org/abs/2609.26794) ( ∼ 3,700
+  absorbers](https://arxiv.org/abs/2609.26794) ( ∼ 3,600
   systems; accepted in ApJ), finding a ∼ 3.4-fold rise in
   strong absorbers from z ≃ 0.25 to z ≃ 0.03.
 
-- Co-led the [first measurement of circumgalactic absorption using DESI
+- Led the [first measurement of circumgalactic absorption using DESI
   background galaxies](https://arxiv.org/abs/2612.29562) (under review
   in MNRAS), showing that cool gas is more centrally concentrated than
   ionized gas.
@@ -425,13 +426,13 @@ for early-career researchers.
 
 ## Publications
 
-Full publication list; publication status and citation counts as of
-2026-12-29. Manuscripts in preparation are not included in the
-publication counts. Source:
+**Publication record:** 55 publications and preprints (43 refereed
+papers, including **6** *first-author*, **1** under review and **8**
+*significant contributions*). **Citations:** first-author papers: 175;
+significant-contribution papers: 110; DESI collaboration papers: 8440;
+total: 8,725; h-index: 20 (all papers).  Publication status as of
+2026-12-29. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
-**Citations:** first-author papers: 175; significant-contribution
-papers: 110; DESI collaboration papers: 8440; total: 8,725; h-index:
-20 (all papers).
 
 ### First-author manuscript under review (1)
 
