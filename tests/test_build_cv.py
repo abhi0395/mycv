@@ -119,7 +119,7 @@ class PdfBuildTests(unittest.TestCase):
         subprocess.run(
             ["scripts/compile"], cwd=self.path, check=True, capture_output=True, text=True
         )
-        for name in ("cv.pdf", "pubs.pdf", "cv_full.pdf", "biosketch.pdf", "resume.pdf"):
+        for name in ("cv.pdf", "pubs.pdf", "best_pubs.pdf", "cv_full.pdf", "resume.pdf"):
             self.assertTrue((self.path / "tex" / name).is_file(), name)
         self.assertFalse((self.path / "tex" / "cv_pubs.pdf").exists())
 

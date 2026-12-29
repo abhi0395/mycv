@@ -33,7 +33,6 @@ It generates these files in `tex/`:
 - `cv_full.pdf`: academic CV with the publication list and references.
 - `pubs.pdf`: standalone publication list with contribution descriptions.
 - `best_pubs.pdf`: standalone five-best-publications document.
-- `biosketch.pdf`: biosketch.
 - `resume.pdf`: resume.
 
 The GitHub workflow builds and publishes these default PDFs to `main-pdf`; it does not build the optional variants below.
@@ -49,11 +48,10 @@ make -C tex cv_full.pdf         # Academic CV with publications and references
 make -C tex cv_refs.pdf         # Academic CV with publications and references
 make -C tex pubs.pdf            # Standalone publication list
 make -C tex best_pubs.pdf       # Five best publications
-make -C tex biosketch.pdf       # Biosketch
 make -C tex resume.pdf          # Resume
 ```
 
-`cv_without_pubs.pdf` retains the publication summary but omits the detailed list. `make tex` builds the PDFs listed in `tex/Makefile` (`cv.pdf`, `pubs.pdf`, `best_pubs.pdf`, `cv_refs.pdf`, `cv_full.pdf`, and `biosketch.pdf`).
+`cv_without_pubs.pdf` retains the publication summary but omits the detailed list. `make tex` builds the PDFs listed in `tex/Makefile` (`cv.pdf`, `pubs.pdf`, `best_pubs.pdf`, `cv_refs.pdf`, and `cv_full.pdf`).
 
 ### Local CV variants
 
