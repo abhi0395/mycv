@@ -8,7 +8,7 @@ RM_TMP      = ${RM} $(foreach suff, ${TMP_SUFFS}, *.${suff})
 
 CHECK_RERUN = grep Rerun $*.log
 
-ALL_FILES = cv.pdf pubs.pdf cv_refs.pdf cv_full.pdf biosketch.pdf
+ALL_FILES = cv.pdf pubs.pdf best_pubs.pdf cv_refs.pdf cv_full.pdf biosketch.pdf
 
 all: ${ALL_FILES}
 
