@@ -426,7 +426,7 @@ for early-career researchers.
 ## Publications
 
 Full publication list; publication status and citation counts as of
-2026-12-28. Manuscripts in preparation are not included in the
+2026-12-29. Manuscripts in preparation are not included in the
 publication counts. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 **Citations:** first-author papers: 175; significant-contribution
@@ -838,4 +838,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-28.*
+*Last updated: 2026-12-29.*
