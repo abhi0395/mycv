@@ -122,12 +122,12 @@ class ReadmeGenerationTests(unittest.TestCase):
                     readme = (path / "README.md").read_text()
                     if status == "eprint":
                         self.assertIn("First-author manuscript under review (1)", readme)
-                        self.assertRegex(readme, r"with \*\*1\*\*\s+under review")
+                        self.assertRegex(readme, r"\*\*1\*\*\s+under review")
                         self.assertIn("The First Blind Survey of", readme)
                         self.assertNotIn("*Contribution:*", readme)
                     else:
                         self.assertNotIn("First-author manuscript under review", readme)
-                        self.assertNotRegex(readme, r"with \*\*1\*\*\s+under review")
+                        self.assertNotRegex(readme, r"\*\*1\*\*\s+under review")
 
     @unittest.skipUnless(shutil.which("tectonic"), "tectonic is required")
     def test_cv_and_publications_build_with_a_paper_under_review(self):
@@ -165,9 +165,14 @@ class ReadmeGenerationTests(unittest.TestCase):
                 shutil.copy2(root / "tex" / name, path / name)
             (path / "pub_cites.tex").write_text(
                 "\\def\\firstreviewsection#1{}\n"
+                "\\def\\npublications{1}\n"
+                "\\def\\nrefereed{1}\n"
                 "\\def\\nfirstrefereed{1}\n"
                 "\\def\\nsignificant{1}\n"
                 "\\def\\ncollaboration{1}\n"
+                "\\def\\firstreviewsummary{}\n"
+                "\\def\\citationsummary{}\n"
+                "\\def\\lastupdatedate{}\n"
             )
             (path / "pubs_summary.tex").write_text("")
             for name in (
