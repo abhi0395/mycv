@@ -39,11 +39,10 @@ common from z ≃ 0.25 to 0.03. I built the absorber catalogs and
 open-source tools behind these results, and led development of a
 redshift-fitting method now integrated into the main DESI pipeline.
 
-**Publication record:** 55 publications and preprints (43 refereed
-papers, including **6** *first-author*, **1** under review and **8**
-*significant contributions*). Source:
-[SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
-The full publication list is provided below.
+**Publications:** 55 total (43 refereed); **6** *first-author* refereed,
+**1** under review; **8** with *significant contributions*. Full list
+attached
+separatelybelow ([SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw)).
 
 ## Academic Appointments and Selected Research Contributions
 
@@ -240,18 +239,19 @@ and statistical inference; Git; and high-performance computing
 
 <div class="cvitems">
 
-**Priya Sharma** (PhD, Central University of Himachal Pradesh):
-Co-mentoring with Prof. Sowgat Muzahid on the nature of cold, shielded
-metal gas in and around galaxies (2026–present).
-
 **Paryag Sharma** (PhD, Central University of Himachal Pradesh):
 Co-mentoring with Prof. Raghunathan Srianand and Prof. Hum Chand on the
 circumgalactic medium of quasars using SDSS and DESI data
-(2026–present).
+(2026–present). *Paper in advanced preparation.*
+
+**Priya Sharma** (PhD, Central University of Himachal Pradesh):
+Co-mentoring with Prof. Sowgat Muzahid on the nature of cold, shielded
+metal gas in and around galaxies (2026–present). *Paper in preparation.*
 
 **Joanne Tan** (PhD, Max Planck Institute for Astrophysics): Co-mentored
 with Dr. Thorsten Naab on metal absorbers in the TNG100 simulation
-(2025–2026; now a postdoctoral researcher at NTU, Taiwan).
+(2025–2026; now a postdoctoral researcher at NTU, Taiwan). *Paper in
+preparation.*
 
 </div>
 
@@ -426,12 +426,11 @@ for early-career researchers.
 
 ## Publications
 
-**Publication record:** 55 publications and preprints (43 refereed
-papers, including **6** *first-author*, **1** under review and **8**
-*significant contributions*). **Citations:** first-author papers: 175;
-significant-contribution papers: 110; DESI collaboration papers: 8440;
-total: 8,725; h-index: 20 (all papers).  Publication status as of
-2026-12-29. Source:
+**Publications:** 55 total (43 refereed); **6** *first-author* refereed,
+**1** under review; **8** with *significant contributions*.
+**Citations:** first-author papers: 175; significant-contribution
+papers: 110; DESI collaboration papers: 8440; total: 8,725; h-index:
+20 (all papers).  Publication status as of 2026-12-29. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author manuscript under review (1)
