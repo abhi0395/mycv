@@ -429,8 +429,8 @@ for early-career researchers.
 **Publications:** 55 total (43 refereed); **6** *first-author* refereed,
 **1** under review; **8** with *significant contributions*.
 **Citations:** first-author papers: 175; significant-contribution
-papers: 110; DESI collaboration papers: 8440; total: 8,725; h-index:
-20 (all papers).  Publication status as of 2026-12-29. Source:
+papers: 110; DESI collaboration papers: 8446; total: 8,731; h-index:
+20 (all papers).  Publication status as of 2026-12-30. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author manuscript under review (1)
@@ -756,14 +756,14 @@ Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1957
+\[[1959
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
 from the full-shape modeling of clustering
 measurements](https://doi.org/10.1088/1475-7516/2025/07/028), Journal of
 Cosmology and Astroparticle Physics, **2025**, 028,
-[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[436
+[arXiv:2411.12022](https://arxiv.org/abs/2411.12022) \[[437
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...07..028A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 V: Full-Shape galaxy clustering
@@ -798,7 +798,7 @@ Adame, A. G.; et al., 2025, [DESI 2024 VI: cosmological constraints from
 the measurements of baryon acoustic
 oscillations](https://doi.org/10.1088/1475-7516/2025/02/021), Journal of
 Cosmology and Astroparticle Physics, **2025**, 021,
-[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2146
+[arXiv:2404.03002](https://arxiv.org/abs/2404.03002) \[[2149
 citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...02..021A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 IV: Baryon Acoustic Oscillations
@@ -838,4 +838,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-29.*
+*Last updated: 2026-12-30.*
