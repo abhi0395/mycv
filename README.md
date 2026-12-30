@@ -1,13 +1,13 @@
 # Abhijeet Anand's CV
 
-[![Auto update](https://github.com/abhi0395/mycv/workflows/Auto%20update/badge.svg)](https://github.com/abhi0395/mycv/actions?query=workflow%3A%22Auto+update%22) [![CV PDF](https://img.shields.io/badge/cv-pdf-orange.svg)](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/cv_with_pubs.pdf) [![resume PDF](https://img.shields.io/badge/resume-pdf-orange.svg)](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/resume.pdf)
+[![Auto update](https://github.com/abhi0395/mycv/workflows/Auto%20update/badge.svg)](https://github.com/abhi0395/mycv/actions?query=workflow%3A%22Auto+update%22)
 
-This CV is based on the template designed by [Daniel Foreman-Mackey](https://dfm.io/). You can find the original repository [here](https://github.com/dfm/cv). It is licensed under [Creative Commons Attribution 4.0](http://creativecommons.org/licenses/by/4.0/).
+The structure of this CV is inspired by [Daniel Foreman-Mackey's CV template](https://github.com/dfm/cv), which I have heavily customized to suit my own taste and style. It is licensed under [Creative Commons Attribution 4.0](http://creativecommons.org/licenses/by/4.0/).
 
-I have made some modifications to include my one-page resume as well.
-
-- Download my [CV](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/cv_with_pubs.pdf)
-- Download my [Resume](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/resume.pdf)
+- [CV with publications](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/cv_with_pubs.pdf)
+- [CV without publications](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/cv_without_pubs.pdf)
+- [Publication list](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/pubs.pdf)
+- [Resume](https://raw.githubusercontent.com/abhi0395/mycv/main-pdf/tex/resume.pdf)
 
 <hr>
 
