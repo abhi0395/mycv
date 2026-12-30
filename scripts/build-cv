@@ -62,6 +62,7 @@ def main():
     )
     parser.add_argument("--journal-metrics", action="store_true")
     parser.add_argument("--in-prep", action="store_true")
+    parser.add_argument("--references", action="store_true")
     args = parser.parse_args()
 
     in_prep_path = SOURCE_TEX / "in_prep.tex"
@@ -70,10 +71,18 @@ def main():
             "IN_PREP=1 requires the local file tex/in_prep.tex; "
             "create it before building."
         )
+    references_path = SOURCE_TEX / "references.tex"
+    if args.references and not references_path.is_file():
+        parser.error(
+            "REFERENCES=1 requires the local file tex/references.tex; "
+            "create it before building."
+        )
 
     variant = "metrics-{}-inprep-{}".format(
         int(args.journal_metrics), int(args.in_prep)
     )
+    if args.references:
+        variant += "-refs-1"
     variant_dir = BUILD_ROOT / variant
     tex_dir = variant_dir / "tex"
     output_dir = variant_dir / "pdf"
@@ -82,16 +91,17 @@ def main():
 
     for filename in (
         "cv.tex",
-        "cv_full.tex",
+        "cv_with_pubs.tex",
         "academic_cvstyle.tex",
         "pubs_summary.tex",
-        "references.tex",
         "first_author_roles.tex",
         "significant_roles.tex",
     ):
         shutil.copy2(SOURCE_TEX / filename, tex_dir / filename)
     if args.in_prep:
         shutil.copy2(in_prep_path, tex_dir / "in_prep.tex")
+    if args.references:
+        shutil.copy2(references_path, tex_dir / "references.tex")
 
     count = 0
     options = r"\def\localmanuscriptssection{}" + "\n"
@@ -116,6 +126,15 @@ def main():
             "\n"
             r"  \end{publist}}"
             "\n"
+        )
+    if args.references:
+        options += (
+            "\\AtEndDocument{%\n"
+            "  \\clearpage\n"
+            "  \\section*{References}\n"
+            "  \\begin{cvitems}\n"
+            "    \\input{references}\n"
+            "  \\end{cvitems}}\n"
         )
     (tex_dir / "cv_options.tex").write_text(options, encoding="utf-8")
 
@@ -152,11 +171,11 @@ def main():
             "tectonic",
             "--outdir",
             str(output_dir),
-            "cv_full.tex",
+            "cv_with_pubs.tex",
         ],
         cwd=tex_dir,
     )
-    print(f"Local CV written to {output_dir / 'cv_full.pdf'}")
+    print(f"Local CV written to {output_dir / 'cv_with_pubs.pdf'}")
 
 
 if __name__ == "__main__":

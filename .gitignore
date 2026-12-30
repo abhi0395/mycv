@@ -17,6 +17,7 @@ cache
 .local-build/
 uci_reference/
 tex/in_prep.tex
+tex/references.tex
 .env
 .env.*
 *.key

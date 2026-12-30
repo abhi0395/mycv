@@ -14,8 +14,8 @@ python scripts/merge-sig-roles \
   --output tex/first_author_refereed_full.tex \
   --allow-extra-roles
 
-tectonic tex/cv.tex
+tectonic tex/cv_without_pubs.tex
 tectonic tex/pubs.tex
 tectonic tex/best_pubs.tex
 tectonic tex/resume.tex
-tectonic tex/cv_full.tex
+tectonic tex/cv_with_pubs.tex

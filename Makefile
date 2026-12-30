@@ -15,8 +15,8 @@ tex:
 	cd tex && make
 
 cv:
-	@if [ "$(JOURNAL_METRICS)" = "1" ] || [ "$(IN_PREP)" = "1" ]; then \
-		scripts/build-cv $(if $(filter 1,$(JOURNAL_METRICS)),--journal-metrics) $(if $(filter 1,$(IN_PREP)),--in-prep); \
+	@if [ "$(JOURNAL_METRICS)" = "1" ] || [ "$(IN_PREP)" = "1" ] || [ "$(REFERENCES)" = "1" ]; then \
+		scripts/build-cv $(if $(filter 1,$(JOURNAL_METRICS)),--journal-metrics) $(if $(filter 1,$(IN_PREP)),--in-prep) $(if $(filter 1,$(REFERENCES)),--references); \
 	else \
 		scripts/compile; \
 	fi
@@ -29,6 +29,9 @@ $(error JOURNAL_METRICS must be empty or 1)
 endif
 ifneq ($(filter-out 1,$(IN_PREP)),)
 $(error IN_PREP must be empty or 1)
+endif
+ifneq ($(filter-out 1,$(REFERENCES)),)
+$(error REFERENCES must be empty or 1)
 endif
 
 .PHONY: all readme tex cv cv_without_pubs

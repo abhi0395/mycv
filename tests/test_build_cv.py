@@ -67,7 +67,8 @@ class PdfBuildTests(unittest.TestCase):
                 root / name,
                 self.path / name,
                 ignore=shutil.ignore_patterns(
-                    "*.pdf", "*.aux", "*.log", "*.out", "__pycache__", "in_prep.tex"
+                    "*.pdf", "*.aux", "*.log", "*.out", "__pycache__",
+                    "in_prep.tex", "references.tex", "references_only.tex",
                 ),
             )
 
@@ -94,9 +95,9 @@ class PdfBuildTests(unittest.TestCase):
             "% arXiv: 2611.23636\n", f"% arXiv: 2611.23636\n{marker} ", 1
         ))
 
-        self.make("-j", "2", "-C", "tex", "pubs.pdf", "cv_full.pdf")
+        self.make("-j", "2", "-C", "tex", "pubs.pdf", "cv_with_pubs.pdf")
         self.assertIn(marker, self.pdf_text("pubs.pdf"))
-        self.assertIn(marker, self.pdf_text("cv_full.pdf"))
+        self.assertIn(marker, self.pdf_text("cv_with_pubs.pdf"))
 
         new_marker = "An updated contribution marker."
         roles.write_text(roles.read_text().replace(marker, new_marker))
@@ -115,13 +116,37 @@ class PdfBuildTests(unittest.TestCase):
         self.assertNotIn("Other co-authored publications", text)
 
     @unittest.skipUnless(shutil.which("tectonic"), "tectonic is required")
-    def test_default_build_omits_duplicate_cv(self):
+    def test_default_build_excludes_local_references(self):
+        (self.path / "tex" / "references.tex").write_text(
+            "\\item PRIVATE REFERENCE MARKER\n"
+        )
         subprocess.run(
             ["scripts/compile"], cwd=self.path, check=True, capture_output=True, text=True
         )
-        for name in ("cv.pdf", "pubs.pdf", "best_pubs.pdf", "cv_full.pdf", "resume.pdf"):
+        for name in (
+            "cv_without_pubs.pdf", "cv_with_pubs.pdf", "pubs.pdf",
+            "best_pubs.pdf", "resume.pdf",
+        ):
             self.assertTrue((self.path / "tex" / name).is_file(), name)
-        self.assertFalse((self.path / "tex" / "cv_pubs.pdf").exists())
+            self.assertNotIn("PRIVATE REFERENCE MARKER", self.pdf_text(name))
+        self.assertFalse((self.path / "tex" / "cv_full.pdf").exists())
+
+    @unittest.skipUnless(shutil.which("tectonic"), "tectonic is required")
+    def test_local_references_require_explicit_option(self):
+        references = self.path / "tex" / "references.tex"
+        result = subprocess.run(
+            ["make", "cv", "REFERENCES=1"], cwd=self.path, capture_output=True, text=True
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("requires the local file tex/references.tex", result.stderr)
+
+        references.write_text("\\item PRIVATE REFERENCE MARKER\n")
+        self.make("cv", "REFERENCES=1")
+        output = (
+            self.path / ".local-build" / "metrics-0-inprep-0-refs-1"
+            / "pdf" / "cv_with_pubs.pdf"
+        )
+        self.assertIn("PRIVATE REFERENCE MARKER", self.pdf_text(output))
 
 
 if __name__ == "__main__":

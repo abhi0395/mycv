@@ -56,7 +56,8 @@ jobs:
         run: |
           ./scripts/compile
           mkdir -p results
-          cp tex/*.pdf results
+          cp tex/cv_without_pubs.pdf tex/cv_with_pubs.pdf tex/pubs.pdf \
+            tex/best_pubs.pdf tex/resume.pdf results
         env:
           XDG_CACHE_HOME: cache
       - name: Push documents
