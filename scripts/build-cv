@@ -135,11 +135,6 @@ def main():
         tex_dir / "significant_author_full.tex",
     )
     merge(
-        tex_dir / "first_author.tex",
-        SOURCE_TEX / "first_author_roles.tex",
-        tex_dir / "first_author_full.tex",
-    )
-    merge(
         tex_dir / "first_author_under_review.tex",
         SOURCE_TEX / "first_author_roles.tex",
         tex_dir / "first_author_under_review_full.tex",

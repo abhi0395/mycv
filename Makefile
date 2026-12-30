@@ -2,7 +2,6 @@ all:
 	scripts/update-astro-pubs
 	$(MAKE) readme
 	python scripts/merge-sig-roles
-	python scripts/merge-first-roles
 	python scripts/merge-sig-roles --papers tex/first_author_under_review.tex --roles tex/first_author_roles.tex --output tex/first_author_under_review_full.tex --allow-extra-roles
 	python scripts/merge-sig-roles --papers tex/first_author_refereed.tex --roles tex/first_author_roles.tex --output tex/first_author_refereed_full.tex --allow-extra-roles
 	git --no-pager diff

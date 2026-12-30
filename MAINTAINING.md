@@ -45,13 +45,13 @@ These commands use `pdflatex` and write the named PDF to `tex/`:
 make cv_without_pubs            # Academic CV without the detailed publication list
 make -C tex cv.pdf              # Academic CV with publications
 make -C tex cv_full.pdf         # Academic CV with publications and references
-make -C tex cv_refs.pdf         # Academic CV with publications and references
 make -C tex pubs.pdf            # Standalone publication list
 make -C tex best_pubs.pdf       # Five best publications
+make -C tex references.pdf      # Standalone references
 make -C tex resume.pdf          # Resume
 ```
 
-`cv_without_pubs.pdf` retains the publication summary but omits the detailed list. `make tex` builds the PDFs listed in `tex/Makefile` (`cv.pdf`, `pubs.pdf`, `best_pubs.pdf`, `cv_refs.pdf`, and `cv_full.pdf`).
+`cv_without_pubs.pdf` retains the publication summary but omits the detailed list. `make tex` builds the PDFs listed in `tex/Makefile` (`cv.pdf`, `pubs.pdf`, `best_pubs.pdf`, and `cv_full.pdf`).
 
 ### Local CV variants
 

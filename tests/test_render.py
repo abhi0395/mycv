@@ -38,9 +38,11 @@ class ArxivOrderingTests(unittest.TestCase):
             shutil.copytree(root / "data", path / "data")
             (path / "tex").mkdir()
             subprocess.run([sys.executable, "-B", str(script)], cwd=path, check=True)
+            for name in ("first_author.tex", "pubs_ref.tex", "pubs_unref.tex"):
+                self.assertFalse((path / "tex" / name).exists())
             for name in (
-                "first_author.tex", "significant_author.tex", "collaboration_author.tex",
-                "pubs_ref.tex", "pubs_unref.tex",
+                "first_author_under_review.tex", "first_author_refereed.tex",
+                "significant_author.tex", "collaboration_author.tex",
             ):
                 with self.subTest(name=name):
                     contents = (path / "tex" / name).read_text()
@@ -135,8 +137,6 @@ class PublicationFormattingTests(unittest.TestCase):
                 self.assertNotIn("(preprint)", formatted)
                 self.assertNotIn("arXiv:2501.12345", formatted)
                 self.assertIn(r"\arxiv{2501.12345}", formatted)
-                legacy = render.format_legacy_pub(overlaid, 1, {})
-                self.assertIn(r"\textit{(under review " + journal + ")}", legacy)
         self.assertEqual(self.paper["pub"], "arXiv e-prints")
 
     def test_under_review_csv_does_not_override_published_record(self):

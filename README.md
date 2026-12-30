@@ -133,13 +133,13 @@ Kauffmann and Dylan Nelson.
 (Grade: 7.0/8).  
 Thesis: [A sensitive search for H I 21 cm emission from super disks in
 radio
-galaxies](https://raw.githubusercontent.com/abhi0395/mycv/main/files/MS_thesis.pdf).
+galaxies](https://raw.githubusercontent.com/abhi0395/abhi0395.github.io/main/_data/previous_work_reports/MS_thesis.pdf).
 Advisor: Nirupam Roy.
 
 **BSc (Research) in Physics**, Indian Institute of Science, Bangalore,
 India, 2016 (Grade: 6.6/8).  
 Thesis: [Sources of Continuum Opacity in Hydrogen deficient
-stars](https://raw.githubusercontent.com/abhi0395/mycv/main/files/BS_thesis.pdf).
+stars](https://raw.githubusercontent.com/abhi0395/abhi0395.github.io/main/_data/previous_work_reports/BS_thesis.pdf).
 Advisor: Gajendra Pandey (Indian Institute of Astrophysics).
 
 </div>

@@ -70,12 +70,12 @@ def apply_under_review_metadata(papers, under_review):
     return overlaid
 
 
-def load_journal_details(filename, normalize_names=True):
+def load_journal_details(filename):
     journal_details = {}
     with open(filename, "r", encoding="utf-8-sig", newline="") as file:
         for row in csv.DictReader(file):
             journal_name = row["Journal"].split(" (")[0].strip()
-            key = normalize_journal_name(journal_name) if normalize_names else journal_name
+            key = normalize_journal_name(journal_name)
             journal_details[key] = {
                 "impact_factor": row.get("Impact Factor", "").strip(),
                 "quartile": row.get("Scopus Quartile", "").strip(),
@@ -217,60 +217,6 @@ def format_pub(
     return formatted
 
 
-def format_legacy_pub(pub, index, journal_details):
-    """Keep the bibliography consumed by the unchanged resume byte-compatible."""
-    authors = list(pub["authors"])
-    author_positions = [i for i, author in enumerate(authors) if SELF_AUTHOR in author]
-    if not author_positions:
-        raise ValueError(f"Could not identify Abhijeet Anand in: {pub['title']}")
-    self_position = author_positions[0]
-    authors[self_position] = r"\textbf{Anand, Abhijeet}"
-
-    formatted = r"\item[{{\color{{numcolor}}\scriptsize{0}}}] ".format(index)
-    if len(authors) > 5:
-        formatted += "; ".join(authors[:5]) + r"; \etal"
-        if self_position >= 5:
-            formatted += r"\ (incl.\ \textbf{A. Anand})"
-    elif len(authors) > 1:
-        formatted += "; ".join(authors[:-1]) + r"; \& " + authors[-1]
-    else:
-        formatted += authors[0]
-
-    formatted += ", {0}".format(pub["year"])
-    if pub.get("doi") is not None:
-        formatted += r", \doi{" + pub["doi"] + "}{" + pub["title"] + "}"
-    else:
-        formatted += ", " + pub["title"]
-
-    journal = format_journal(pub)
-    if journal:
-        formatted += ", " + journal
-    if pub.get("volume") is not None:
-        formatted += r", \textbf{" + str(pub["volume"]) + "}"
-    if pub.get("page") is not None:
-        formatted += f", {str(pub['page'])}"
-    if pub.get("arxiv") is not None:
-        formatted += r" (\arxiv{" + pub["arxiv"] + "})"
-    if (pub.get("status") or "").startswith("under review "):
-        formatted += r" \textit{(" + pub["status"] + ")}"
-    citations = int(pub.get("citations") or 0)
-    if citations >= 1:
-        formatted += (
-            r" [\href{" + pub["url"] + "}{" + str(citations) + " citations}]"
-        )
-
-    details = journal_details.get(
-        pub.get("pub"), {"impact_factor": "N/A", "quartile": "N/A"}
-    )
-    formatted += (
-        " [\\textbf{{Impact Factor: {0}; Scopus Quartile: {1}}}]".format(
-            details["impact_factor"] or "N/A",
-            details["quartile"] or "N/A",
-        )
-    )
-    return formatted
-
-
 def write_list(
     path, papers, journal_details, include_journal_metrics, first_author_only=False
 ):
@@ -403,9 +349,7 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
         )
 
     journal_details = load_journal_details(metrics_path)
-    legacy_journal_details = load_journal_details(metrics_path, normalize_names=False)
     for filename, group in (
-        ("first_author.tex", first),
         ("first_author_under_review.tex", first_under_review),
         ("first_author_refereed.tex", first_refereed),
         ("significant_author.tex", significant),
@@ -418,18 +362,6 @@ def render(output_dir, include_journal_metrics=False, data_dir=None):
             include_journal_metrics,
             first_author_only=filename == "collaboration_author.tex",
         )
-
-    # These two legacy files are also consumed by the unchanged resume build.
-    # Keep their formatting and always-present metrics exactly as before.
-    refereed = [paper for paper in papers if paper["doctype"] == "article"]
-    unrefereed = [paper for paper in papers if paper["doctype"] == "eprint"]
-    for filename, group in (("pubs_ref.tex", refereed), ("pubs_unref.tex", unrefereed)):
-        entries = [
-            format_legacy_pub(paper, index, legacy_journal_details)
-            for index, paper in zip(range(len(group), 0, -1), group)
-        ]
-        with open(os.path.join(output_dir, filename), "w", encoding="utf-8") as file:
-            file.write("\n\n".join(entries))
 
     if len(first_role_ids - by_arxiv.keys()):
         print(
