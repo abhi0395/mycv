@@ -429,8 +429,8 @@ for early-career researchers.
 **Publications:** 55 total (43 refereed); **6** *first-author* refereed,
 **1** under review; **8** with *significant contributions*.
 **Citations:** first-author papers: 175; significant-contribution
-papers: 110; DESI collaboration papers: 8446; total: 8,731; h-index:
-20 (all papers).  Publication status as of 2026-12-30. Source:
+papers: 110; DESI collaboration papers: 8443; total: 8,728; h-index:
+20 (all papers).  Publication status as of 2026-12-31. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author manuscript under review (1)
@@ -736,7 +736,7 @@ citations](https://ui.adsabs.harvard.edu/abs/2025JCAP...12..053H)\]
 DESI Collaboration; et al., 2026, [Data Release 1 of the Dark Energy
 Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ae4c43), The
 Astronomical Journal, **171**, 285,
-[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[784
+[arXiv:2503.14745](https://arxiv.org/abs/2503.14745) \[[783
 citations](https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D)\]
 
 Brodzeller, A.; et al., 2025, [Construction of the damped
@@ -756,7 +756,7 @@ Abdul Karim, M.; et al., 2025, [DESI DR2 results. II. Measurements of
 baryon acoustic oscillations and cosmological
 constraints](https://doi.org/10.1103/tr6y-kpc6), Physical Review D,
 **112**, 083515, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738)
-\[[1959
+\[[1957
 citations](https://ui.adsabs.harvard.edu/abs/2025PhRvD.112h3515A)\]
 
 Adame, A. G.; et al., 2025, [DESI 2024 VII: cosmological constraints
@@ -838,4 +838,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2026-12-30.*
+*Last updated: 2026-12-31.*
