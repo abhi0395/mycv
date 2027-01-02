@@ -430,7 +430,7 @@ for early-career researchers.
 **1** under review; **8** with *significant contributions*.
 **Citations:** first-author papers: 175; significant-contribution
 papers: 110; DESI collaboration papers: 8437; total: 8,722; h-index:
-20 (all papers).  Publication status as of 2027-01-01. Source:
+20 (all papers).  Publication status as of 2027-01-02. Source:
 [SciX/ADS](https://scixplorer.org/public-libraries/YPXGQEsNQg-zR9R9YBYFXw).
 
 ### First-author manuscript under review (1)
@@ -838,4 +838,4 @@ citations](https://ui.adsabs.harvard.edu/abs/2024AJ....167...62D)\]
 
 </div>
 
-*Last updated: 2027-01-01.*
+*Last updated: 2027-01-02.*
